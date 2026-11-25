@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.thedailystar.net/business/news/default-loans-swell-tk-20850cr-three-months-tk-627400cr-4330976",
+      "title": "Default loans swell by Tk 20,850cr in three months to Tk 6,27,400cr",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 2,
+      "url": "https://www.thedailystar.net/business/economy/news/will-state-ownership-rescue-islami-bank-or-deepen-its-woes-4330681",
+      "title": "Will state ownership rescue Islami Bank or deepen its woes?",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 3,
+      "url": "https://en.bonikbarta.com/business/PdF72wl7JMk34JHW",
+      "title": "BDT 26 billion in deposits of three fuel distributors stuck in troubled banks",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 4,
+      "url": "https://www.tbsnews.net/bangladesh/everest-port-services-wins-6-month-container-terminal-contract-amid-short-bidding-window",
+      "title": "Everest Port Services wins 6-month container terminal contract amid short bidding window controversy",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 5,
+      "url": "https://www.thedailystar.net/business/news/bangladesh-faces-higher-cost-debut-dollar-bond-4330696",
+      "title": "Bangladesh faces higher cost for debut dollar bond",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 6,
+      "url": "https://www.tbsnews.net/economy/banking/defaulted-loans-rise-tk627-lakh-crore-nearly-34-total-loans-1611196",
+      "title": "Defaulted loans rise to Tk6.27 lakh crore, nearly 34% of total loans",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 7,
+      "url": "https://bangla.bdnews24.com/economy/40trxqkgt3",
+      "title": "তিন মাসের ব্যবধানে খেলাপি ঋণ আরও বেড়ে ৩৩.৮০%",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 8,
+      "url": "https://www.tbsnews.net/economy/defaulted-loans-fall-tk9400cr-q3-tk597-lakh-crore-finmin-1604801",
+      "title": "NPLs hit Tk5.97 lakh crore, 32.17% of total loans: FinMin",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 9,
+      "url": "https://www.jagonews24.com/economy/news/1182603",
+      "title": "ব্যাংক ঋণের ৩৪ শতাংশই খেলাপি, বেড়ে ৬ লাখ ২৭ হাজার কোটি টাকা",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 10,
+      "url": "https://www.tbsnews.net/bangla/Economy/news-details-565006",
+      "title": "সরকারের কাছে ৬,০০০ কোটি টাকা বিনিয়োগ চায় ইসলামী ব্যাংক",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 11,
+      "url": "https://www.jagonews24.com/economy/news/1182193",
+      "title": "ইসলামী ব্যাংকে সরকারের বিনিয়োগের তথ্য নেই",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 12,
+      "url": "https://www.prothomalo.com/opinion/column/4vvebgr9nb",
+      "title": "ইসলামী ব্যাংককে বাঁচাতে হবে, নতুন মালিক বানিয়ে নয়",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 13,
+      "url": "https://tbsnews.net/economy/energy/bpc-launches-probe-tk4813cr-deposits-troubled-private-banks-1595626",
+      "title": "BPC launches probe into Tk4,813cr deposits in troubled private banks",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 14,
+      "url": "https://dsebd.org/Auditors_opinion/2025/MPETROLEUM_2025.pdf",
+      "title": "Meghna Petroleum audited financial statement qualified opinion FY2024-25",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 15,
+      "url": "https://tbsnews.net/economy/industry/auditors-raise-red-flag-tk2340cr-state-run-oil-firms-stuck-merged-banks-1304016",
+      "title": "Auditors raise red flag as Tk2,340cr of state-run oil firms stuck in merged banks",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 16,
+      "url": "https://jamunaoil.gov.bd/site/view/annual_reports/annual-reports",
+      "title": "Jamuna Oil annual reports",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 17,
+      "url": "https://bppa.gov.bd/advertisement-physical-service/details-98923.html",
+      "title": "BPPA CCT six-month LTM tender notice",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 18,
+      "url": "https://www.thedailystar.net/business/economy/news/four-firms-bid-six-month-operating-contract-chittagong-container-terminal-4328411",
+      "title": "Four firms bid for six-month CCT operating contract",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 19,
+      "url": "https://en.prothomalo.com/business/local/dsyiq0kgee",
+      "title": "Chittagong Port: Who will operate CCT for six months?",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 20,
+      "url": "https://bdnews24.com/bangladesh/nply9eiqz4",
+      "title": "Everest Port Services takes charge of CCT for six months",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 21,
+      "url": "https://www.thedailystar.net/business/news/everest-replaces-saif-powertec-interim-cct-operator-4331421",
+      "title": "Everest replaces Saif Powertec as interim CCT operator",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 22,
+      "url": "https://en.prothomalo.com/business/local/8lbwnub4yt",
+      "title": "Annual foreign debt repayment pressure may reach $7.6b",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 23,
+      "url": "https://www.tbsnews.net/bangladesh/economy-stabilizes-back-government-reform-measures-finance-minister-1603381",
+      "title": "Debt management reform priorities: Finance Minister",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 24,
+      "url": "https://www.prothomalo.com/business/economics/ceaudppis6",
+      "title": "বিদেশি ঋণের খোঁজে ডলার নাকি পান্ডা বন্ড, কোন পথে সরকার",
+      "accessed": "2026-11-23"
+    },
+    {
+      "id": 25,
+      "url": "https://www.tbsnews.net/economy/stocks/islami-bank-clarifies-no-formal-information-reported-tk6000cr-state-stake-1610936",
+      "title": "Islami Bank clarifies no formal information on reported Tk6,000cr state stake",
+      "accessed": "2026-11-23"
+    }
+  ]
+}

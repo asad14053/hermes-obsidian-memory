@@ -2,7 +2,7 @@
 type: todo
 project: "GeneBridge"
 status: active
-last_updated: 2026-09-13
+last_updated: 2026-11-21
 confidence: medium
 ---
 
@@ -17,3 +17,4 @@ confidence: medium
 - TODO Report log-fold-change Spearman correlation, sign concordance, calibration/RMSE, discovery overlap, and donor-level diagnosis-permutation false-positive behavior.
 - TODO Keep donor-level, layer/domain-level, and cell-type claims separate and harmonize the tested gene universe before comparison with bioRxiv DOI `10.64898/2026.02.16.706214`.
 - TODO Update [[02_Projects/GeneBridge/experiments-and-results|Experiments and Results]] only from canonical current files; historical DE counts and ENVI's lead remain ⚠️ VERIFY until then.
+- TODO Freeze prediction paths/checksums, software versions, method panel, three fold manifests, donor/exclusion metadata, and the analysis specification before comparing methods; report every method and fold regardless of outcome.

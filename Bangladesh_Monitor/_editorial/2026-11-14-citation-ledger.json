@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.tbsnews.net/economy/manufacturing-boom-inflated-bangladeshs-gdp-growth-figures-experts-1601986",
+      "title": "Manufacturing boom inflated Bangladesh GDP growth figures: Experts",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 2,
+      "url": "https://www.thedailystar.net/business/news/gdp-growth-figures-inflated-130-percentage-points-fy15-govt-forensic-audit-4323496",
+      "title": "GDP growth figures inflated by up to 1.30 percentage points since FY15",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 3,
+      "url": "https://www.thedailystar.net/business/news/gdp-calculation-methodology-has-significant-flaws-4247891",
+      "title": "GDP calculation methodology has significant flaws",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 4,
+      "url": "https://www.tbsnews.net/economy/rmg/no-work-no-pay-147-garment-factories-halt-production-owners-warn-indefinite-closures",
+      "title": "No work no pay: garment factories halt production",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 5,
+      "url": "https://www.unb.com.bd/category/Business/rmg-owners-warn-of-withdrawing-from-wage-board-talks-in-absence-of-factory-security-147-units-remain-closed/200311",
+      "title": "RMG owners warn of withdrawing from wage talks",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 6,
+      "url": "https://www.france24.com/en/live-news/20261114-bangladesh-garment-makers-threaten-to-quit-wage-talks",
+      "title": "Bangladesh garment-makers threaten to quit wage talks",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 7,
+      "url": "https://www.tbsnews.net/bangladesh/34-bgb-platoons-deployed-major-industrial-zones-1601906",
+      "title": "34 BGB platoons deployed in major industrial zones",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 8,
+      "url": "https://www.dhakatribune.com/bangladesh/424473/owners-weigh-indefinite-shutdown-of-210-garment",
+      "title": "Owners weigh indefinite shutdown of 210 garment factories",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 9,
+      "url": "https://www.dhakatribune.com/bangladesh/nation/424652/37-teenagers-jailed-over-joy-bangla-slogans-in",
+      "title": "37 teenagers jailed over Joy Bangla slogans in Munshiganj",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 10,
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/omechi3k6i",
+      "title": "মেঘনা নদীতে জয় বাংলা স্লোগান, আটক ৩৭ কিশোর-যুবক",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 11,
+      "url": "https://www.channel24bd.tv/countries/article/358876/%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B9%E0%A7%87-%E0%A6%86%E0%A6%9F%E0%A6%95-%E0%A7%A9%E0%A7%AD-%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A7%87",
+      "title": "নিষিদ্ধ ছাত্রলীগ সন্দেহে আটক ৩৭ কিশোরকে আদালতে পাঠানো হলো",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 12,
+      "url": "https://www.thedailystar.net/news/bangladesh/politics/news/12-sent-jail-ctg-over-chanting-joy-bangla-making-video-3948426",
+      "title": "12 sent to jail in Ctg over chanting Joy Bangla",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 13,
+      "url": "https://www.tbsnews.net/bangladesh/high-time-explore-phulbari-coal-through-open-pit-mining-energy-minister-1602346",
+      "title": "High time to explore Phulbari coal through open-pit mining",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 14,
+      "url": "https://today.thefinancialexpress.com.bd/first-page/phulbari-coalmining-under-profit-sharing-with-landowners-1790270546",
+      "title": "Phulbari coalmining under profit sharing with landowners",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 15,
+      "url": "https://www.gem.wiki/Phulbari_Coal_Mine",
+      "title": "Phulbari Coal Mine",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 16,
+      "url": "https://www.tbsnews.net/bangladesh/transport/govt-moves-buy-100-e-buses-women-expects-delivery-february-1601806",
+      "title": "Govt moves to buy 100 e-buses for women",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 17,
+      "url": "https://www.bssnews.net/news/440095/print",
+      "title": "BRTC to introduce air-conditioned EV Pink buses",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 18,
+      "url": "https://today.thefinancialexpress.com.bd/last-page/govt-earmarks-tk-40b-for-100-electric-buses-1783792312",
+      "title": "Govt earmarks Tk 4.0b for 100 electric buses",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 19,
+      "url": "https://www.jagonews24.com/economy/news/1144832",
+      "title": "দরপত্র ছাড়াই বিআরটিসির জন্য ২০০ ইলেকট্রিক বাস কেনার নীতিগত অনুমোদন",
+      "accessed": "2026-11-14"
+    }
+  ]
+}

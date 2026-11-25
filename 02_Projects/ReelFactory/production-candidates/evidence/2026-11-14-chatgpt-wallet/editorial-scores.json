@@ -1,0 +1,14 @@
+{
+  "criteria": ["public_interest", "timeliness", "evidence_strength", "novelty", "channel_fit", "viral_potential", "meaningful_explanation"],
+  "scale": "1-10 per criterion; totals out of 70",
+  "judgment_note": "Editorial estimates, not measured audience demand.",
+  "candidates": [
+    {"candidate":"ChatGPT Wallet + merchant consent","public_interest":9,"timeliness":10,"evidence_strength":9,"novelty":9,"channel_fit":9,"viral_potential":10,"meaningful_explanation":10,"total":66},
+    {"candidate":"Islami Bank capital ceiling vs solvency","public_interest":10,"timeliness":8,"evidence_strength":7,"novelty":8,"channel_fit":10,"viral_potential":9,"meaningful_explanation":10,"total":62},
+    {"candidate":"BPC deposit money trail","public_interest":10,"timeliness":7,"evidence_strength":7,"novelty":9,"channel_fit":10,"viral_potential":9,"meaningful_explanation":10,"total":62},
+    {"candidate":"Praxis-1 open robot policy","public_interest":8,"timeliness":9,"evidence_strength":8,"novelty":9,"channel_fit":8,"viral_potential":9,"meaningful_explanation":9,"total":60},
+    {"candidate":"Ashulia-Savar closure decision","public_interest":10,"timeliness":9,"evidence_strength":6,"novelty":7,"channel_fit":10,"viral_potential":9,"meaningful_explanation":9,"total":60},
+    {"candidate":"Bangladeshis recruited to Russia's war","public_interest":10,"timeliness":5,"evidence_strength":9,"novelty":5,"channel_fit":10,"viral_potential":9,"meaningful_explanation":10,"total":58},
+    {"candidate":"Gemini 4 Hydrogen agent architecture","public_interest":8,"timeliness":9,"evidence_strength":8,"novelty":8,"channel_fit":8,"viral_potential":8,"meaningful_explanation":9,"total":58}
+  ]
+}

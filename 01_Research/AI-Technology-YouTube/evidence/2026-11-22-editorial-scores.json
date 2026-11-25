@@ -1,0 +1,66 @@
+{
+  "weights": {
+    "public_interest": 0.25,
+    "timeliness": 0.2,
+    "evidence": 0.2,
+    "novelty": 0.1,
+    "channel_fit": 0.1,
+    "reel_potential": 0.15
+  },
+  "candidates": {
+    "Riemann formal-verification update": {
+      "public_interest": 10,
+      "timeliness": 10,
+      "evidence": 10,
+      "novelty": 10,
+      "channel_fit": 10,
+      "reel_potential": 10,
+      "weighted_total": 10.0
+    },
+    "OpenAI adversarial-distillation defenses": {
+      "public_interest": 8,
+      "timeliness": 9,
+      "evidence": 8,
+      "novelty": 9,
+      "channel_fit": 9,
+      "reel_potential": 9,
+      "weighted_total": 8.55
+    },
+    "Remote-compute export controls": {
+      "public_interest": 8,
+      "timeliness": 8,
+      "evidence": 10,
+      "novelty": 9,
+      "channel_fit": 8,
+      "reel_potential": 8,
+      "weighted_total": 8.5
+    },
+    "Google Genie 4 world model": {
+      "public_interest": 9,
+      "timeliness": 7,
+      "evidence": 8,
+      "novelty": 8,
+      "channel_fit": 9,
+      "reel_potential": 10,
+      "weighted_total": 8.45
+    },
+    "Meta open-source AI-for-science summit": {
+      "public_interest": 6,
+      "timeliness": 8,
+      "evidence": 7,
+      "novelty": 6,
+      "channel_fit": 8,
+      "reel_potential": 6,
+      "weighted_total": 6.8
+    },
+    "Trump overseas data-center tax threat": {
+      "public_interest": 9,
+      "timeliness": 10,
+      "evidence": 5,
+      "novelty": 8,
+      "channel_fit": 8,
+      "reel_potential": 9,
+      "weighted_total": 8.2
+    }
+  }
+}

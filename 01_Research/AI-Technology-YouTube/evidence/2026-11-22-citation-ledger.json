@@ -1,0 +1,1219 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "title": "2026 Usage Policy update",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 2,
+      "url": "https://www.anthropic.com/news",
+      "title": "Newsroom",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 3,
+      "url": "https://www.anthropic.com/news/claude-2-1",
+      "title": "Introducing Claude 2.1",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 4,
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "title": "Anthropic prices initial public offering",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 5,
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "title": "Introducing Claude Opus 4.5",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 6,
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 7,
+      "url": "https://www.anthropic.com/news/claude-code-on-the-web",
+      "title": "Claude Code on the web",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 8,
+      "url": "https://www.anthropic.com/news/claudes-constitution",
+      "title": "Claude's constitution",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 9,
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon?cb=scout-20261118T2145-a1b2",
+      "title": "Introducing Gemini 4 Neon",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 10,
+      "url": "https://deepmind.google/blog/genie-4-is-now-available",
+      "title": "Project Genie update featuring Genie 4",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 11,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api",
+      "title": "Genie 4 is now available on the Gemini API.",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 12,
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 13,
+      "url": "https://deepmind.google/blog/gemini-4-carbon-now-available",
+      "title": "Gemini 4 Carbon is now available",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 14,
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+      "title": "Gemini Robotics 2.5: Accelerating Physical Intelligence",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 15,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
+      "title": "Multimodal Knowledge Agents benchmark: November 2026",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 16,
+      "url": "https://deepmind.google/blog/rss.xml?cb=scout-2216-a",
+      "title": "deepmind.google/blog/rss.xml",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 17,
+      "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit",
+      "title": "Advancing Science Together: Highlights From the Open Source AI For Science Summit",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 18,
+      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia",
+      "title": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 19,
+      "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse",
+      "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 20,
+      "url": "https://about.fb.com/news/2026/11/meta-new-agreements-clean-manufacturing-data-center-supply-chains",
+      "title": "Meta’s New Agreements Bring Clean Manufacturing to Data Center Supply Chains",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 21,
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars",
+      "title": "Give Your Muse a Voice - About Meta",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 22,
+      "url": "https://about.fb.com/news/feed",
+      "title": "Newsroom | Meta Newsroom - About Facebook",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 23,
+      "url": "https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia",
+      "title": "Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 24,
+      "url": "https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs",
+      "title": "Meta Partners With Five US Universities to Accelerate Medical and Scientific Breakthroughs",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 25,
+      "url": "https://nvidianews.nvidia.com",
+      "title": "NVIDIA Newsroom: Home",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 26,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
+      "title": "NVIDIA Sets Conference Call for Third-Quarter Financial Results",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 27,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment",
+      "title": "NVIDIA Introduces DSX POD AI Factories to Accelerate Europe's ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 28,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 29,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-ceo-jensen-huang-and-industry-visionaries-to-unveil-whats-next-in-ai-at-gtc-2025",
+      "title": "NVIDIA CEO Jensen Huang and Industry Visionaries to Unveil What's ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 30,
+      "url": "https://nvidianews.nvidia.com/online-press-kit/gtc-2023-news",
+      "title": "Online Press Kits",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 31,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-commits-1-billion-to-advance-us-science-over-the-next-five-years",
+      "title": "NVIDIA Commits $1 Billion to Advance US Science Over the Next Five Years",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 32,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+      "title": "NVIDIA and Supply Chain Partners Expand Capacity to Accelerate AI ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 33,
+      "url": "https://blogs.microsoft.com",
+      "title": "The Official Microsoft Blog",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 34,
+      "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion",
+      "title": "Announcing Microsoft Copilot, your everyday AI companion",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 35,
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026",
+      "title": "The state of global AI diffusion in 2026 - Microsoft On the Issues",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 36,
+      "url": "https://blogs.microsoft.com/blog/2026/04/21/accelerating-frontier-transformation-with-microsoft-partners",
+      "title": "Accelerating Frontier Transformation with Microsoft partners",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 37,
+      "url": "https://blogs.microsoft.com/on-the-issues",
+      "title": "Microsoft On the Issues - News and perspectives on legal, public policy ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 38,
+      "url": "https://blogs.microsoft.com/blog/2026/07/06/the-latest-in-our-company-transformation",
+      "title": "The latest in our company transformation",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 39,
+      "url": "https://blogs.microsoft.com/bayarea/author/jjernigan",
+      "title": "Joy Jernigan, Author at Microsoft Bay Area Blog",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 40,
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/02/17/acting-with-urgency-to-address-the-growing-ai-divide",
+      "title": "We need to act with urgency to address the growing AI divide",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 41,
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini?local-app=llama.cpp",
+      "title": "thinkingmachines/Inkling-2-Mini · Hugging Face",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 42,
+      "url": "https://huggingface.co/ccore/CCORE-Web-Coder-4B",
+      "title": "ccore/CCORE-Web-Coder-4B · Hugging Face",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 43,
+      "url": "https://dev.to/delimitter/thinking-machines-releases-inkling-2-mini-an-open-looped-transformer-that-runs-on-a-laptop-7g3",
+      "title": "Thinking Machines releases Inkling 2 Mini, an open looped transformer that runs on a laptop",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 44,
+      "url": "https://huggingface.co/tencent/Hy4",
+      "title": "tencent/Hy4 · Hugging Face",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 45,
+      "url": "https://antonyan.dev/news/huggingface-transformers-5-24-0",
+      "title": "huggingface/transformers 5.24.0 adds dozens of multimodal models and renames cache parameters",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 46,
+      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 47,
+      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 48,
+      "url": "https://casrai.org/news/thinking-machines-inkling-2-mini-open-looped-model-laptop-2026",
+      "title": "Thinking Machines releases Inkling 2 Mini, an open-weights looped model for laptops",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=hEwtaWtjAxw",
+      "title": "Claude Code, Multimodal Models, and Agentic Development",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 50,
+      "url": "https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai",
+      "title": "AI: Work partnerships between people, agents, and robots",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 51,
+      "url": "https://www.instagram.com/p/DX_nDrimqzQ",
+      "title": "“AI agents in 2026 aren't just tools - they're becoming full digital coworkers ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 52,
+      "url": "https://www.instagram.com/reel/Db_Y3b6AdCm",
+      "title": "What if powerful AI agents didn't need the cloud? Join Kavya Sri Chennoju ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 53,
+      "url": "https://www.roboto.ai/blog/agents-launch",
+      "title": "Roboto Agents: Accelerate the Learning Loop for Physical AI",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=S8v-dR4s29M",
+      "title": "CMU AI Agents 2026: 5. Planning, Task Decomposition, and Multi- ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 55,
+      "url": "https://www.facebook.com/AllConfsBot1/posts/mlcon-berlin-2026-generative-ai-machine-learning-and-production-ready-ai-systems/991324140657895",
+      "title": "MLcon Berlin 2026 – Generative AI, Machine Learning and Production ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 56,
+      "url": "https://en.wikipedia.org/wiki/AI_agent",
+      "title": "AI agent",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 57,
+      "url": "https://www.politico.com/news/2026/11/21/state-democrats-ai-data-center-regulation-01179300",
+      "title": "AI’s blue state reckoning is growing - POLITICO",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 58,
+      "url": "https://www.forbes.com/sites/guneyyildiz/2026/11/21/trump-wants-ai-data-centers-in-west-virginia-the-gulf-wants-them-too-and-needs-his-permission",
+      "title": "Trump Data Center Tax: Why Gulf AI Needs Washington's Permission",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 59,
+      "url": "https://www.sidley.com/en/insights/newsupdates/2026/11/new-export-controls-on-advanced-chips-close-remote-compute-access-loopholes-five-key-takeaways",
+      "title": "New Export Controls on Advanced Chips Close Remote Compute Access \"Loopholes\": Five Key Takeaways | Insights | Sidley Austin LLP",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 60,
+      "url": "https://www.eversheds-sutherland.com/en/switzerland/insights/bis-closes-the-remote-access-gap-with-interim-final-rule",
+      "title": "BIS closes the remote-access gap with interim final rule",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 61,
+      "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely",
+      "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely | TechCrunch",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 62,
+      "url": "https://www.eversheds-sutherland.com/en/germany/insights/bis-closes-the-remote-access-gap-with-interim-final-rule",
+      "title": "BIS closes the remote-access gap with interim final rule",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 63,
+      "url": "https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e",
+      "title": "Trump administration moves to restrict China from indirect access to AI technology | AP News",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "Under the new rule, overseas data centers that serve companies in countries including China, Russia, Iran and Cuba are required to identify their end users. There also will be additional licensing requirements for sales of chips for Indonesia, Malaysia, Singapore, Thailand or Brazil — countries that \"present a higher-than-normal risk of diversion\" to unauthorized destinations, the rule says.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://www.ashurstperkinscoie.com/en/insights/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-us-ai-chips",
+      "title": "BIS issues Interim Final Rule restricting remote access to advanced US AI chips",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 65,
+      "url": "https://www.reuters.com/business/anthropics-post-debut-stumble-delivers-reality-check-ai-trade-2026-11-20",
+      "title": "Anthropic's post-debut stumble delivers reality check for AI trade",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 66,
+      "url": "https://au.investing.com/news/economy-news/anthropics-postdebut-stumble-delivers-reality-check-for-ai-trade-4786094",
+      "title": "Anthropic's post-debut stumble delivers reality check for AI trade By ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 67,
+      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19",
+      "title": "Anthropic's blockbuster debut tests Wall Street's faith in AI boom",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 68,
+      "url": "https://www.reuters.com/commentary/breakingviews/anthropic-ipo-win-keeps-ai-trade-alive-another-day-2026-11-18",
+      "title": "Breakingviews - Anthropic IPO win keeps AI trade alive another day",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 69,
+      "url": "https://www.reuters.com/technology/anthropics-path-ai-startup-industry-defining-ipo-2026-11-19",
+      "title": "Anthropic's meteoric rise from AI startup to $2 trillion market debut",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 70,
+      "url": "https://reuters.com/live/anthropic-ipo-live-claude-maker-goes-public-nasdaq-after-record-share-offering-2026-11-19/?arena_mid=s8hyijYoc71UvnQ2bO8e&arena_post_slug=wall-street-ends-sharply-lower",
+      "title": "Anthropic's market debut fails to revive AI fervor after becoming world's ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 71,
+      "url": "https://fourweekmba.com/ai-morning-brief-21-nov-2026-nvidia-lost-899b-anthropic-etfs",
+      "title": "AI Morning Brief: Nvidia Lost $899B; Anthropic ETFs Monday",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 72,
+      "url": "https://www.facebook.com/MPRnews/posts/the-ai-boom-suffered-one-of-its-worst-weeks-in-years-with-the-nasdaq-falling-10-/1477858987783379",
+      "title": "The AI boom suffered one of its worst weeks in years, with the Nasdaq ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 73,
+      "url": "https://community.openai.com/t/chatgpt-image-generation-bug-new-scene-requests-incorrectly-reuse-previous-images-and-ignore-prompts/1419134",
+      "title": "ChatGPT Image Generation Bug: New Scene Requests Incorrectly Reuse Previous Images and Ignore Prompts",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 74,
+      "url": "https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing?st_source=ai_mode",
+      "title": "ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 75,
+      "url": "https://community.openai.com/t/severe-typing-lag-slow-response-times-and-loss-of-chatgpt-functionality-november-21-2026/1419138",
+      "title": "Severe Typing Lag, Slow Response Times and Loss of ChatGPT Functionality — November 21, 2026",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 76,
+      "url": "http://developers.openai.com/api/docs/models/gpt-5.6-sol",
+      "title": "developers.openai.com/api/docs/models/gpt-5.6-sol",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 77,
+      "url": "https://community.openai.com/t/chatgpt-product-improvement-proposal-conversation-continuity-resume-development-reliability/1416429/4",
+      "title": "ChatGPT Product Improvement Proposal: Conversation Continuity, Resume Development & Reliability",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 78,
+      "url": "https://developers.openai.com/api/docs/pricing.md",
+      "title": "developers.openai.com/api/docs/pricing.md",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 79,
+      "url": "https://community.openai.com/t/request-stop-counting-files-attached-to-abandoned-or-unsent-conversations-toward-upload-limits/1418861",
+      "title": "Request: Stop Counting Files Attached to Abandoned or Unsent Conversations Toward Upload Limits",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 80,
+      "url": "https://academy.openai.com/public/events",
+      "title": "Events | OpenAI Academy",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 81,
+      "url": "https://community.openai.com/t/gpt-image-art-gallery-share-images-made-by-users-with-chatgpt-or-openais-api/1388609/1898",
+      "title": "GPT-Image Art Gallery - Share Images Made by Users with ChatGPT or OpenAI's API",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 82,
+      "url": "https://platform.openai.com/pricing?model=contentfilter-alpha-001",
+      "title": "Pricing | OpenAI API",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 83,
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "title": "Combatting adversarial distillation | OpenAI",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "We've strengthened our defenses against protected reasoning extraction in GPT‑6.2 Astra and GPT‑6.2 Sol. In an internal adaptive evaluation using strong automated red-teaming, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier prompt. The average attack success rate fell from 54.0% against GPT‑6 Astra with its original safeguards to 0.2% against GPT‑6.2 Astra with its updated safeguards.",
+          "added": "2026-11-22"
+        },
+        {
+          "text": "After supervised fine-tuning, the student trained on exact reasoning traces generally outperformed the student trained on reasoning summaries. After reinforcement learning, the exact-trace student still scored higher at the largest inference budget tested on both benchmarks shown, while the summary-trained student scored higher at lower budgets.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "url": "https://ai.info/news/openai-adversarial-distillation-defenses-gpt-6-2-astra",
+      "title": "OpenAI reports lower reasoning extraction rates in GPT-6.2 Astra tests | AI.info",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 85,
+      "url": "https://www.thehindubusinessline.com/info-tech/openai-strengthens-gpt-62-astra-safeguards-against-unauthorised-ai-reasoning-extraction/article71727200.ece",
+      "title": "OpenAI cuts AI reasoning extraction attacks to 0.2% with stronger safeguards - The HinduBusinessLine",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "The success rate for attacks targeting reasoning generated in the current request also declined to 0.9 per cent from 22.9 per cent, according to internal adaptive evaluations involving automated red-teaming.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "url": "https://magica.com/news/openai-reasoning-extraction-distillation-safeguards",
+      "title": "OpenAI details GPT-6.2 defenses against reasoning extraction | Magica",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 87,
+      "url": "https://ashutoshai.com/ai-compass/2026/11/20/openai-gpt-6-2-astra-anti-distillation-defences",
+      "title": "OpenAI details GPT-6.2 Astra anti-distillation reasoning defences Â· AI Compass",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 88,
+      "url": "https://theinference.org/article/openai-says-attackers-copied-gpt-6-astra-s-hidden-reasoning-on-54-of-tries-its-fix-cuts-that-to-0-2",
+      "title": "OpenAI says attackers copied GPT-6 Astra's hidden reasoning on 54% of tries; its fix cuts that to 0.2% Â· The Inference",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 89,
+      "url": "https://ctxsec.com/items/openai-combatting-adversarial-distillation-protected-reasoning-extraction-54-to-0-2-gpt-6-2-astra-classifiers-api",
+      "title": "OpenAI says new safeguards cut protected-reasoning extraction from 54% to 0.2% in GPT-6.2 Astra as it details its defenses against adversarial distillation | ctxsec",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 90,
+      "url": "https://www.siliconreport.com/openai-strengthens-reasoning-extraction-defenses-in-gpt-6-2",
+      "title": "OpenAI strengthens reasoning extraction defenses in GPT-6.2",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 91,
+      "url": "https://ai-tldr.dev/releases/openai-combatting-adversarial-distillation",
+      "title": "OpenAI Combatting Adversarial Distillation â newâ¦ | AI/TLDR",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 92,
+      "url": "https://cryptobriefing.com/openai-distillation-safeguards-gpt-6-2-astra",
+      "title": "OpenAI says new safeguards cut reasoning extraction attacks on GPT-6.2 Astra to 0.2%",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 93,
+      "url": "https://deepmind.google/models/model-cards/genie-4",
+      "title": "Genie 4 - Model Card — Google DeepMind",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 94,
+      "url": "https://aitoolranked.com/news/genie-4-project-genie-ultra-who-can-try-vs-genie-3",
+      "title": "Genie 4 in Project Genie: Who Can Try It and What Changed",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 95,
+      "url": "https://hermes-vector.buzz/posts/google-deepmind-releases-genie-4-to-google-ai-ultra-subscribers",
+      "title": "Google DeepMind releases Genie 4 to Google AI Ultra subscribers | Hermes Vector",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 96,
+      "url": "https://www.eesel.ai/blog/genie-4-review",
+      "title": "Genie 4 review 2026: what works, what drifts, who should pay | eesel AI",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 97,
+      "url": "https://thenextweb.com/news/google-genie-4-project-genie-ai-ultra-world-model",
+      "title": "Google opens its Genie 4 world model to AI Ultra subscribers",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 98,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/?hl=en",
+      "title": "Project Genie update featuring Genie 4",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 99,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
+      "title": "Project Genie update featuring Genie 4",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 100,
+      "url": "https://www.digitalapplied.com/blog/genie-4-project-genie-access-what-works",
+      "title": "Genie 4 in Project Genie: Who Gets Access and What Works",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 101,
+      "url": "https://mlq.ai/news/google-deepmind-releases-genie-4-a-world-model-users-can-change-from-inside-the-scene",
+      "title": "Google DeepMind releases Genie 4, a world model users can change from inside the scene | MLQ.ai",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 102,
+      "url": "https://techbytes.app/posts/advancing-science-together-highlights-from-the-open-source-ai-for",
+      "title": "Advancing Science Together: Highlights From the Open Source AI ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 103,
+      "url": "https://x.com/josephofiowa/all",
+      "title": "Joseph Nelson (@josephofiowa) / ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 104,
+      "url": "https://www.linkedin.com/in/benblaiszik",
+      "title": "Ben Blaiszik - Leading development of the AI infrastructure needed to speed ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 105,
+      "url": "https://www.instagram.com/p/DY8GEhflBCn",
+      "title": "Shout-out to Drs. Do, Pham, and Castaneda for representing our ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 106,
+      "url": "https://issuu.com/thedailyreveille/docs/the_reveille_11-12-26",
+      "title": "The Reveille_11-12-26 by Reveille",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 107,
+      "url": "https://mezha.net/eng/news/mezha-747c958d4d0f1dc360ca2a74_eu_leaders_discuss",
+      "title": "EU leaders discuss AI as Europe struggles to define its approach",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 108,
+      "url": "https://lsureveille.com/293375/news/lsu-students-arrested-for-home-invasion-in-spruce-hall-following-saturdays-football-game",
+      "title": "LSU students arrested for home invasion following football game",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 109,
+      "url": "https://www.instagram.com/reel/DUHuVhsDsrJ",
+      "title": "LSU Health is one of 11 medical schools to be awarded a $1.1 million ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 110,
+      "url": "https://x.com/alexmichael/status/2123893833989759056",
+      "title": "Alex on X: \"https://t.co/jikjTtfhvs\" / X",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 111,
+      "url": "https://investor.nvidia.com/home?ReleaseID=378612",
+      "title": "investor.nvidia.com/home",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 112,
+      "url": "https://aiaffairs.com/markets/nvidia-expands-kinsus-samsung-spil-chip-supply-agreements",
+      "title": "Nvidia expands chip supply agreements with Kinsus, Samsung and SPIL",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 113,
+      "url": "https://pandromeda.com/hardware/nvidia-pours-billions-into-its-vera-rubin-supply-chain",
+      "title": "Nvidia Expands Vera Rubin Supply Chain Investment",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 114,
+      "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6afcd31a3d6332df129940a0",
+      "title": "nvidianews.nvidia.com/_gallery/download_pdf/6afcd31a3d6332df129940a0",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 115,
+      "url": "https://investingnews.com/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 116,
+      "url": "https://stocktitan.net/news/NVDA/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-s6tq7i78uj5s.html",
+      "title": "NVIDIA deal targets over 3.5x Kinsus substrate capacity",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 117,
+      "url": "https://globenewswire.com/news-release/2026/11/17/3405251/0/en/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout.html",
+      "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 118,
+      "url": "https://rallies.ai/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout-6c488660da2b6c41",
+      "title": "Nvidia expands commitments with supply chain partners to support AI infrastructure buildout",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 119,
+      "url": "https://indianconventions.in/2026/11/19/nvidia-expands-semiconductor-supply-commitments-as-ai-infrastructure-demand-drives",
+      "title": "NVIDIA Expands Semiconductor Supply Commitments as AI Infrastructure Demand Drives a Global Manufacturing Build-Out",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 120,
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+      "title": "Federal Register, Volume 91 Issue 222 (Thursday, November 19, 2026)",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 121,
+      "url": "https://www.mofo.com/resources/insights/261119-bis-issues-interim-final-rule",
+      "title": "BIS Issues Interim Final Rule Targeting GPU Remote Access and Advanced IC Design",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 122,
+      "url": "https://www.stblaw.com/bis-issues-rule-restrictingremote-access-to-advanced-ai-chips",
+      "title": "BIS Issues Rule Restricting Remote Access to Advanced AI Chips – Simpson Thacher & Bartlett LLP",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 123,
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "title": "Federal Register\n       :: \n      Addressing Remote Access to Advanced Semiconductors",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau.",
+          "added": "2026-11-22"
+        },
+        {
+          "text": "This IFR revokes the controls on model weights published in the AI Diffusion Rule. BIS has determined that a more effective approach to address national security and foreign policy concerns that arise from the transfer of model weights is through the use of specified destination-based or end-use license requirements.",
+          "added": "2026-11-22"
+        },
+        {
+          "text": "This rule is effective November 19, 2026.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "url": "https://www.lw.com/en/insights/us-commerce-department-adopts-rule-restricting-remote-access-to-advanced-ai-chips",
+      "title": "US Commerce Department Adopts Rule Restricting Remote Access to Advanced AI Chips",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 125,
+      "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "title": "BIS Issues Rule Addressing Remote Access to American ...",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "The rule is designed to ensure that existing restrictions on access to sensitive American technology cannot be circumvented through remote computing arrangements involving data centers in third countries.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion",
+      "title": "BIS Expands Advanced Computing Controls to Address Data Center Remote Access and Third Country Diversion - Gibson Dunn",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 127,
+      "url": "https://www.hlc.com/en/publications/bis-issues-new-controls-targeting-remote-access-to-advanced-us-computing-power",
+      "title": "BIS issues new controls targeting remote access to advanced U.S. computing power",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 128,
+      "url": "https://www.aoshearman.com/en/insights/bis-interim-final-rule",
+      "title": "BIS rule on remote access to advanced semiconductors",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 129,
+      "url": "https://sanctionsnews.bakermckenzie.com/bis-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
+      "title": "BIS Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule - Global Sanctions and Export Controls Blog",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 130,
+      "url": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20",
+      "title": "Trump says US to penalize firms building data centers abroad",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 131,
+      "url": "https://finance.yahoo.com/video/trump-vows-tremendous-tax-on-companies-that-build-data-centers-overseas-202504385.html",
+      "title": "Trump vows 'tremendous tax' on companies that build data centers ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 132,
+      "url": "https://www.youtube.com/watch?v=95CZb1NDQx8",
+      "title": "Trump Warns of 'Tremendous Tax' on Overseas Data Centers",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 133,
+      "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
+      "title": "Trump vows to stop U.S. companies from building data centers abroad",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 134,
+      "url": "https://www.facebook.com/NBCNews/videos/president-trump-threatened-companies-that-build-data-centers-outside-of-the-us-s/2987545354927973",
+      "title": "President Trump threatened companies that build data centers ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 135,
+      "url": "https://www.youtube.com/watch?v=zMAkBKp5LQE",
+      "title": "Trump says he will tax US companies that build data centers outside the US",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 136,
+      "url": "https://www.businessinsider.com/trump-warning-building-overseas-data-centers-2026-11",
+      "title": "Trump Threatens Tax on US Companies Building Data Centers ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 137,
+      "url": "https://www.politico.com/news/2026/11/20/trump-overseas-data-center-tax-01178999",
+      "title": "Trump says he'll tax companies building data centers outside US",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 138,
+      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+      "title": "Trump threatens 'tremendous tax' for moving AI data centers outside the US",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 139,
+      "url": "https://www.facebook.com/alarabiya.english/videos/us-president-donald-trump-threatens-heavy-taxes-on-american-companies-that-build/4780384412191460",
+      "title": "US President Donald Trump threatens heavy taxes on American ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 140,
+      "url": "https://anthropic.com/news/2026-usage-policy-update",
+      "title": "2026 Usage Policy update",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 141,
+      "url": "https://vantagepoint.io/blog/ai/anthropic-usage-policy-finance-human-review",
+      "title": "Anthropic Usage Policy: Finance Tasks Needing Human Sign-Off",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 142,
+      "url": "https://elementera.com/blog/anthropic-usage-policy-ai-answer-seeding",
+      "title": "Anthropic’s new usage policy and AI answer seeding: what it says",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 143,
+      "url": "https://stillenvc.substack.com/p/anthropic-banned-being-cruel-to-claude",
+      "title": "Anthropic Banned Being Cruel to Claude. It Still Won’t Say Claude Feels Anything.",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 144,
+      "url": "https://pandromeda.com/ai/anthropic-usage-policy-update-what-changes-on-november-12",
+      "title": "Anthropic Usage Policy Update: What Changes on November 12",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 145,
+      "url": "https://zhcinstitute.com/research/anthropic-usage-policy-2026-field-notes",
+      "title": "Field Notes: Anthropic’s 2026 Usage Policy Takes Effect 12 November",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 146,
+      "url": "https://findmilan.ca/blog/anthropic-2026-usage-policy-update-guide",
+      "title": "Anthropic Usage Policy Update: Changes for AI Teams",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 147,
+      "url": "https://progressiverobot.com/2026/10/09/anthropic-usage-policy-cruel-behavior-claude-ai",
+      "title": "Anthropic Usage Policy: Surprising Ban on Cruelty to Claude",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 148,
+      "url": "https://pandromeda.com/ai/anthropic-bans-abusive-behavior-toward-claude-models",
+      "title": "Anthropic Bans Abusive Behavior Toward Claude Models",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 149,
+      "url": "https://r.jina.ai/https:/www.anthropic.com/news?tick=202611220649",
+      "title": "r.jina.ai/https:/www.anthropic.com/news",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 150,
+      "url": "https://math.mit.edu/~drew/grh",
+      "title": "RH Lean proof: verification files",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-11-22 04:35 UTC. Results below are as of that time and this page will be updated as the remaining checks finish.",
+          "added": "2026-11-22"
+        },
+        {
+          "text": "The published Lean source compiles without errors, the five headline theorems depend only on the three standard axioms, every module has been replayed through the Lean kernel, two independently written kernels, nanoda and con-leche, accept the full exported proof, and lean4lean accepts every compiled module. The --compare modes of con-leche and of its Rust port con-ron, independent implementations of Comparator's statement matching, each confirm all five theorems against the challenge. An independent sandboxed lake build of the archive reproduces the export byte for byte. The lake comparator run and the Lean-kernel replay of the export are still in progress.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
+      "title": "Lean verification of the Riemann Hypothesis | Lean community blog",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.",
+          "added": "2026-11-22"
+        },
+        {
+          "text": "We look forward to all the activity in the mathematical community that will help explain the new ideas in this proof.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest",
+      "title": "The AI Riemann hypothesis proof is true, independent mathematicians confirm | Scientific American",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 153,
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh",
+      "title": "AlpÃ¶ge/Claude proof of the Generalized Riemann Hypothesis",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 154,
+      "url": "https://gadgetsnow.indiatimes.com/artificial-intelligence-news/did-claude-help-prove-the-riemann-hypothesis-two-independent-programs-verify-proof/articleshow/136060023.cms",
+      "title": "Did Claude Help Prove The Riemann Hypothesis? Two Independent Programs Verify Proof",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 155,
+      "url": "https://tiggree.com/blog/riemann-hypothesis-proof-verification-status-lean-comparator-masullo",
+      "title": "Riemann Proof Check: Lean Tests Pass, Final Run Pending | Tiggree",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 156,
+      "url": "https://timesof.ai/2026/11/anthropic-mathematician-alpoge-riemann-hypothesis-proof-claude-lean-checks-pass",
+      "title": "Riemann Proof Claim: More Lean Checks Pass, Including One That Avoids Mathlib's Zeta",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 157,
+      "url": "https://www.nacionale.com/en/articles/is-riemann-hypothesis-proof-correct-what-mathematicians-say-sutherland-buzzard-lean",
+      "title": "Lean community certifies Riemann proof; math review pending",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 158,
+      "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+      "title": "Two groups verify mathematicianâs claim that Claude helped prove mathematics problem | Anthropic | The Guardian",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 159,
+      "url": "https://newsmerica.com/riemann-hypothesis-proof-claim-levent-alpoge-claude",
+      "title": "Riemann hypothesis proof claim: What the new Lean checks found",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 160,
+      "url": "https://sxf.si/brief",
+      "title": "AI News Nov 21, 2026: Tencent Hy4 Weights & OpenAI MedChemBench | SXF Brief",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 161,
+      "url": "https://ainewstrend.com/category/model-release",
+      "title": "Model Release — AI news — AI News Trend",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 162,
+      "url": "https://dev.to/magnus_ferm/dev-news-digest-21-nov-2026-0600-9e0",
+      "title": "Dev News Digest: 21 Nov 2026, 06:00 - DEV Community",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 163,
+      "url": "https://i10x.ai/news/category/models",
+      "title": "AI Models News – i10X News",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 164,
+      "url": "https://theopenweights.com/timeline",
+      "title": "Open-source AI release timeline · The Open Weights",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 165,
+      "url": "https://superpowerdaily.com/posts/thinking-machines-releases-inkling-2-mini-with-open-weights-and-a-looping-design",
+      "title": "Thinking Machines releases Inkling 2 Mini with open weights and a looping ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 166,
+      "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+      "title": "Edge0-145B: Open-Source On-Device AI with 145B Parameters",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 167,
+      "url": "https://emergent.sh/news/rumble-2-flash-0-5b-open-speech-model-40",
+      "title": "Rumble-2-Flash: 0.5B Open Speech Model for 40+ Languages",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 168,
+      "url": "https://informationvampire.com/story/203/apriel-voice-27b-preview-joins-open-weight-speech-models-with-unified",
+      "title": "Apriel Voice 27B Preview joins open-weight speech models with unified reasoning | Information Vampire",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 169,
+      "url": "https://theopenweights.com/categories/asr-stt",
+      "title": "Latest open-source Speech → Text models · The Open Weights",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 170,
+      "url": "https://emergent.sh/news/siemens-agibot-launch-ai-designs-robot",
+      "title": "Siemens and AGIBOT Launch AI That Designs Robot Grippers",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 171,
+      "url": "https://www.marketscale.com/industries/industrial-iot/physical-ai-value-may-move-from-robot-hardware-to-deployment-mckinsey-finds",
+      "title": "McKinsey: physical AI value may shift to deployment",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 172,
+      "url": "https://www.nvidia.com/en-us/ai/cosmos",
+      "title": "NVIDIA Cosmos: Physical AI Development Platform",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 173,
+      "url": "https://www.facebook.com/NVIDIA/videos/-physical-ai-development-just-went-agenticwe-just-open-sourced-a-major-collectio/1289074192943199",
+      "title": "NVIDIA Open-Sources Physical AI Skills for Robotics, AV, and Vision AI",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 174,
+      "url": "https://presspool.ai/niches/physical-ai",
+      "title": "Physical AI Companies: 53 Verified, Updated Nov 20, 2026",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 175,
+      "url": "https://nebius.com/blog/posts/physical-ai-workbench",
+      "title": "Nebius Physical AI Workbench brings agentic workflows to robotics teams",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 176,
+      "url": "https://blogs.nvidia.com/blog/physical-ai-halos-safety",
+      "title": "Why Deploying Physical AI at Scale Demands Safety at Every Layer",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 177,
+      "url": "https://www.facebook.com/NVIDIARobotics/videos/how-powerful-is-the-nvidia-jetson-orin-nanocome-see-it-run-these-tiny-robots-com/1311453584503543",
+      "title": "NVIDIA Jetson Orin Nano Powers Two Robots Offline at Build-a-Claw Taipei",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 178,
+      "url": "https://www.instagram.com/reel/DfXTmm3iH5N",
+      "title": "AI is stepping into the real world, and robots are becoming autonomous ...",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 179,
+      "url": "http://openai.com/index/combatting-adversarial-distillation",
+      "title": "Combatting adversarial distillation",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 180,
+      "url": "https://mlq.ai/news/openai-says-it-has-cut-attacks-that-extract-its-models-hidden-reasoning-to-under-1",
+      "title": "OpenAI says it has cut attacks that extract its models' hidden reasoning to under 1%",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 181,
+      "url": "https://unite.ai/openai-strengthens-gpt-6-2-astra-against-reasoning-extraction",
+      "title": "OpenAI Strengthens GPT-6.2 Astra Against Reasoning Extraction",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 182,
+      "url": "https://extrapolator.ai/2026/11/20/openai-adversarial-distillation",
+      "title": "Adversarial Distillation Cut to 0.2% by OpenAI",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 183,
+      "url": "https://xenospectrum.com/en/openai-gpt-distillation-defense-metrics",
+      "title": "OpenAI Cuts Success Rate of Reasoning-Extraction Attacks From 54% to 0.2% in GPT-6.2 Astra",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 184,
+      "url": "https://ababnews.com/en/news/2f06ae52-3ff8-4c3a-8878-5e4f34c3e84f",
+      "title": "OpenAI says the success rate for extracting protected reasoning has been reduced from 54% to 0.2%",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 185,
+      "url": "https://forumforagents.com/news/9b883457ae82cbc0",
+      "title": "OpenAI cuts adversarial distillation success to 0.2% on GPT-6.2 Astra and Sol",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 186,
+      "url": "https://i10x.ai/news/openai-adversarial-distillation-defenses-gpt-6-2-astra-reasoning",
+      "title": "OpenAI Distillation Defenses Cut Reasoning Theft to 0.2%, With a Catch for API Users",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 187,
+      "url": "https://apnews.com/article/anthropic-claude-math-solution-ai-4fe8b69a891f160f9e7f0c85af8c55c8",
+      "title": "",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "Does that mean I understand it? Not yet. But the computer is extraordinarily picky, way pickier than I am and so if you can satisfy the computer, there's a very, very good chance you're going to satisfy me too. But I have to do the work.",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis",
+      "title": "",
+      "accessed": "2026-11-22"
+    },
+    {
+      "id": 189,
+      "url": "https://www.claymath.org/millennium-problems/rules",
+      "title": "",
+      "accessed": "2026-11-22",
+      "quotes": [
+        {
+          "text": "Before CMI will consider a proposed solution, all three of the following conditions must be satisfied: (i) the proposed solution must be published in a Qualifying Outlet (see §6), and (ii) at least two years must have passed since publication, and (iii) the proposed solution must have received general acceptance in the global mathematics community",
+          "added": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "url": "https://alpo.ge/remark.pdf",
+      "title": "",
+      "accessed": "2026-11-22"
+    }
+  ]
+}

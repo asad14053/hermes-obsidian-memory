@@ -4,18 +4,18 @@ projects: [AIVC, GeneBridge]
 week_of: 2026-11-09
 status: active
 created: 2026-11-09
-last_updated: 2026-11-09
+last_updated: 2026-11-14
 confidence: medium
 previous_strategy: "[[09_Planning/weekly-strategies/2026-11-02-AIVC-GeneBridge-weekly-strategy]]"
 latest_nih_review: "[[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review]]"
-latest_literature_radar: "[[02_Projects/AIVC/literature/2026-11-06-literature-radar]]"
+latest_literature_radar: "[[02_Projects/AIVC/literature/2026-11-13-literature-radar]]"
 ---
 
 # Weekly research strategy — AIVC / GeneBridge
 
 ## PI judgment
 
-The three scientific gates from last week remain undocumented as complete. The November 8 mock NIA review is still **Overall Impact 8/9 — STAGNANT**: no aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, or committed training/independence package was found. Current GeneBridge numerical summaries and ENVI leadership remain historical and marked `VERIFY`; AIVC still has no confirmed result set. The November 6 literature radar adds strong architecture comparators and audit controls, but no applicant-generated evidence and no schizophrenia-specific result that changes execution order.
+The three scientific gates from last week remain undocumented as complete. The November 8 mock NIA review is still **Overall Impact 8/9 — STAGNANT**: no aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, or committed training/independence package was found. Current GeneBridge numerical summaries and ENVI leadership remain historical and marked `VERIFY`; AIVC still has no confirmed result set. The November 9–13 literature radars add delta-space, support-distance, intervention-validation and model-boundary controls, but no applicant-generated evidence and no schizophrenia-specific result that changes execution order.
 
 Do not create new aims to escape unfinished work. This week has three sequential priorities. Priority #1 is a two-working-day decision gate. Priority #2 receives the main analysis effort. Priority #3 starts only after the GeneBridge donor, exclusion, method, and fold manifests are frozen. Canonical AIVC remains SCZ-centered; aging/AD remains a separate NIA feasibility branch unless explicitly adopted later.
 

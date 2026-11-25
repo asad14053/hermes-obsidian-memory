@@ -1,0 +1,475 @@
+{
+  "site:mof.gov.bd CNEE FSRU Kutubjom 12 November 2026": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "http://mof.gov.bd",
+          "title": "হোম | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "১২-১১-২০২৬ **নতুন** **সাধারণ**",
+          "position": 1
+        },
+        {
+          "url": "http://mof.gov.bd/pages/static-pages/694032f135ce18e1c0564839",
+          "title": "বাজেটর সংক্ষিপ্তসার (আর্কাইভ) | পাতা | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "[ বাংলাদেশ জাতীয় তথ্য বাতায়ন ](http://bangladesh.gov.bd)",
+          "position": 2
+        },
+        {
+          "url": "http://mof.gov.bd/pages/notification-circulars",
+          "title": "বিজ্ঞপ্তি ও প্রজ্ঞাপন | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "[ বাংলাদেশ জাতীয় তথ্য বাতায়ন ](http://bangladesh.gov.bd)\n\n১ | চাকরি (বেতন ও ভাতাদি) আদেশ,২০২৬ অনুযায়ী শ্রান্তি ও বিনোদন ভাতা প্রাপ্যতার বিষয়ে স্পষ্টীকরণ। |",
+          "position": 3
+        },
+        {
+          "url": "http://mof.gov.bd/site/view/sitemap/Site-Map",
+          "title": "Finance Division, Ministry of Finance",
+          "description": "Wellcome to National Portal Finance Division, Ministry of Finance Government of the People's Republic of Bangladesh",
+          "position": 4
+        },
+        {
+          "url": "https://mof.gov.bd/site/view/officer_list/List-of-Officers",
+          "title": "কর্মকর্তাবৃন্দ | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "![](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/1/05e9e96c-bdb7-4bd8-8cdc-8661604b2a86.jpeg)\n| নাম | আমির খসরু মাহমুদ চৌধুরী |\n|---|---|\n| পদবি | |\n| অফিস | মাননীয় মন্ত্রীর দপ্তর |\n| ইমেইল |\n\nfatematuz21@gmail.com |\n\nmunshiislam12345f@ gmail.com",
+          "position": 5
+        },
+        {
+          "url": "https://mof.gov.bd/pages/budget-mofs?filters=%7B%22budget_category%22:%2269402ff43a9d8304af772aae%22,%22budget_year%22:%22695b656b29b978dc56937fcf%22%7D",
+          "title": "বাজেট (MoF) | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "Fiscal Year\nBudget Category\n| নং | শিরোনাম | অর্থবছর | বাজেট ক্যাটাগরী | ফাইল সমূহ (বাংলা) | কার্যকলাপ |\n\n[ ** ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/5/31203a0f-b1a0-47cf-a8d3-0b11a551dcb5.pdf) | [দেখুন](/pages/budget-mofs/মাধ্যমিক-ও-উচ্চ-শিক্ষা-বিভাগ-431be2-69403253c4774958d7b4a550) |",
+          "position": 6
+        },
+        {
+          "url": "http://mof.gov.bd/pages/common-documents/mr-md-tajul-islam-20529-deputy-secretary-passport-no-e00125137-finance-division-to-visit-saudi-arabia-for-performing-umrah-hajj-uqr35p-6a5db35623142f2e0fa65237",
+          "title": "Mr. Md Tajul Islam (20529), Deputy Secretary (Passport No: E00125137), Finance Division To Visit Saudi Arabia For Performing Umrah Hajj. | কমন ডকুমেন্ট",
+          "description": "## Mr. Md Tajul Islam (20529), Deputy Secretary (Passport No: E00125137), Finance Division to visit Saudi Arabia for Performing Umrah Hajj.",
+          "position": 7
+        },
+        {
+          "url": "https://mof.gov.bd/site/view/budget_mof/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A7%A8%E0%A7%AB",
+          "title": "সমস্যা হয়েছে | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "কারিগরি সহায়তা",
+          "position": 8
+        },
+        {
+          "url": "https://mof.gov.bd/site/view/information_officers/Designated-Offi--&-Appellate-Autho-",
+          "title": "তথ্য কর্মকর্তা | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",
+          "description": "| মোবাইল: | |\n| ইমেইল: | admin-1@finance.gov.bd |\n\n| মোবাইল: | |\n| ইমেইল: | secretary@finance.gov.bd |",
+          "position": 9
+        }
+      ]
+    }
+  },
+  "site:finance.gov.bd CNEE FSRU Maheshkhali November 2026": {
+    "success": false,
+    "error": "Keyless Exa search failed: Unrecognized MCP response shape. Set EXA_API_KEY (https://exa.ai) or another web backend via `hermes tools` for reliable service."
+  },
+  "site:pressinform.gov.bd CNEE FSRU 12 November 2026": {
+    "success": true,
+    "data": {
+      "web": []
+    }
+  },
+  "site:cabinet.gov.bd CNEE FSRU November 2026": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "http://cabinet.gov.bd/pages/office-heads/%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-vac8od-6993e6744259fe21a95f5645",
+          "title": "প্রধানমন্ত্রী | অফিস প্রধান | মন্ত্রিপরিষদ বিভাগ",
+          "description": "কনটেন্টটি শেষ হাল-নাগাদ করা হয়েছে: মঙ্গলবার, ১০ নভেম্বর, ২০২৬ এ ০১:৩৬ PM",
+          "position": 1
+        },
+        {
+          "url": "http://cabinet.gov.bd/pages/static-pages/%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%93-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%97%E0%A6%A3-027qky-69957f3d5bf6104b4cc91e7c",
+          "title": "প্রধানমন্ত্রী ও মন্ত্রিগণ | পাতা | মন্ত্রিপরিষদ বিভাগ",
+          "description": "![](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-cabinet/2026/1/01d1c2c2-22e8-4016-9271-622badc7bc10.png) |",
+          "position": 2
+        },
+        {
+          "url": "http://cabinet.gov.bd",
+          "title": "হোম | মন্ত্রিপরিষদ বিভাগ",
+          "description": "০৪-১১-২০২৬ **সাধারণ**",
+          "position": 3
+        },
+        {
+          "url": "https://gpms.cabinet.gov.bd",
+          "title": "GPMS - Governance Performance Monitoring System",
+          "description": "Governance Performance Monitoring System",
+          "position": 4
+        },
+        {
+          "url": "https://egov.cabinet.gov.bd",
+          "title": "egov.cabinet.gov.bd",
+          "description": "**Parse error**: syntax error, unexpected '<<' (T_SL), expecting end of file in **/var/www/html/app/Helpers/helpers.php** on line **2032**",
+          "position": 5
+        },
+        {
+          "url": "http://cabinet.gov.bd/pages/notices",
+          "title": "নোটিশ | মন্ত্রিপরিষদ বিভাগ",
+          "description": "[ বাংলাদেশ জাতীয় তথ্য বাতায়ন ](http://bangladesh.gov.bd)\n## নোটিশ\n| নং | শিরোনাম | ফাইল সমূহ | ইমেজ | প্রকাশের তারিখ | কার্যকলাপ |",
+          "position": 6
+        },
+        {
+          "url": "http://cabinet.gov.bd/views/independence-awardees",
+          "title": "স্বাধীনতা পুরস্কারপ্রাপ্ত ব্যক্তি/প্রতিষ্ঠানের তালিকা | মন্ত্রিপরিষদ বিভাগ",
+          "description": "[ বাংলাদেশ জাতীয় তথ্য বাতায়ন ](http://bangladesh.gov.bd)",
+          "position": 7
+        },
+        {
+          "url": "https://cabinet.gov.bd/pages/notification-circulars/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%A8-%E0%A6%86%E0%A6%87%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC%E0%A6%8F%E0%A6%B0-%E0%A6%96%E0%A6%B8%E0%A7%9C%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%9A%E0%A7%82%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A6%AD%E0%A6%BE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%AA%E0%A6%A8-htcy6l-6a45f0fe10512a7b70ce58c3",
+          "title": "'সাইবার সুরক্ষা (সংশোধন) আইন, ২০২৬'এর খসড়া পর্যালোচনা ও চূড়ান্তকরণের জন্য মন্ত্রিসভা কমিটি গঠন সংক্রান্ত প্রজ্ঞাপন | বিজ্ঞপ্তি ও প্রজ্ঞাপন | মন্ত্রিপরিষদ বিভাগ",
+          "description": "## 'সাইবার সুরক্ষা (সংশোধন) আইন, ২০২৬'এর খসড়া পর্যালোচনা ও চূড়ান্তকরণের জন্য মন্ত্রিসভা কমিটি গঠন সংক্রান্ত প্রজ্ঞাপন",
+          "position": 8
+        },
+        {
+          "url": "http://webmail.cabinet.gov.bd",
+          "title": "Login",
+          "description": "![](/icons/ecblank.gif) Please identify yourself: |\n|---|---|---|\n|",
+          "position": 9
+        },
+        {
+          "url": "http://cabinet.gov.bd/pages/officers",
+          "title": "কর্মকর্তাবৃন্দ | মন্ত্রিপরিষদ বিভাগ",
+          "description": "![](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-cabinet/2026/1/1abbb9c5-f179-440f-8c56-f57a1a45a8bd.jpeg)",
+          "position": 10
+        }
+      ],
+      "served_by": "keenable"
+    }
+  },
+  "\"CNEE\" \"Tk 12,324 crore\" Bangladesh FSRU": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://thedailystar.net/news/bangladesh/news/proposal-3rd-lng-terminal-sent-back-4299076",
+          "title": "Proposal for 3rd LNG terminal sent back",
+          "description": "At a virtual meeting chaired by Finance Minister Amir Khosru Mahmud Chowdhury on Tuesday, the proposal to establish the floating storage and regasification unit (FSRU) by China National Energy Engineering & Construction (CNEE) under the government-to-government (G2G) method was placed.\n\nCNEE submitted the proposal on June 19 for the offshore LNG terminal under a build-own-operate model, with a base regasification capacity of 600 million cubic feet per day (mmcfd) and a peak capacity of 750 mmcfd.\nA comparison by The Daily Star found large portions of the proposal closely mirror another proposal submitted just 38 days earlier by US-based company NS Energy Navigation, whose chief executive is the grandson of Brahmanbaria-4 MP Mushfiqur Rahman, also the chairman of the parliamentary standing committee on the finance ministry.\nThe similarities are so extensive that a project map in CNEE’s June 19 proposal still carries the name of the earlier proposer: “Proposed NS Energy FSRU”.\nThe total cost of the proposed project has been estimated at Tk 12,324 crore for a 15-year term or Tk 13,161 crore for a 20-year term.\n\nUnder the 15-year arrangement, CNEE will charge $3,42,000 per day for the FSRU.\n\nThe committee calculated the value of Petrobangla’s payment obligation for the 15-year option at $1.002 billion, equivalent to Tk 12,324 crore, at a 12 percent discount rate.",
+          "position": 1
+        },
+        {
+          "url": "https://thedailystar.net/news/bangladesh/news/govt-approves-chinese-fsru-project-despite-higher-cost-4322641",
+          "title": "Govt approves Chinese FSRU project despite higher cost",
+          "description": "Chinese state-owned company,\n\nUnder the proposed arrangement, China National Energy Engineering & Construction (CNEE) will establish the floating storage and regasification unit (FSRU) at an estimated cost of Tk 12,324 crore for 15 years or Tk 13,161 crore for 20 years.\n\nUnder the 15-year arrangement, CNEE will charge $342,000 a day, compared with $254,000 for Excelerate Energy’s terminal and $249,115 for Summit LNG’s terminal.\n\nBangladesh currently operates two FSRUs, both located in Moheshkhali, with a combined regasification capacity of around 1,100 mmcfd. The proposed Kutubjom terminal is expected to bring the capacity to 1,700 mmcfd.",
+          "position": 2
+        },
+        {
+          "url": "https://theportjournal.com/article/bangladesh-approves-600-mmcfd-floating-lng-terminal-at-moheshkhali",
+          "title": "Bangladesh approves 600 mmcfd floating LNG terminal at Moheshkhali",
+          "description": "Bangladesh on 12 November approved a proposal from China National Energy Engineering and Construction Co Ltd (CNEE) to develop the country’s third floating liquefied natural gas (LNG) terminal. The facility will be built off Kutubjum in Moheshkhali, Cox’s Bazar, to expand import capacity as a persistent gas shortage affects power generation and industry.\nThe proposed floating storage and regasification unit (FSRU) will receive LNG from carriers, store it and convert it back into gas for delivery to Bangladesh’s national transmission network. It will have a standard regasification capacity of 600 million cubic feet per day (mmcfd), with peak output of 750 mmcfd. CNEE’s proposal envisages operations starting in 2028.\n\nThe Cabinet Committee on Government Purchase cleared the state-owned Chinese company’s proposal under a government-to-government arrangement. The proposal sets out two options, costing Tk 123.24 billion (Tk 12,324 crore) over 15 years or Tk 131.61 billion (Tk 13,161 crore) over 20 years. The committee had deferred the proposal in October to review its financial terms and approved it in November at the proposed cost.",
+          "position": 3
+        },
+        {
+          "url": "https://thedailystar.net/news/bangladesh/news/bangladesh-set-pay-35-37-more-third-fsru-4265091",
+          "title": "Bangladesh set to pay 35-37% more for third FSRU",
+          "description": "On June 19, China National Energy Engineering & Construction Co (CNEE) submitted a proposal for an offshore LNG terminal at Kutubjom in Maheshkhali under a build-own-operate model, with a base regasification capacity of 600 mmcfd and a peak capacity of 750 mmcfd.\nUnder the 15-year arrangement, CNEE will charge $3,42,000 per day for the floating storage and regasification unit (FSRU).\n\nThe committee calculated the value of Petrobangla’s payment obligation for the 15-year option at $1.002 billion, equivalent to Tk 12,324 crore, at a 12 percent discount rate.",
+          "position": 4
+        },
+        {
+          "url": "https://unb.com.bd/category/Bangladesh/proposal-for-tk-13161cr-lng-terminal-withdrawn-from-ccgp-meeting/197845",
+          "title": "Proposal for Tk 13,161cr LNG terminal withdrawn from CCGP meeting",
+          "description": "A proposal to approve a bid by China National Energy Engineering & Construction Co Ltd (CNEE) to establish a floating storage and regasification unit (FSRU) at Maheshkhali in Cox’s Bazar was withdrawn from the Cabinet Committee on Government Purchase (CCGP) meeting on Wednesday.\nThe government-to-government (G2G) arrangement of the proposed contract was estimated to cost around Tk 12,324 crore over 15 years or Tk 13,161 crore over 20 years, according to the official document.\n\nThe proposed terminal is intended to become Bangladesh’s third FSRU, expanding the country’s capacity to import liquefied natural gas (LNG) as domestic gas production declines and demand from power plants, industries and other consumers continues to exceed available supplies.\n\nCNEE submitted its proposal on June 19, with a proposed daily charge of US$ 342,000 under the 15-year arrangement, according to a media report.",
+          "position": 5
+        },
+        {
+          "url": "https://today.thefinancialexpress.com.bd/print/consultancy-fees-see-5248pc-hike-1792000442",
+          "title": "Consultancy fees see 52.48pc hike",
+          "description": "UNB adds: A proposal to approve a bid by China National Energy Engineering & Construction Co Ltd (CNEE) to establish a floating storage and regasification unit (FSRU) at Maheshkhali in Cox's Bazar was withdrawn from the meeting.\nThe government-to-government (G2G) arrangement of the proposed contract was estimated to cost around Tk 12,324 crore over 15 years or Tk 13,161 crore over 20 years, according to the official document.\nHowever, no specific reason for the withdrawal was stated in the information available on the meeting's decision.\nThe proposed terminal is intended to become Bangladesh's third FSRU, expanding the country's capacity to import liquefied natural gas (LNG) as domestic gas production declines and demand from power plants, industries and other consumers continues to exceed available supplies.",
+          "position": 6
+        },
+        {
+          "url": "https://en.bddigest.com/dream-of-building-five-lng-terminals-for-the-cost-of-one-remains-unfulfilled-as-costs-of-third-lng-terminal-rise-by-35-37",
+          "title": "Dream of Building Five LNG Terminals for the Cost of One Remains Unfulfilled as Costs of Third LNG Terminal Rise by 35–37%",
+          "description": "This time, Bangladesh is going to pay a Chinese state-owned company a fee of 35 to 37 percent higher than the current rate paid for regasification services for the proposed third floating LNG terminal.\nChina National Energy Engineering and Construction Company (CNEC) has proposed to build an offshore LNG terminal with a capacity of 600 to 750 MMCFD at Qutubjom in Maheshkhali.\nTheir daily fee for a 15-year contract under the build-own-operate (BOO) model is $342,000.\n\nCompared to the fees of the currently operating terminals, CNEE’s proposed figure is higher. Accelerate Energy receives $254,000 per day, while Summit LNG Terminal’s daily fee is $249,115. Therefore, CNEE’s proposal is about 34.6 percent higher than Accelerate’s fee and about 37.3 percent higher than Summit’s fee.\n\nCNEE has reduced its initial offer at several stages of negotiations. Initially, they were asking for $354,174 per day.\nThe seven-member negotiating committee led by Petrobangla Chairman Md. Abdul Mannan has recommended the government to accept two options: $342,000 per day for 15 years under the BOO model, or $329,000 per day for 20 years. The total financial obligation of this agreement will be about Tk 12,324 crore.\nCNEE cited the war situation and the high cost of shipbuilding equipment in the international market as reasons for the increased fees.",
+          "position": 7
+        },
+        {
+          "url": "https://en.dailyinqilab.com/chinas-proposal-for-third-lng-terminal-under-review",
+          "title": "China’s Proposal for Third LNG Terminal Under Review",
+          "description": "Bangladesh is reviewing a proposal from China to install a third floating storage and regasification unit (FSRU) at Kutubjom in Maheshkhali, Cox’s Bazar, amid rising energy demand. The proposal submitted by a Chinese state-owned company has already received in-principle approval.\n\nThe proposal was listed for discussion at the government procurement meeting. According to the agenda, the committee was scheduled to consider approving the bid submitted by China National Energy Engineering and Construction Co Ltd (CNEE) to install the Kutubjom FSRU in Maheshkhali under a government-to-government (G2G) arrangement.\nDocuments from the Energy and Mineral Resources Division identify CNEE as the recommended bidder. The company proposed a cost of around Tk 12,324 crore for a 15-year contract or Tk 13,161 crore for a 20-year contract.\n\nOn June 19, CNEE submitted a proposal to build an offshore LNG terminal at Kutubjom, with a daily regasification capacity of 600 million cubic feet and a maximum capacity of 750 million cubic feet.",
+          "position": 8
+        },
+        {
+          "url": "https://thevoice.news/323519/bangladesh-moves-toward-costlier-chinese-lng-terminal-after-scrapping-summit-project",
+          "title": "Bangladesh Moves Toward Costlier Chinese LNG Terminal | TVN",
+          "description": "The proposed deal would allow China National Energy Engineering & Construction Co. Ltd., or CNEE, to develop and operate a floating storage and regasification unit, or FSRU, at Kutubjom in Maheshkhali under a government-to-government arrangement.\nUnder one option recommended by a government negotiation committee, Bangladesh would pay CNEE $342,000 a day for 15 years — about 35% to 37% more than the daily fees currently paid to the country’s two operating LNG terminals.\n\nCNEE submitted its proposal on June 19 to develop an offshore LNG terminal with a base regasification capacity of 600 million cubic feet per day, or mmcfd, and a peak capacity of 750 mmcfd.\nThe seven-member government negotiation committee has placed two options before the authorities: a 15-year agreement at $342,000 a day or a 20-year agreement at $329,000 a day.\n\nThe committee estimated Petrobangla’s payment obligation under the 15-year option at about $1.002 billion, or approximately Tk 12,324 crore at a 12% discount rate.",
+          "position": 9
+        },
+        {
+          "url": "https://europesays.com/3235366",
+          "title": "Bangladesh Third FSRU Regasification Fee | Bangladesh set to pay 35-37% more for third FSRU - EUROPE SAYS",
+          "description": "On June 19, China National Energy Engineering & Construction Co (CNEE) submitted a proposal for an offshore LNG terminal at Kutubjom in Maheshkhali under a build-own-operate model, with a base regasification capacity of 600 mmcfd and a peak capacity of 750 mmcfd.\nUnder the 15-year arrangement, CNEE will charge $3,42,000 per day for the floating storage and regasification unit (FSRU).\n\nThe rush comes as the Chinese state-owned engineering firm said the FSRU could be commissioned by September-October 2028 provided the letter of intent is issued by July 2026 and project agreements are signed by September 2026, according to the proposal seen by The Daily Star.\n\nThe committee calculated the value of Petrobangla’s payment obligation for the 15-year option at $1.002 billion, equivalent to Tk 12,324 crore, at a 12 percent discount rate.",
+          "position": 10
+        }
+      ]
+    }
+  },
+  "\"S.R.O. No. 404\" Bangladesh Union Parishad 2026 amendment": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://www.hailakochi.com/articles/kochi-property-registration-stamp-duty-cost",
+          "title": "What It Really Costs to Register a Flat in Kochi | Haila Kochi",
+          "description": "The department runs online applications through its PEARL portal and publishes the ready reckoner at registration.kerala.gov.in. Open both before you meet anyone who wants to explain the charges to you: secondary websites contradict each other badly on the gift and partition rates. The reckoner settles those. It does not carry the flat concession, though: that sits in a separate order published as S.R.O. No. 404/2023, filed under the G.O. listings on the same site.",
+          "position": 1
+        },
+        {
+          "url": "http://indiankanoon.org/doc/128105030/",
+          "title": "K. Premerajan vs State Of Kerala on 18 December, 2007",
+          "description": "3. The State Government, in exercise of the power conferred by Section 10 of the Kerala General Sales Tax Act, and in supersession of notifications mentioned in the Schedule, having considered it necessary in public interest, has issued Notification S.R.O. No. 1729 of 1993, granting tax exemptions to industrial units and/or reduction in the rate of tax payable on the sale or purchase, as the case may be, of goods by such industrial units, subject to conditions and restrictions specified in the notification. By S.R.O. No. 404 of 1994, Clause (x) is inserted in the notification with effect from April 1, 1994. ... This notification is made applicable to small-scale industrial units, medium and large scale units and sick small-scale industrial units. ... 404 of 1994 with effect from April 1, 1994. In view of the said insertion in the Explanation, though certain industrial units which were eligible for exemption/concession in the rate of tax payable under the Act on the sale or purchase of goods in ... No. 404 of 1994 with effect from April 1, 1994, was in exercise of the power granted by the Legislature to the State Government under Sub-section (3) of Section 10 of the Act. ... Needless to say that it cannot be done in a revision petition filed against the orders passed by the Tribunal before this court. That being the factual position, the notification S.R.O.",
+          "position": 2
+        },
+        {
+          "url": "https://egazette.odisha.gov.in/Archival_ControllerEW/download_gazette_weekly/19",
+          "title": "PUBLISHED BY AUTHORITY",
+          "description": "Government are satisfied that public interest requires declaration of the Odisha State Co-operative Milk Producerâs Federation Ltd. (OMFED), ... and its Units operating in different districts in the State of Odisha to be a Public Utility Services.",
+          "position": 3
+        },
+        {
+          "url": "https://courtkutchehry.com/judgments/palma-bread-and-pastries-appellant-hash-state-of-kerala-respondent",
+          "title": "Palma Bread and Pastries Vs State of Kerala  Â· CourtKutchehry",
+          "description": "G. Sivarajan, J.âAll these tax revision cases are filed by the same assessee against the common order of the Sales Tax Appellate Tribunal, Additional Bench I, Palakkad, in T.A. Nos. 398, 399 and 400 of 2000. The assessee is engaged in the business of manufacture and sale of bread and bakery items. The assessment years concerned are 1994-95, 1995-96 and 1996-97. In the assessment for the aforesaid three years the assessee claimed exemption from payment of sales tax on the basis of notifications issued u/s 10 of the Kerala General Sales Tax Act, 1963 (for short \"the Act\"). The assessee had obtained an eligibility certificate dated August 18, 1994 from the District Level Committee of sales tax exemption to small-scale industrial units. As per the eligibility certificate the assessee is entitled to exemption from payment of sales tax up to an amount of Rs. 6,55,942 in respect of the sale of bakery items manufactured by it for the period from June 19, 1993 to June 18, 2000. The assessing authority, however, rejected the claim for exemption made by the assessee on the ground that the said exemption was taken away by Notification S.R.O. No. 404/94. The first appellate authority dismissed the appeals filed by the assessee for all the three years. The Appellate Tribunal also confirmed the order of the two authorities in further appeals. ... The learned Counsel appearing for the assessee submits that the assessee is entitled to exemption from payment of sales tax under Notification S.R.O. No. 1729/93 and that the amendment made to the said Notification by S.R.O. No. 404/94 taking away the exemption will not apply to the assessee. The counsel in support of the above relied on a speech made by the Finance Minister on the floor of the assembly. The counsel further submitted that the principles of promissory estoppel enunciated by the Supreme Court in Pournami Oil Mills v. State of Kerala [1987] 65 STC 1, would squarely apply to the assessee''s case. He further submitted that an eligibility certificate issued by the competent authority under the notification is valid and binding on the authorities under the Act and since the said certificate has not been cancelled by the competent authority the denial of exemption from payment of sales tax for the three years in question is illegal and unjustified. ... The learned Government Pleader appearing for the respondent submitted that in view of the amendment to the Notification S.R.O. No. 1729/93 made by Notification S.R.O. No. 404/94 the petitioner is not entitled to the exemption for the period from April 1, 1994. The Government Pleader further submitted that the principles of promissory estoppel has no application in this case. He also relied on the decisions of the Supreme Court in State of Orissa Vs. M/s. ... Ltd. and Others, and State of Rajasthan v. Mahaveer Oil Industries [1999] 115 STC 29 raj. ... We have perused the order of the Tribunal as well as the orders of the assessing authority and of the first appellate authority. The assessing authority had originally completed the assessments for all the three years and granted the exemption allowed in the eligibility certificate. The assessment was reopened on the basis of Notification S.R.O. No. 404/94. Exemption claimed was denied in the reassessment order. The first appellate authority affirmed the said order relying on the said notification. Though the assessee had claimed that it is entitled to exemption from payment of sales tax under S.R.O. No. 1729/93 on the basis of the eligibility certificate already granted for the full period, the Tribunal had rejected the same on the ground that S.R.O. No. 404/94 took away the benefit in respect of biscuit manufacturing units from April 1, 1994. The Tribunal did not accept the contention of the assessee that the department is bound by the principle of promissory estoppel. Reliance placed by the assessee on annexure 5 circular and annexure 6 of notification were not found favour with. ... In this case, admittedly the assessee is engaged in the manufacture and sale of bakery items. It was registered as a small-scale industrial unit provisionally with effect from June 25, 1992 and permanent registration was granted evidenced by annexure 1 certificate. The product manufactured by the assessee is shown as bakery items. The assessee had started commercial production of bakery items on June 19, 1993. The eligibility certificate also gives the details of the items manufactured as bakery items. The eligibility certificate is dated August 18, 1994. The exemption period is from June 19, 1993 to June 18, 2000. Admittedly the eligibility certificate has not been cancelled or varied. So far as the assessing authority is concerned, he is not entitled to grant any exemption under the notification unless the assessee produces an eligibility certificate issued by the competent authority under the notification. Once such an eligibility certificate is obtained and produced the assessing authority has no option but to accept the same and to pass assessment order taking into account the items concerned, period of exemption and the amount of exemption allowed in the said certificate. If the assessing authority had any doubt either with regard to the genuineness of the eligibility certificate or with regard to the entitlement of the assessee to get the benefit of the notification in respect of the eligibility, certainly it is a matter for the assessing authority to raise the same before the competent authority who issued the eligibility certificate. In other words so long as the eligibility certificate issued by the competent authority is in force it is not a matter for the authorities and for the Tribunal to consider the question of entitlement to exemption under the notification. However, it is a matter for consideration as to whether as a result of an amendment by way of a notification u/s 10 of the Act withdrawing the benefit granted under an earlier notification the exemption already granted by the competent authority by issuing an eligibility certificate can be denied prospectively as done in the instant case. It is also a matter for consideration by the authorities as to whether the principle of promissory estoppel laid down by the Supreme Court in Pournami Oil Mills and Others Vs. State of Kerala and Another, mentioned above and other cases will apply to this particular case. In this case we notice that the assessing authority and the two appellate authorities had taken the view that since the benefit under Notification S.R.O. No. 1729/93 was taken away by S.R.O. No. 404/94 from April 1, 1994, the assessee is not entitled to the benefit of the eligibility certificate already granted for a period beyond April 1, 1994. The principle of promissory estoppel pleaded by the assessee was rejected on the ground that the assessee had set up the unit and started commercial production prior to the date of Notification S.R.O. No. 1729/93. It appears that the Tribunal has not kept in mind that even before the Notification S.R.O. No. 1729/93 exemption was granted to a small-scale industrial unit without any break till the supersession of the Notification S.R.O. No. 499/ 90 by S.R.O. No. 1729/93. Here it is relevant to refer to clause 12 of the S.R.O. No. 1729/93 which clearly provides that the industrial units which have been set up prior to the April 1, 1993 in pursuance of notifications mentioned in the Schedule, and as are entitled to claim any concession under any of them, shall continue to enjoy such concessions whichever is applicable in each case, notwithstanding that they have been superseded by this notification, and any proceedings pending or any application for concession to be filed in pursuance of such notification, shall be disposed of in accordance with the provisions contained in such notifications. It is further relevant to note that the Notification S.R.O. No. 499/90 is specifically mentioned in the Schedule. Since the assessee had set up the small-scale industrial unit and started commercial production prior to November 4, 1993, i.e., the date of Notification S.R.O. No. 1729/93, the notification that applied to the assessee is the Notification S.R.O. No. 499/90 as amended by S.R.O. No. 521/92. It must be noted that the eligibility certificate dated August 18, 1994 was granted to the assessee under the said notification. Therefore, the reasoning of the Tribunal that the principle of promissory estoppel will not apply to the case of the assessee does not appear to be correct. However, it must be noted that the question of promissory estoppel will depend on factual foundation. It does not appear that the assessee had placed all relevant facts for the application of the principles of promissory estoppel laid down by the Supreme Court in Pournami Oil Mills and Others Vs. State of Kerala and Another, mentioned above. Anyhow, we are of the view that the Tribunal had not properly adverted to all relevant matters while disposing of appeals which are the subject-matter of these revisions. In these circumstances, we set aside the common order of the Sales Tax Appellate Tribunal in T.A Nos. 398, 399 and 400 of 2000 and direct the Tribunal to consider the matter afresh in the light of the observations made hereinabove. It is open to the assessee to produce all materials in the form of an additional affidavit as contemplated by the Appellate Tribunal Regulations before the Tribunal and also to rely on the decisions having bearing on the questions. We note here the crucial points to be considered--(1) in a case where an eligibility certificate has been issued by the competent authority under the notification whether is it open to the assessing authority or to the appellate authorities to deny the benefit of exemption without cancelling or varying the eligibility certificate in spite of the Notification S.R.O. No. 404/94. In other words whether a subsequent notification taking away the benefit of tax exemption prospectively can nullify the exemption already granted by issuing the eligibility certificate without it being cancelled ? and (2) Whether the principle of promissory estoppel is applicable to the facts of the assessee''s case ? Certainly it is a matter for the assessee to place all the facts relevant for the purposes of considering these questions as already indicated. It does not appear that the eligibility certificate already issued has been varied. The Tribunal will certainly consider the decisions relied on by the Government Pleader also while disposing of the appeals pursuant to the directions issued in this judgment. We make it clear that the entire matter is at large before the Tribunal.",
+          "position": 4
+        },
+        {
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_28_38_00021_195262_1517807328498&filename=THE+RESERVE+%26+AUX+AIRFORCE+ACT+RULES+1953.pdf&type=rule",
+          "title": "N/A",
+          "description": "Provided that (a) a person who in the opinion of the competent authority, possesses special qualifications and experience, which would entitle him to the grant of a higher rank, may be granted such higher rank; (b) a person who was an officer in the Armed Forces may be appointed to the same substantive rank which he held during his service in the Armed Forces, unless a higher rank is granted to him under clause (a). 13. Attestation. Every person shall be attested by his Commanding Officer at the time of [enrolment]1 . Attestation shall be on oath or affirmation specified in Form V. 14. Rank of Airmen. A person selected as an airman in the Air Defence Reserve shall be entered as Aircraftsman, 2nd Class, unless by virtue of his merit, qualifications and experience he is considered suitable by the competent authority for the grant of a higher rank. CHAPTER IV AUXILIARY AIR FORCE 15. Composition. The Central Government may by notification in the Official Gazette notify the location, area and other particulars of any Squadron or Unit of the Auxiliary Air Force. 16. Formation of Squadrons and Units of Auxiliary Air Force. A Squadron or Unit of the Auxiliary Air Force may be formed either alone or jointly with any other part of the Regular Air Force. * 17. Permanent Staff. The permanent staff for the squadrons and units of the Auxiliary Air Force may be appointed from amongst members of the Regular Air Force, the Regular Air Force Reserve, and the Auxiliary Air Force. The tenure of appointment of the members of the Auxiliary Air Force will be 3 years, extendable up to 5 years except when otherwise ordered by Air Headquarters. 18. Ineligibility. The following persons shall not be eligible for appointment or enrolment in the Auxiliary Air Force, namely:- 1 Subs. Vide Min of Def SRO No. 6E dated 18th December, 1954. * Rule 17 Subs. vide SRO No. 404 dated 16 November, 1964 25 (a) (i) Persons in receipt of a pension in respect of disability arising from service in the Regular Air Force unless for reasons to be recorded in writing the competent authority decides that notwithstanding such disability the person concerned is fit for such appointment; (ii) members of the Armed Forces whose services have been terminated for misconduct; (b) Persons who have been convicted of an offence involving moral turpitude; (c) Persons who have been dismissed from the service of the Central or a State Government for misconduct involving moral turpitude. 19. Age Limits. A person shall not be qualified to be a member of the Auxiliary Air Force unless he satisfies the following age limits:- Minimum Maximum (a) General Duties Officers 18 28 (b) Ground Duties Officers 18 45 (c) Airmen 18 45 Provided that the competent authority may, in any special case and having due regard to the qualifications and experience of any person, relax the above age limits in his case. 20. Application for Commission. A person desirous of being appointed to a commission shall apply in Form III to any of the officers mentioned in rule 23. 21. Selection and Medical Boards. Candidates for appointment to the Auxiliary Air Force in the commissioned ranks shall not be appointed unless found physically fit for the appropriate class applied for. They may be required to appear before any selection or Medical Board and to undergo at their own risk such tests as may be laid down from time to time. 22. Rank of Officers. A person selected as an Officer in the Auxiliary Air Force shall be appointed in the rank of a Pilot Officer: ... be supported by a full statement of the circumstances relevant to the case. 39. Dismissal and Removal. ... (c) the full period of his service in the Air Force Reserve, [or Auxiliary Air Force.] ** (d)â£ his character and trade proficiency. 41. Liability to be summoned for Court-Martial, Court of Inquiry, etc. Members of any Air Force Reserve or the Auxiliary Air Force shall be liable to be summoned to attend as members of or witnesses at a Court-Martial, Court of Inquiry or a similar body constituted by the Indian Air Force, provided that, no such member shall be liable to be summoned as a member of a Court-Martial unless he is subject to the Air Force Act XLV of 1950. 42. Service with Foreign State. A member of any Air Force Reserve or the Auxiliary Air Force shall not during the period of his service in such Reserve or Force or at any time thereafter serve without the written permission of the Central Government in any foreign state. 43. Change of Address. A member of any Air Force Reserve or the Auxiliary Air Force shall inform the competent authority or such other authority as may be specified by him of any change in his address within 15 days of such change. 44. Change of next of kin. A member of any Air Force Reserve or the Auxiliary Air Force shall report any change which takes place in the name, address or relationship of his next of kin. If the person to whom a member wishes notification of any casualty which may occur to him to be sent is not his next of kin, he should report any change in that person's name and address also. ** Added vide Min. of Def. S.R.O. No. 178, dated 5th June, 1961. â£ Inserted vide SRO No. 404 dated 16th November, 1964 [First Amendment List-July 1965] 34 45. Inventions. Members of any Air Force Reserve or the Auxiliary Air Force who invent any new pattern of Army, Navy or Air Force Equipment or any modification thereof shall before applying for patents in respect thereof shall report such invention or modification to the competent authority or such other authority as may be specified by him from time to time. 46. Visits abroad. A member of any Air Force Reserve or the Auxiliary Air Force proceeding to a foreign country shall travel as a private individual. He shall notify to the competent authority at least four weeks before he leaves India, his intended date of departure, period of absence and his address abroad. 47. Disclosure of official information. A member of any Air Force Reserve or the Auxiliary Air Force shall not publish in any form or communicate either directly or indirectly to the press any service information or his views on any subject or publish any book or articles whether purporting to be fact or fiction which, in any way, deals with any subject connected with the Armed Forces without the previous permission, in writing, from the competent authority.",
+          "position": 5
+        },
+        {
+          "url": "https://www.legalindia.com/judgments/peekay-re-rolling-mills-p-ltd-vs-the-secretary-to-government-on-22-august-2003",
+          "title": "Peekay Re-Rolling Mills (P) Ltd. vs The Secretary To Government on 22 August, 2003 - Free Judgements of Supreme Court & High Court | Legal India",
+          "description": "General Sales Tax Act, 1963 (Act 15 of the 1963), ... hereby make the following amendment to the Notification G.O. (P) No. 155/ ... 3rd November 1994, published as S.R.O. No. 1729/93 ... Gazette Extraordinary No. 1122 dated 4th November 1993, namely:",
+          "position": 6
+        },
+        {
+          "url": "https://courtkutchehry.com/judgments/k-premerajan-appellant-hash-state-of-kerala-respondent",
+          "title": "K. Premerajan Vs State of Kerala â High Court Of Kerala, 2007 Â· CourtKutchehry",
+          "description": "The State Government, in exercise of the power conferred by Section 10 of the Kerala General Sales Tax Act, and in supersession of notifications mentioned in the Schedule, having considered it necessary in public interest, has issued Notification S.R.O. No. 1729 of 1993, granting tax exemptions to industrial units and/or reduction in the rate of tax payable on the sale or purchase, as the case may be, of goods by such industrial units, subject to conditions and restrictions specified in the notification. By S.R.O. No. 404 of 1994, Clause (x) is inserted in the notification with effect from April 1, 1994. ... The State Government in exercise of the powers conferred by Section 10 of the Kerala General Sales Tax Act, in the public interest has issued notification S.R.O. No. 1729 of 1993, granting tax exemption to industrial units and/or reduction in the rate of tax payable on the sale or purchase as the case may be of goods by such industrial units, subject to certain conditions and restrictions. It only means that the tax exemption is granted to industrial units on the sale or purchase of goods by such industrial units. This notification is made applicable to small-scale industrial units, medium and large scale units and sick small-scale industrial units. Clause 11 of the notification provides the Explanation for the purpose of the notification. Sub-item (x) is inserted to Explanation by the State Government by issuing S.R.O. No. 404 of 1994 with effect from April 1, 1994. In view of the said insertion in the Explanation, though certain industrial units which were eligible for exemption/concession in the rate of tax payable under the Act on the sale or purchase of goods in the earlier notification is taken out from the purview of the notification, it was not in dispute nor it can be disputed that the State Government has the power to vary any notification issued under Sub-section (1) of Section 10 of the Act. It is also not disputed by the learned Counsel for the assessee that the amendment made by S.R.O. No. 404 of 1994 with effect from April 1, 1994, was in exercise of the power granted by the Legislature to the State Government under Sub-section (3) of Section 10 of the Act. The validity or otherwise of the said notification is not questioned by the assessee before any forum. Needless to say that it cannot be done in a revision petition filed against the orders passed by the Tribunal before this court. That being the factual position, the notification S.R.O. No. 1729 of 1993 and S.R.O. No. 404 of 1994 which is given effect from April 1, 1994 requires to be considered together. If it is done in that manner, the industrial units manufacturing certain items like biscuits, cement paints, packing cases, plywood would not be eligible for concession under the notification.",
+          "position": 7
+        },
+        {
+          "url": "https://courtkutchehry.com/judgments/peekay-re-rolling-mills-p-ltd-appellant-hash-the-secretary-to-govt-of-kerala-and-others-responde",
+          "title": "Peekay Re-Rolling Mills (P) Ltd. Vs The Secretary to Govt. of Keralaâ¦ â High Court Of Kerala, 2003 Â· CourtKutchehry",
+          "description": "of the powers conferred by Section 10 of the Kerala ... (Act 15 of the 1963), the Government of Kerala having ... hereby make the following amendment to the Notification G.O. (P) No. ... Gazette Extraordinary No. 1122 dated 4th November 1993, namely",
+          "position": 8
+        },
+        {
+          "url": "https://sooperkanoon.com/case/732140/k-premerajan-vs-state-kerala",
+          "title": "K Premerajan Vs State of Kerala - Kerala Judgment dated Dec 18, 2007 | SooperKanoon",
+          "description": "3. The State Government, in exercise of the power conferred by Section 10 of the Kerala General Sales Tax Act, and in supersession of notifications mentioned in the Schedule, having considered it necessary in public interest, has issued Notification S.R.O. No. 1729 of 1993, granting tax exemptions to industrial units and/or reduction in the rate of tax payable on the sale or purchase, as the case may be, of goods by such industrial units, subject to conditions and restrictions specified in the notification. By S.R.O. No. 404 of 1994, Clause (x) is inserted in the notification with effect from April 1, 1994.",
+          "position": 9
+        }
+      ]
+    }
+  },
+  "\"এস, আর, ও নং- ৪০৪\" ইউনিয়ন পরিষদ": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/63429",
+          "title": "Department of Printing and Publications - Bangladesh Government Press",
+          "description": "Government of the People's Republic of Bangladesh\n* HOME\n* |\n* LINK\n* |\n* CONTACT US\n* |\n* SITEMAP\n* |\n* FAQ\n* |\n[SEARCH](javascript: submitform())\nExtraordinary Gazette of November 2026\n* Date | Title | Ministry | Page\n* 11-Nov-2026 | এস, আর, ও নং ৪০৪-আইন/২০২৬।--ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর সংশোধন। | Election Commission Secretariat | 26959\nTerms of Use | Privacy Policy\nCopyright © 2018 Bangladesh Government Press. Developed & Maintained by Business Automation Ltd.\nUpdated by Global Technolgoy Advancement",
+          "position": 1
+        },
+        {
+          "url": "https://ecs.gov.bd/category/union-parishad-election",
+          "title": "Union Parishad Election | ECS",
+          "description": "আজকের পরিদর্শন:২,৩৬,০৭৪\nসাপ্তাহিক পরিদর্শন:১৬,৬৯,২৬৫\nপরীক্ষাধীন\n২৮ আশ্বিন ১৪৩৩\nEnglish\nElection Commission Logo বাংলাদেশ নির্বাচন কমিশন Bangladesh Election Commission\n১৩তম জাতীয় সংসদ নির্বাচন\n১২.৭৭ কোটি+ নিবন্ধিত ভোটার\n৪২,৭৭৯ ভোটকেন্দ্র\n৬০ নিবন্ধিত রাজনৈতিক দল\n\nমেনু নির্বাচন করুন\n\n* হোম\n* কমিশনের পরিচিতি\n* নির্বাচনসমূহ\n* নির্বাচনি আইন ও বিধি\n* ভোটার ও জাতীয় পরিচয় নিবন্ধন\n* রাজনৈতিক দলসমূহ\n* মিডিয়া\n* নির্বাচনী এলাকা\n* অন্যান্য\n* ওয়েব মেইল\nইউনিয়ন পরিষদ নির্বাচন\nহোম / ইউনিয়ন পরিষদ নির্বাচন\n১\n(এস,আর,ও নং-৩৪৩-আইন/২০২৬) স্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ এর সংশোধনীর গেজেট (প্রকাশঃ ১৭ সেপ্টেম্বর, ২০২৬)\nOct 11, 2026\nডাউনলোড \n২\nস্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ (২০২৬ সালের ১৭ সেপ্টেম্বর পর্যন্ত হালনাগাদকৃত)\nOct 11, 2026\nডাউনলোড \n৩\n(নং- ৩৫৬) বিজ্ঞ নির্বাচনি ট্রাইব্যুনালের মামলা নং ০২/২০২২ এর আদেশ অনুযায়ী নির্বাচিত বিজয়ী প্রার্থীর নাম-ঠিকানা সম্বলিত সংশোধিত গেজেট বিজ্ঞপ্তি\nSep 23, 2026\nডাউনলোড \n৪\n(এস, আর, ও নং- ৩৩০- আইন/২০২৬) ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর গেজেট\nSep 07, 2026\nডাউনলোড \n৫\n(নং-৩৩৪) বিজ্ঞ নির্বাচনি ট্রাইবুনালে দায়েরকৃত মামলা নং ০৪/২০২২ এর আদেশ অনুযায়ী ঠাকুরগাও জেলার বালিয়াডাংগী উপজেলার দুওসুও ইউনিয়ন পরিষদের চেয়ারম্যান পদে বিজয়ী প্রার্থীর নাম-ঠিকানা সম্বলিত সংশোধিত গেজেট বিজ্ঞপ্তি\nAug 30, 2026\nডাউনলোড \n৬\n(নং-৩৩০) নির্বাচনি ট্রাইবুনালের রায় অনুযায়ী জামালপুর জেলার সদর উপজেলার রশিদপুর ইউনিয়ন পরিষদের ০২ নং সংরক্ষিত ওয়ার্ডের সদস্য পদে বিজয়ী প্রার্থীর নাম-ঠিকানা সম্বলিত সংশোধিত গেজেট বিজ্ঞপ্তি\nAug 27, 2026\nডাউনলোড \n৭\nস্থানীয় সরকার ইউনিয়ন পরিষদ নির্বাচন আচরণ বিধিমালা, ২০২৬ এর খসড়া\nJun 10, 2026\nডাউনলোড \n৮\n(নং-৪৮১) আগামী ২৭ জুলাই ২০২৪ তারিখে অনুষ্ঠেয় বিভিন্ন জেলার শূন্যপদে উপনির্বাচনে ইলেক্ট্রনিক ভোটিং মেশিন (ইভিএম) এর মাধ্যমে ভোটগ্রহণ (ইভিএম সংক্রান্ত বিশেষ পরিপত্র)\n\n...\n\nসর্বশেষ তথ্য ও আপডেটের জন্য আমাদের সাথে যুক্ত হন\n6.97K Subscribers\nfooter logo\nবাংলাদেশ নির্বাচন কমিশন\nনির্বাচন কমিশন সচিবালয়, নির্বাচন ভবন, প্লট নং-ই-১৪/জেড, আগারগাঁও, ঢাকা-১২০৭, বাংলাদেশ\nফোন: 105 (Helpline),Sunday–Thursday, 9:00 AM–4:00 PM\nইমেইল: secretary@ecs.gov.bd\n* পোস্টাল ভোটিং (আইটি সাপোর্টেড)\n* প্রবাসী ভোটারদের ভোটদান বিষয়ক পদ্ধতি উন্নয়ন\n* পর্যবেক্ষক ফরমসমূহ\n* জাতীয় শুদ্ধাচার\n* তথ্য প্রদানকারী কর্মকর্তা\nসর্বস্বত্ব সংরক্ষিত © ২০০০ - ২০২৬। বাংলাদেশ নির্বাচন কমিশন\nEnglish\nECS FB\nEmail\nUnion Parishad Election | ECS",
+          "position": 2
+        },
+        {
+          "url": "https://ecs.gov.bd/page/union-parishad-election-law",
+          "title": "ইউনিয়ন পরিষদ নির্বাচন আইন",
+          "description": "আজকের পরিদর্শন:৩৩,৪৫৮\nসাপ্তাহিক পরিদর্শন:১৭,১২,৭৫১\nপরীক্ষাধীন\n২৮ আশ্বিন ১৪৩৩\nEnglish\nElection Commission Logo বাংলাদেশ নির্বাচন কমিশন Bangladesh Election Commission\n১৩তম জাতীয় সংসদ নির্বাচন\n১২.৭৭ কোটি+ নিবন্ধিত ভোটার\n৪২,৭৭৯ ভোটকেন্দ্র\n৬০ নিবন্ধিত রাজনৈতিক দল\n\nমেনু নির্বাচন করুন\n\n* হোম\n* কমিশনের পরিচিতি\n* নির্বাচনসমূহ\n* নির্বাচনি আইন ও বিধি\n* ভোটার ও জাতীয় পরিচয় নিবন্ধন\n* রাজনৈতিক দলসমূহ\n* মিডিয়া\n* নির্বাচনী এলাকা\n* অন্যান্য\n* ওয়েব মেইল\nইউনিয়ন পরিষদ নির্বাচন আইন\nহোম / ইউনিয়ন পরিষদ নির্বাচন আইন\nআপডেট: ১০ সেপ্টেম্বর, ২০২৬\n \n\nইউনিয়ন পরিষদ নির্বাচন আইন\n\n* ১ | স্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ (২০২৬ সালের ১৭ সেপ্টেম্বর পর্যন্ত হালনাগাদকৃত) | পিডিএফ\n* ২ | (এস,আর,ও নং-৩৪৩-আইন/২০২৬) স্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ এর সংশোধনীর গেজেট (প্রকাশঃ ১৭ সেপ্টেম্বর, ২০২৬) | পিডিএফ\n* ৩ | (এস, আর, ও নং- ৩৩০- আইন/২০২৬) ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর গেজেট | পিডিএফ\n* ৪ | (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ | পিডিএফ\n* ৫ | ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০১৬ | পিডিএফ\n* ৬ | ইউনিয়ন পরিষদ নির্বাচন (ইলেক্ট্রনিক ভোটিং মেশিন) বিধিমালা, ২০১৫ | পিডিএফ\n* ৭ | স্থানীয় সরকার (ইউনিয়ন পরিষদ) (সংশোধিত) আইন, ২০১০ | পিডিএফ\n* ৮ | স্থানীয় সরকার (ইউনিয়ন পরিষদ) আইন, ২০০৯ | পিডিএফ\n* ৯ | স্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ সংশোধন | পিডিএফ\n\n...\n\n* ত্রয়োদশ জাতীয় সংসদের সংরক্ষিত মহিলা আসন নির্বাচন-২০২৬ এর প্রার্থীদের আয়কর রিটার্ন\n446K Fans\n\nসামাজিক যোগাযোগ মাধ্যম\n\nসর্বশেষ তথ্য ও আপডেটের জন্য আমাদের সাথে যুক্ত হন\n6.97K Subscribers\nfooter logo\nবাংলাদেশ নির্বাচন কমিশন\nনির্বাচন কমিশন সচিবালয়, নির্বাচন ভবন, প্লট নং-ই-১৪/জেড, আগারগাঁও, ঢাকা-১২০৭, বাংলাদেশ\nফোন: 105 (Helpline),Sunday–Thursday, 9:00 AM–4:00 PM\nইমেইল: secretary@ecs.gov.bd\n* পোস্টাল ভোটিং (আইটি সাপোর্টেড)\n* প্রবাসী ভোটারদের ভোটদান বিষয়ক পদ্ধতি উন্নয়ন\n* পর্যবেক্ষক ফরমসমূহ\n* জাতীয় শুদ্ধাচার\n* তথ্য প্রদানকারী কর্মকর্তা\nসর্বস্বত্ব সংরক্ষিত © ২০০০ - ২০২৬। বাংলাদেশ নির্বাচন কমিশন\nEnglish\nECS FB\nEmail\nUnion Parishad Election Law | ECS",
+          "position": 3
+        },
+        {
+          "url": "https://ecs.gov.bd/en/notice/esaroo-nng-343-ain2026-sthaneey-srkar-iuniyn-prishd-nirwacn-bidhimala-2010-er-sngsodhneer-gejet-prkas-17-septembr-2026-2736454922",
+          "title": "(এস,আর,ও নং-৩৪৩-আইন/২০২৬) স্থানীয় সরকার (ইউনিয়ন পরিষদ) ...",
+          "description": "(এস,আর,ও নং-৩৪৩-আইন/২০২৬) স্থানীয় সরকার (ইউনিয়ন পরিষদ) নির্বাচন বিধিমালা, ২০১০ এর সংশোধনীর গেজেট (প্রকাশঃ ১৭ সেপ্টেম্বর, ২০২৬) | ECS",
+          "position": 4
+        },
+        {
+          "url": "https://matikataup.rajshahi.gov.bd/pages/static-pages/697f93b935ce18e1c06be65d",
+          "title": "ইউনিয়ন পরিষদ বিধিমালা | পাতা | ০৬ নং মাটিকাটা ইউনিয়ন",
+          "description": "একাদশ অধ্যায়\nপরিষদের কর্মকর্তা ও কর্মচারী\n৬২। ইউনিয়ন পরিষদের কর্মকর্তা ও কর্মচারী। ⎯(১) প্রত্যেক ইউনিয়ন পরিষদের একজন\nসচিব, একজন হিসাব সহকারী-কাম-কম্পিউটার অপারেটর থাকিবেন, যাহারা সরকার বা সরকার\nকর্তৃক নির্ধারিত কোন কর্তৃপÿÿর মাধ্যমে নিযুক্ত হইবেন।\n৭০৪২ বাংলাদেশ গেজেট, অতিরিক্ত, অক্টোবর ১৫, ২০০৯\n(২) সরকার, ইউনিয়ন পরিষদের কর্মকর্তা ও কর্মচারী নিয়োগ, চাকুরির শর্ত নির্ধারণ, বেতনভাতা\nপ্রদান, শৃংখলা ও শাসিত্মমূলক ব্যবস্থা গ্রহণ, অবসর প্রদান ইত্যাদি বিষয়ে বিধি প্রণয়ন করিবে।\n(৩) পরিষদ, সরকারের পূর্বানুমোদনμমে, পরিষদের অন্যান্য সকল কর্মকর্তা ও কর্মচারীর\nÿমতা ও দায়িত্ব পালন সম্পর্কিত বিষয়ে প্রবিধান প্রণয়ন করিবে।",
+          "position": 5
+        },
+        {
+          "url": "https://baraitaliup.coxsbazar.gov.bd/pages/static-pages/699143bc516a96d4de41318e",
+          "title": "ইউনিয়ন পরিষদের কার্যাবলী | পাতা | বড়ইতলী ইউনিয়ন",
+          "description": "তথ্যসূত্র\nইউনিয়ন পরিষদ প্রশিক্ষণ ম্যানুয়েল (২০০৩), এ কে শামসুল হক ও কাজী মোঃ আফছার হোসেন ছাকী (সম্পাদিত), জাতীয় স্থানীয় সরকার ইনস্টিটিউট (এনআইএলজি), ২৯ আগারগাঁও, শেরে বাংলা নগর, ঢাকা-১২০৭।\nউপজেলা পরিষদ প্রশিক্ষণ ম্যানুয়েল (১৯৯০), কামাল সিদ্দিকী ও সৈয়দ নূরুজ্জামান (সম্পাদিত), জাতীয় স্থানীয় সরকার ইনস্টিটিউট ( এনআইএলজি), ২৯ আগারগাঁও, শেরে বাংলা নগর, ঢাকা-১২০৭।\nস্থানীয় সরকার (ইউনিয়ন পরিষদ) অধ্যাদেশ, ১৯৮৩ এর ৩০, ৩১, ৩২ ও ৩৩ ধারায় ইউনিয়ন পরিষদের কার্যাবলীর কথা বলা হয়েছে। ইউনিয়ন পরিষদের কাজগুলো মূলত পাঁচ ভাগে বিভক্ত। ইউনিয়ন এলাকায় পৌর, পুলিশ ও নিরাপত্তা,রাজস্ব ও প্রশাসন, উন্নয়ন ও দারিদ্র্য দূরীকরণ এবং বিচার কাজ করে ইউনিয়ন পরিষদ।\nএই কনটেন্টটি শেয়ার করতে ক্লিক করুন\nআপনার মতামত প্রদান করুন\n\nআপনার মতামত প্রদান করুন\n\nআপনার নাম\nআপনার ইমেইল\nআপনার যোগাযোগ নম্বর\nআপনার মতামত\nAttachment (jpg, jpeg, png, pdf • max 2 MB)\nজমা দিন\n\nএক্সেসিবিলিটি\n\nফন্ট বৃদ্ধি ফন্ট হ্রাস\nমনোক্রোম\nইনভার্ট\nবড় কার্সর\nলিঙ্ক হাইলাইট\nশিরোনাম হাইলাইট\nপড়ার গাইড\nরিসেট\nস্ক্রিন রিডার ডাউনলোড করুন\nকন্টেন্টে চলে যান এক্সেসিবিলিটি মেনুতে যান\nDecorative Left\nDecorative Right\nএই ওয়েবসাইটে প্রকাশিত সকল তথ্য সংশ্লিষ্ট দপ্তর কর্তৃক নিয়মিত হালনাগাদ করা হয়। তথ্যের যথার্থতা, নির্ভুলতা ও নির্ভরযোগ্যতা নিশ্চিত করতে সংশ্লিষ্ট দপ্তর সর্বদা সচেষ্ট।\n© 2026 সর্বস্বত্ব সংরক্ষিত বাংলাদেশ.গভ.বিডি (জাতীয় পোর্টাল)\nসাইটটি শেষ হাল-নাগাদ করা হয়েছে: বুধবার, ১২ আগস্ট, ২০২৬ এ ১৪:২৯:৪২\nপরিকল্পনা এবং বাস্তবায়ন\na2i",
+          "position": 6
+        },
+        {
+          "url": "https://lgd.gov.bd/pages/static-pages/6941401ec4774958d7b54a34",
+          "title": "অন্যান্য ( ইউনিয়ন পরিষদ ) | পাতা | স্থানীয় সরকার বিভাগ",
+          "description": "আপনার নাম\nআপনার ইমেইল\nআপনার যোগাযোগ নম্বর\nআপনার মতামত\nAttachment (jpg, jpeg, png, pdf • max 2 MB)\nজমা দিন\nকনটেন্টটি শেষ হাল-নাগাদ করা হয়েছে: মঙ্গলবার, ১৬ জুন, ২০২৬ এ ১১:৪৮ AM\n\nঅন্যান্য ( ইউনিয়ন পরিষদ )\n\nকন্টেন্ট: পাতা\n* ইউনিয়ন পুনর্গঠন সংক্রান্ত\n* “ইউনিয়ন পরিষদ আদর্শ কর তফসিল, ২০১৩\", সেপ্টেম্বর ২০১৩\n* “ইউনিয়ন পরিষদ আদর্শ কর তফসিল\", ২০১২, অক্টোবর ১১, ২০১২\n* ইউনিয়ন পরিষদ নমুনা প্রবিধানমালা, ২০১৬\n* স্থানীয় সরকার (ইউনিয়ন পরিষদ) আইন, ২০০৯ (২০০৯ সনের ৬১ নং আইন) এর ধারা ১০৩ এর অধীন ট্রেড লাইসেন্স",
+          "position": 7
+        },
+        {
+          "url": "https://uniontax.gov.bd/",
+          "title": "ইউনিয়ন পরিষদ ক্যাশলেস সেবা সিস্টেম",
+          "description": "Union Logo\nক্যাশলেস ডিজিটাল ইউনিয়ন সেবা\nইউনিয়ন পরিষদ ডিজিটাল সেবার সাথে থাকুন\nলোড হচ্ছে...\nইউনিয়ন পরিষদ ক্যাশলেস সেবা সিস্টেমে স্বাগত\nলোড হচ্ছে...\nভিজিটর : ০\nLogo\n\nইউনিয়ন নির্বাচন করুন\n\nবিভাগ নির্বাচন করুন\nজেলা নির্বাচন করুন\nউপজেলা নির্বাচন করুন\nইউনিয়ন নির্বাচন করুন\nআপনার ইউনিয়ন নির্বাচন করতে এখানে ক্লিক করুন\nমেনু\nহোম\nইউপি সেবা পরিচিতি\nনাগরিক সেবা\nগ্রাম আদালত\nঅন্যান্য\nসনদ যাচাই\nনোটিশ\nইজারা",
+          "position": 8
+        },
+        {
+          "url": "http://lgd.gov.bd/pages/static-pages/69414021c4774958d7b54bea",
+          "title": "ইউনিয়ন পরিষদ | পাতা | স্থানীয় সরকার বিভাগ",
+          "description": "* বিধিমালা (অন্যান্য)\nআরও\nএই কনটেন্টটি শেয়ার করতে ক্লিক করুন\nআপনার মতামত প্রদান করুন\n\nআপনার মতামত প্রদান করুন\n\nআপনার নাম\nআপনার ইমেইল\nআপনার যোগাযোগ নম্বর\nআপনার মতামত\nAttachment (jpg, jpeg, png, pdf • max 2 MB)\nজমা দিন\nকনটেন্টটি শেষ হাল-নাগাদ করা হয়েছে: সোমবার, ১৫ মে, ২০২৩ এ ০৭:১৩ PM\n\nইউনিয়ন পরিষদ\n\nকন্টেন্ট: পাতা\n\nজেলা ভিত্তিক ইউনিয়ন পরিষদের জনপ্রতিনিধিগণের তালিকা\n\n* বিভাগ | জেলা",
+          "position": 9
+        },
+        {
+          "url": "https://sbkup.jhenaidah.gov.bd/",
+          "title": "হোম | এস, বি, কে ইউনিয়ন",
+          "description": "চাকুরী কর্নার\n\nসকল\n* ইউপি প্রশাসনিক কর্মকর্তা ও ইউপি হিসাব সহকারী কাম-কম্পিউটার অপারেটর পদে চাকুরীর বিজ্ঞপ্তি ২৭-০৭-২০২৬\n* বজরাপুর ৩নং ওয়ার্ড গ্রাম পুলিশ (মহল্লাদার) নিয়োগ বিজ্ঞপ্তি ১৯-০২-২০২৫\nসেবা সমূহ\nসব দেখুন\n\nআমাদের সম্পর্কে\n\nআমাদের সম্পর্কে\n* ইউপি চেয়ারম্যান\n* বর্তমান পরিষদ\n* কর্মকর্তা\n* গ্রাম-পুলিশ\n\nইউনিয়ন ডিজিটাল সেন্টার\n\nইউনিয়ন ডিজিটাল সেন্টার\n\n...\n\n* অভিযোগ ফরম\nসকল সেবাসমূহ দেখুন সংক্ষিপ্ত\nসেবা সহজিকরণ\n\nএক্সটার্নাল লিঙ্ক\n\n* ঝিনাইদহ জেলা\nসকল\n\nগুরুত্বপূর্ণ লিঙ্ক\n\n* ঝিনাইদহ জেলা\nসকল\n\nইনোভেশন কর্নার\n\n* কর্ম পরিকল্পনা\nসকল\n\nবিনিয়োগ শিক্ষা কার্যক্রম\n\n* ওয়েবসাইট লিংক\n* ইউটিউব লিংক\n\nজাতীয় সঙ্গীত\n\nপ্রচার ও উদ্ভাবন কর্নার\n\nকোনো তথ্য পাওয়া যায়নি।\n\nবিশেষ লিংক\n\nFor any Information\n999\nGovernment Information Service\n\nজরুরি সেবা নম্বরসমূহ\n\n...\n\nযোগাযোগের ঠিকানা\n\n১নং এস.বি.কে ইউনিয়ন পরিষদ কার্যালয়\n\n* ঠিকানা : খালিশপুর বাজার, মহেশপুর রোড, ঝিনাইদহ\n* ফোন : 01713924800\n* ইমেইল : sbkupa2i @gmail.com\n   \n\nঅবস্থান\n\nএক্সেসিবিলিটি\n\nফন্ট বৃদ্ধি ফন্ট হ্রাস\nমনোক্রোম\nইনভার্ট\nবড় কার্সর\nলিঙ্ক হাইলাইট\nশিরোনাম হাইলাইট\nপড়ার গাইড\nরিসেট\nস্ক্রিন রিডার ডাউনলোড করুন\nকন্টেন্টে চলে যান এক্সেসিবিলিটি মেনুতে যান\nDecorative Left\nDecorative Right\nএই ওয়েবসাইটে প্রকাশিত সকল তথ্য সংশ্লিষ্ট দপ্তর কর্তৃক নিয়মিত হালনাগাদ করা হয়। তথ্যের যথার্থতা, নির্ভুলতা ও নির্ভরযোগ্যতা নিশ্চিত করতে সংশ্লিষ্ট দপ্তর সর্বদা সচেষ্ট।\n* ঝিনাইদহ জেলা\n* মহেশপুর উপজেলা\n© 2026 সর্বস্বত্ব সংরক্ষিত বাংলাদেশ.গভ.বিডি (জাতীয় পোর্টাল)\nসাইটটি শেষ হাল-নাগাদ করা হয়েছে: শুক্রবার, ৪ সেপ্টেম্বর, ২০২৬ এ ২৪:৪৫:২৭\nপরিকল্পনা এবং বাস্তবায়ন\na2i",
+          "position": 10
+        }
+      ]
+    }
+  },
+  "site:asset.ecs.gov.bd \"৪০৪- আইন/২০২৬\"": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://ecs.gov.bd/page/union-parishad-election-law",
+          "title": "ইউনিয়ন পরিষদ নির্বাচন আইন",
+          "description": "৩০ কার্তিক ১৪৩৩",
+          "position": 1
+        },
+        {
+          "url": "https://ecs.gov.bd/category/union-parishad-election",
+          "title": "Union Parishad Election | ECS",
+          "description": "ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ [১১ নভেম্বর ২০২৬ পর্যন্ত হালনাগাদকৃত]",
+          "position": 2
+        },
+        {
+          "url": "https://ecs.gov.bd/en/category/upazila-parishad-election",
+          "title": "Upazila Parishad Election | ECS",
+          "description": "(এস, আর, ও নং- ৩২৮- আইন/২০২৬) উপজেলা পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর গেজেট",
+          "position": 3
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/36d00a51-a513-4cad-b888-976ce53a684d.pdf",
+          "title": "asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/36d00a51-a513-4cad-b888-976ce53a684d.pdf",
+          "description": "eyaevi, †m‡Þ¤^i 2, 2026\n\nP3, : U1, 83 3 #,  9, 83 3\n\n() “” ED YBQP3  8 EZ[ \\ + E83\n]  ;\n()  “QCY” ED 5   9^_ # D‘ a b)\n+ #c ; #CYCY, ?d   ;.;\n( 24279 )\ng~j¨ : UvKv 16.00\n24280  evsjv‡`k †M‡RU, AwZwi³, †m‡Þ¤^i 2, 2026",
+          "position": 4
+        },
+        {
+          "url": "https://ecs.gov.bd/category/municipality-election",
+          "title": "Municipality Election | ECS",
+          "description": "(এস, আর, ও নং- ৩২৭- আইন/২০২৬) পৌরসভা (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর গেজেট\nসেপ্ট ০৭, ২০২৬",
+          "position": 5
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/56c0bd1d-3752-4a52-acfe-591f818cef5a.pdf",
+          "title": "asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/56c0bd1d-3752-4a52-acfe-591f818cef5a.pdf",
+          "description": "() ‘’ ED YBPO1  8 EZ[ 7 ) E81",
+          "position": 6
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/44492794-a6c8-4822-9e54-8ee31d1cf7a5.pdf",
+          "title": "asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/44492794-a6c8-4822-9e54-8ee31d1cf7a5.pdf",
+          "description": "†iwR÷vW© bs wW G-1\nevsjv‡`k\n†M‡RU\nAwZwi³ msL¨v\nKZ…©c¶ KZ…©K cÖKvwkZ\ne„n¯úwZevi, †m‡Þ¤^i 3, 2026",
+          "position": 7
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/a144e2f4-c084-4006-8845-c345c11990c5.pdf",
+          "title": "asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/a144e2f4-c084-4006-8845-c345c11990c5.pdf",
+          "description": "(P.O.No.l55\n\n8. ksTftr ofr{-{rd...tqqa? FM?t)\nc. yatr< (qr?T), fr-ftF{ TFrrH q6qFm, UFFI\ns. FirsT qfir+q-K, fi<ru{ Tfrfi qF{rarr, uro 1fr<flu-+ Tfur+{ srffiqrQrD er?n-fii{ errflqil{ {r<ql\n..':\neRH{ q{,6ilfiq1\nr. T{t{R}T{s, fi-ffi aftm.tQaffiEb, uret\nu. 1ffi ofrt+rr, .... 1a(eF cnEHGEr tfr.t efrTl)\nb. B'1T-{I'JF.I \"tRnfo, ....1a(ftB)\n)o. frT ceGtqftb{ qfiffib, .... 1rqftE)\n!). Ar qBFrrtq rlffib, .... (q(frD\n)a.. ffi6rt s.tFFF e ffi< qfr{Br, .... txfrB)\n)e. 1frt 1tr<, .... fxftD\n)8. qpfi-r fi-dlE{ E,ffif, ....( q(fi? q$4)\n\nffiEt?",
+          "position": 8
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/10/b33522ca-e9f3-460f-83cc-fdbb889a9a16.pdf",
+          "title": "Microsoft Word - 3038-343-???????? ????? ???????",
+          "description": "........................ BDwbqb cwil‡`i †Pqvig¨vb wbe©vP‡bi Rb¨ g‡bvbqb dig-K c~i‡Yi wb‡`©wkKv\n\nevsjv‡`k †M‡RU, AwZwi³, †m‡Þ¤^i 17, 2026 25155\n\n25156 evsjv‡`k †M‡RU, AwZwi³, †m‡Þ¤^i 17, 2026\n\n$।  eV\n। RÆ\n। !RV\n। V\n&। GH\nf। !N\n। !N RV",
+          "position": 9
+        },
+        {
+          "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/78e0e606-9296-458d-a2d2-3621be3b25cc.pdf",
+          "title": "asset.ecs.gov.bd/media/uploaded_files/notices/2026/09/78e0e606-9296-458d-a2d2-3621be3b25cc.pdf",
+          "description": "oo.oooo.o8G.Q1.oo\\.19-l8e sfRcl: ae crrBq-{ eoe\\b\n\n(p.o.No.155",
+          "position": 10
+        }
+      ],
+      "served_by": "keenable"
+    }
+  },
+  "site:ti-bangladesh.org \"Local Government Elections\" 2026 draft rules": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://ti-bangladesh.org/en/articles/law-review/7514",
+          "title": "TIB's Review and Recommendations on the Draft Rules for Local Government Elections",
+          "description": "# TIB's Review and Recommendations on the Draft Rules for Local Government Elections\nPublished: 14 July 2026\nRecently, the Election Commission has prepared the draft Union Parishad Election Code of Conduct Rules, 2026; Upazila Parishad Election Code of Conduct Rules, 2026; Municipality Election Code of Conduct Rules, 2026; District Council Election Code of Conduct Rules, 2026 and City Corporation Election Code of Conduct Rules, 2026 and published them on the Commission's website (www.ecs.gov.bd) to seek comments from relevant stakeholders. Transparency International Bangladesh (TIB) has welcomed this initiative of the Election Commission and already submitted its review and recommendations on the aforementioned draft codes of conduct rules for the Commission's consideration. TIB expects that these observations and recommendations will be given due consideration and that the necessary revisions and refinements will be incorporated into the final versions of the rules.",
+          "position": 1
+        },
+        {
+          "url": "https://www.ti-bangladesh.org/images/assets/1792436793_July-Newsletter-2026-TIB.pdf",
+          "title": "Overview",
+          "description": "TIB Recommends on the Draft Rules for Local Government Elections\nEnsuring free and fair competition as Bangladesh enters a new political order requires enforceable\nground rules that guarantee an equal opportunity for all candidates. Welcoming the Election\nCommission's public call for feedback on draft conduct codes across five local government election\ncategories, Transparency International Bangladesh (TIB) submitted concrete recommendations aimed\nat closing regulatory loopholes and eliminating biased provisions. Pushing for rules that are\nunambiguous, practical, and strictly policed, this intervention aims to build public trust in grassroots\ndemocracy before citizens head to the polls.",
+          "position": 2
+        },
+        {
+          "url": "https://www.ti-bangladesh.org/en/articles/law-review/7471",
+          "title": "Review of the Government Jolmohal Act 2026 (Draft): TIB Analysis and Recommendations",
+          "description": "Transparency International Bangladesh (TIB) has conducted a review of the “Government Jolmohal Act 2026 (Draft): TIB Analysis and Recommendations” and has recommended the amendment of several sections along with the inclusion of some critical issues. Please click for more details:",
+          "position": 3
+        },
+        {
+          "url": "https://ti-bangladesh.org/images/2026/report/100-days/Executive-Summary-on-100-days-of-BNP-led-governments-TIB-En.pdf",
+          "title": "ti-bangladesh.org/images/2026/report/100-days/Executive-Summary-on-100-days-of-BNP-led-governments-TIB-En.pdf",
+          "description": "•\nLocal Government – Legal and institutional reforms, appointment of administrators, election\npreparations, and regular activities.\n\nInitiatives were taken by the Election Commission to amend the electoral code of conduct to ensure\nfree, fair, and violence-free local government elections – these include assurance to increase the\nsecurity deposit to discourage dummy candidates, introduce online submission of nomination papers,\nand abolish or amend requirements such as submitting supporters’ signatures for candidacy.\n▪\nThere is a plan to prepare for local government elections from October 2026.",
+          "position": 4
+        },
+        {
+          "url": "https://www.ti-bangladesh.org/en/articles/law-review/7539",
+          "title": "Review and Recommendations on Cabinet-approved ‘National Human Rights Commission Act, 2026 (Draft)’ by Transparency International Bangladesh (TIB)",
+          "description": "# Review and Recommendations on Cabinet-approved ‘National Human Rights Commission Act, 2026 (Draft)’ by Transparency International Bangladesh (TIB)",
+          "position": 5
+        },
+        {
+          "url": "https://ti-bangladesh.org/images/2025/report/ig-one-year/Executive-Summary-IG-One-Year-Revised-En.pdf",
+          "title": "ti-bangladesh.org/images/2025/report/ig-one-year/Executive-Summary-IG-One-Year-Revised-En.pdf",
+          "description": "Removal of elected representatives at all tiers of local government\ninstitutions and appointment of administrative officials — mayors\nof 12 city corporations, chairmen of 60 district councils, and all\nchairmen, vice-chairmen, female vice-chairmen of 493 upazila\nparishads, and mayors of municipalities across the country — a\ntotal of 1,876 elected representatives removed across these four\ntiers of local government.\n\nwith the\nBNP, resulting in a boycott of the consensus commission meeting.\n\nDisagreements have also arisen over the timing of local government elections.\nState/Government Operations: Law and Order\nObservations\nComments\nProgress\n\nMajor reshuffling in the police force —",
+          "position": 6
+        },
+        {
+          "url": "https://www.ti-bangladesh.org/en/articles/law-review/7537",
+          "title": "Review and Recommendations on Cabinet-approved ‘National Human Rights Commission Act, 2026 (Draft) by Transparency International Bangladesh (TIB)",
+          "description": "The draft National Human Rights Commission Act, 2026 proposes the legal framework governing the Commission’s composition, appointments, powers, functions, and administrative and financial management. While welcoming several positive additions to the Cabinet-approved draft, TIB has raised concerns over several key sections that may undermine the Commission’s independence, institutional autonomy, and effectiveness. TIB has therefore presented 25 recommendations aimed at establishing an independent, pluralistic, accountable, and effective Commission consistent with the Paris Principles.",
+          "position": 7
+        },
+        {
+          "url": "https://ti-bangladesh.org/upload/files/policy-brief/2026/TIB-Policy-Brief-on-Anti-corruption-and-Good-Governance-Commitments-Implementation-TIB-154-En.pdf",
+          "title": "ti-bangladesh.org/upload/files/policy-brief/2026/TIB-Policy-Brief-on-Anti-corruption-and-Good-Governance-Commitments-...",
+          "description": "❖ In line with the recommendations of the Local Government Reform Commission,\narrangements should be made to ensure non-partisan local government elections. A\nroadmap should also be developed to strengthen the financial, institutional, and\nadministrative capacity of local government institutions (LGIs).\n\ninstitutions, the following measures must be taken in line with the recommendations\nof the Local Government Reform Commission:\n▪ Ensure non-partisan elections free from political influence at all levels of local\ngovernment institutions.\n▪ Formulate specific plans and roadmaps to guarantee economic and institutional\ncapacity, effectiveness, and accountability of local government.",
+          "position": 8
+        },
+        {
+          "url": "https://www.ti-bangladesh.org/en/articles/law-review/7282",
+          "title": "\"The Bangladesh Telecommunication Regulatory Commission Regulation for Digital, Social Media and OTT Platforms, 2021\" Reviews and Recommendations",
+          "description": "Published: 03 April 2022\nAccording to the extended title of the draft regulation, the intention appears to be to regulate digital media, social media, and OTT platforms. On the other hand, clause 1(3) states that the draft regulation shall apply to internet-based service providers delivering content, a service, or an application provided to end-user over the public internet.\n\nBTRC should appropriately amend the draft regulation to\n(i) limit its application to Bangladesh;\n(ii) clearly define the terms “internet-based service provider”, “service”, or “application”",
+          "position": 9
+        },
+        {
+          "url": "https://ti-bangladesh.org/images/2025/report/ig-one-year/Executive-Summary-IG-One-Year-En.pdf",
+          "title": "ti-bangladesh.org/images/2025/report/ig-one-year/Executive-Summary-IG-One-Year-En.pdf",
+          "description": " Removal of elected representatives at all tiers of local\ngovernment institutions and appointment of administrative\nofficials — mayors of 12 city corporations, chairmen of 60\ndistrict councils, and all chairmen, vice-chairmen, female\nvice-chairmen of 493 upazila parishads, and mayors of\nmunicipalities across the country — a total of 1,876 elected\nrepresentatives removed across these four tiers of local\ngovernment.\n\nwith the BNP, resulting in a boycott of the consensus commission meeting.\n\nDisagreements have also arisen over the timing of local government elections.\n The absence of\na clear\nroadmap from\nthe Interim\nGovernment\nregarding the\nelection has\ncreated scope\nfor future ",
+          "position": 10
+        }
+      ]
+    }
+  },
+  "site:mole.gov.bd \"নিম্নতম মজুরী বোর্ড গঠন সংক্রান্ত প্রজ্ঞাপন\"": {
+    "success": false,
+    "error": "Keyless Exa search failed: Unrecognized MCP response shape. Set EXA_API_KEY (https://exa.ai) or another web backend via `hermes tools` for reliable service."
+  }
+}

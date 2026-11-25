@@ -1,0 +1,190 @@
+{
+  "verified_at": "2026-11-22T12:15:46Z",
+  "files": {
+    "editorial-dossier-draft.md": {
+      "exists": true,
+      "bytes": 27872
+    },
+    "editorial-dossier-reviewed.md": {
+      "exists": true,
+      "bytes": 28095
+    },
+    "script-treatments-draft.md": {
+      "exists": true,
+      "bytes": 20237
+    },
+    "script-treatments-reviewed.md": {
+      "exists": true,
+      "bytes": 20505
+    },
+    "gpt-5.6-sol-review.md": {
+      "exists": true,
+      "bytes": 8295
+    },
+    "review-input.txt": {
+      "exists": true,
+      "bytes": 51577
+    },
+    "review-stdout.txt": {
+      "exists": true,
+      "bytes": 8295
+    },
+    "review-stderr.txt": {
+      "exists": true,
+      "bytes": 36
+    },
+    "review-exit-code.txt": {
+      "exists": true,
+      "bytes": 2
+    },
+    "review-provenance.json": {
+      "exists": true,
+      "bytes": 1473
+    },
+    "review-disposition.md": {
+      "exists": true,
+      "bytes": 2206
+    },
+    "acceptance-checklist.md": {
+      "exists": true,
+      "bytes": 5211
+    },
+    "citation-ledger.json": {
+      "exists": true,
+      "bytes": 8682
+    },
+    "competitor/channel-metadata.json": {
+      "exists": true,
+      "bytes": 9238
+    },
+    "competitor/KFykmXJB8Vo-helper.txt": {
+      "exists": true,
+      "bytes": 1498
+    },
+    "competitor/KFykmXJB8Vo-oembed.json": {
+      "exists": true,
+      "bytes": 972
+    },
+    "competitor/KFykmXJB8Vo-watch-extract.md": {
+      "exists": true,
+      "bytes": 52833
+    },
+    "competitor/retrieval-log.md": {
+      "exists": true,
+      "bytes": 2656
+    }
+  },
+  "all_required_files_exist": true,
+  "dossier_topics": 3,
+  "field_counts": {
+    "TOPIC": 3,
+    "WHAT HAPPENED": 3,
+    "WHAT IS CONFIRMED": 3,
+    "WHAT IS ALLEGED": 3,
+    "WHAT IS DISPUTED": 3,
+    "WHAT REMAINS UNKNOWN": 3,
+    "WHY IT MATTERS": 3,
+    "LEGAL / POLICY CONTEXT": 3,
+    "HISTORICAL CONTEXT": 3,
+    "PRIMARY SOURCES": 3,
+    "RELIABLE SECONDARY SOURCES": 3,
+    "QUESTIONS THAT REMAIN": 3,
+    "POSSIBLE VIDEO THESIS": 3,
+    "HOOK": 3,
+    "PUBLIC INTEREST": 3,
+    "VIRAL POTENTIAL": 3,
+    "EVIDENCE QUALITY": 3,
+    "ACTION": 3
+  },
+  "treatments": 3,
+  "selected_reels": 10,
+  "citation_verify": {
+    "editorial-dossier-reviewed.md": {
+      "exit_code": 0,
+      "stdout": "info: stats: 140 prose sentence(s), 49 with declared provenance (35%) — 49 cited, 0 marked [unverified] (a sentence may be both); 14 distinct source(s) cited, 19 in ledger (14 with evidence quotes)\nwarn: registered in the ledger but not cited in this draft: [2], [3], [6], [11], [17]\ncitations OK",
+      "stderr": ""
+    },
+    "script-treatments-reviewed.md": {
+      "exit_code": 0,
+      "stdout": "info: stats: 125 prose sentence(s), 23 with declared provenance (18%) — 23 cited, 0 marked [unverified] (a sentence may be both); 13 distinct source(s) cited, 19 in ledger (14 with evidence quotes)\nwarn: registered in the ledger but not cited in this draft: [2], [3], [6], [11], [15], [17]\ncitations OK",
+      "stderr": ""
+    }
+  },
+  "review_exit_code": "0",
+  "review_stdout_nonempty": true,
+  "runtime_session": {
+    "id": "20261122_121331_ee9eb9",
+    "model": "gpt-5.6-sol",
+    "billing_provider": "openai-codex",
+    "billing_mode": "subscription_included",
+    "api_call_count": 1,
+    "tool_call_count": 0,
+    "input_tokens": 22938,
+    "output_tokens": 1712,
+    "reasoning_tokens": 169,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "included",
+    "end_reason": "cli_close"
+  },
+  "index_updated": true,
+  "state_current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
+  "state_current_review_session": "20261122_121331_ee9eb9",
+  "state_run_status": "complete_with_external_evidence_gaps",
+  "global_cutoff": null,
+  "competitor_unique_count": 30,
+  "acceptance": {
+    "dossier_fields": {
+      "status": "COMPLETE",
+      "topics": 3,
+      "required_field_counts": 18
+    },
+    "source_evidence_citations": {
+      "status": "COMPLETE",
+      "dossier_verify_exit": 0,
+      "treatments_verify_exit": 0,
+      "evidence_gate": true,
+      "cited_sources_with_quotes": 14
+    },
+    "requested_evaluation": {
+      "status": "COMPLETE",
+      "session_id": "20261122_121331_ee9eb9",
+      "verified_model": "gpt-5.6-sol",
+      "exit_code": 0
+    },
+    "competitor_metadata": {
+      "status": "COMPLETE",
+      "unique_entries": 30,
+      "coverage": "initial tab only",
+      "new_entries": 1
+    },
+    "competitor_content": {
+      "status": "PARTIAL",
+      "new_content_retrieved": true,
+      "videos_with_substantial_watch_transcript": 1,
+      "remaining": "caption authorship/audio completeness and exact 17/18 Nov date unresolved"
+    },
+    "ten_total_selected_reels": {
+      "status": "COMPLETE",
+      "total": 10,
+      "distribution": {
+        "icj": 4,
+        "measles": 3,
+        "banking": 3
+      }
+    },
+    "storage_verification": {
+      "status": "COMPLETE",
+      "artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/acceptance-checklist.md"
+    },
+    "final_release_review": {
+      "status": "REQUIRES_HUMAN_REVIEW",
+      "missing": "same-day updates, legal/public-health review, source responses, rights/consent and timed narration"
+    },
+    "banking_treatment": {
+      "status": "BLOCKED_ACCESS",
+      "missing": "readable current and base circulars",
+      "release_impact": "HOLD"
+    }
+  },
+  "complete": true
+}

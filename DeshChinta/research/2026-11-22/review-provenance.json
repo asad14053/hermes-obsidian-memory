@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "requested_model": "gpt-5.6-sol",
+  "provider": "openai-codex",
+  "route": "ChatGPT Codex OAuth",
+  "session_id": "20261122_121331_ee9eb9",
+  "exit_code": 0,
+  "stdout_bytes": 8295,
+  "stderr": "session_id only",
+  "substantive_output": true,
+  "runtime_verified": {
+    "model": "gpt-5.6-sol",
+    "billing_provider": "openai-codex",
+    "billing_base_url": "https://chatgpt.com/backend-api/codex",
+    "billing_mode": "subscription_included",
+    "api_call_count": 1,
+    "tool_call_count": 0,
+    "input_tokens": 22938,
+    "output_tokens": 1712,
+    "reasoning_tokens": 169,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "included"
+  },
+  "review_scope": "Independent bounded desk review of supplied artifacts; maximum 1200 words; no tools; no fresh source verification or legal/public-health advice",
+  "input": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/review-input.txt",
+  "stdout": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/review-stdout.txt",
+  "stderr_path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/review-stderr.txt",
+  "raw_review": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/gpt-5.6-sol-review.md",
+  "reviewed_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
+  "reviewed_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
+  "completed_at": "2026-11-22T12:15:46Z"
+}

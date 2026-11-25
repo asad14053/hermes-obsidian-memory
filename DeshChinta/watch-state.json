@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "watch": "DeshChinta public-interest research",
-  "last_run_completed_at": "2026-11-01T12:19:05+00:00",
+  "last_run_completed_at": "2026-11-22T12:15:46+00:00",
   "run_status": "complete_with_external_evidence_gaps",
   "last_successful_global_cutoff": null,
-  "global_cutoff_note": "No complete source-stream cutoff established; relevance-ranked search is not exhaustive and official event streams had gaps. Per-source successful checks only.",
+  "global_cutoff_note": "No complete source-stream cutoff established; multilingual relevance-ranked search is not exhaustive and official DGHS/BB/ICJ document captures had gaps. Per-source event cutoffs only.",
   "next_scan_overlap_days": 7,
   "watch_contract": {
     "scope": [
@@ -52,7 +52,7 @@
       "decision": "MAKE narrow attributed explainer with legal-review gate",
       "evidence": "MEDIUM",
       "public_interest": 10,
-      "reported_this_run": true
+      "reported_this_run": false
     },
     {
       "id": "bd-2026-10-26-cpb-office-confrontation",
@@ -70,7 +70,7 @@
       "decision": "RESEARCH MORE",
       "evidence": "MEDIUM",
       "public_interest": 9,
-      "reported_this_run": true
+      "reported_this_run": false
     },
     {
       "id": "bd-2026-10-27-malaysia-fta-round-one",
@@ -110,12 +110,12 @@
       "decision": "MAKE reform-scoreboard explainer after status refresh",
       "evidence": "HIGH",
       "public_interest": 9,
-      "reported_this_run": true
+      "reported_this_run": false
     },
     {
       "id": "bd-2026-11-01-rmg-wage-board-formed",
       "event_date": "2026-11-01",
-      "latest_report_date": "2026-11-01",
+      "latest_report_date": "2026-11-14",
       "category": [
         "economy",
         "law",
@@ -127,10 +127,11 @@
         5,
         6
       ],
-      "decision": "MAKE report-attributed process explainer; obtain notifications before asserting legal details",
-      "evidence": "MEDIUM",
-      "public_interest": 9,
-      "reported_this_run": true
+      "decision": "MAKE process explainer after 16 November refresh; Tk32,000 remains worker proposal",
+      "evidence": "HIGH for proposal/process; MEDIUM for incident responsibility",
+      "public_interest": 10,
+      "reported_this_run": false,
+      "update": "Worker representative proposed Tk32,000 on 9 Nov; employer counterproposal absent from retrieved meeting report; next meeting scheduled 16 Nov; closures/unrest require dated classification."
     },
     {
       "id": "bd-2026-10-26-russia-war-recruitment-trafficking-un-report",
@@ -152,6 +153,114 @@
       "decision": "MAKE safety and accountability explainer; no unreconciled Bangladesh total",
       "evidence": "HIGH for UN finding and Bangladesh inclusion; lower for local totals",
       "public_interest": 10,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-08-up-election-five-phase-existing-framework",
+      "event_date": "2026-11-08",
+      "latest_report_date": "2026-11-12",
+      "category": [
+        "elections",
+        "governance",
+        "institutions"
+      ],
+      "source_ids": [
+        5,
+        6,
+        7,
+        9,
+        22
+      ],
+      "decision": "MAKE voter-rulebook explainer after SRO 404 and final-list audit",
+      "evidence": "HIGH for schedule; MEDIUM-HIGH for reform-gap framing",
+      "public_interest": 9,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-12-third-fsru-cnee-approval",
+      "event_date": "2026-11-12",
+      "latest_report_date": "2026-11-13",
+      "category": [
+        "economy",
+        "public policy",
+        "international relations",
+        "corruption"
+      ],
+      "source_ids": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "decision": "RESEARCH MORE then MAKE attributed cost-and-risk explainer",
+      "evidence": "HIGH for approval/cost options; MEDIUM for procurement-risk interpretation",
+      "public_interest": 9,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-19-icj-myanmar-rohingya-genocide-merits",
+      "event_date": "2026-11-19",
+      "latest_report_date": "2026-11-21",
+      "category": [
+        "international relations",
+        "law",
+        "civil rights",
+        "governance"
+      ],
+      "source_ids": [
+        1,
+        4,
+        5,
+        18,
+        19
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
+      "decision": "MAKE verdict-to-enforcement explainer after legal/status refresh",
+      "evidence": "HIGH for judgment; MEDIUM for implementation forecast",
+      "public_interest": 10,
+      "reported_this_run": true
+    },
+    {
+      "id": "bd-2026-11-22-measles-outbreak-dghs-toll-1352",
+      "event_date": "2026-11-22",
+      "latest_report_date": "2026-11-22",
+      "category": [
+        "public policy",
+        "health",
+        "social problems",
+        "institutions"
+      ],
+      "source_ids": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
+      "decision": "MAKE urgent classification-and-accountability explainer after current bulletin and clinical review",
+      "evidence": "MEDIUM-HIGH for indirectly authenticated daily totals; HIGH for earlier WHO/UNICEF context",
+      "public_interest": 10,
+      "reported_this_run": true
+    },
+    {
+      "id": "bd-2026-11-19-bb-stimulus-stay-order-eligibility",
+      "event_date": "2026-11-19",
+      "latest_report_date": "2026-11-20",
+      "category": [
+        "economy",
+        "governance",
+        "institutions",
+        "public policy"
+      ],
+      "source_ids": [
+        12,
+        13,
+        14
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
+      "decision": "HOLD until BRPD-1 Circular Letters 40 and 25 are read",
+      "evidence": "MEDIUM-HIGH for broad reported change; MEDIUM for clause-level analysis",
+      "public_interest": 9,
       "reported_this_run": true
     }
   ],
@@ -202,18 +311,23 @@
       "cutoff": null
     },
     "competitor": {
-      "status": "metadata_current_content_inherited_partial",
+      "status": "metadata_complete_content_partial_with_one_watch_transcript",
       "unique_entries": 30,
       "pagination": "first_tab_only_no_continuation_requested",
       "exact_latest_upload_date_verified": false,
-      "complete_stream_cutoff": null,
-      "latest_video_id": "YSNoS0UqGPg",
-      "new_video_since_prior_run": false,
-      "helper_status": "IP blocked",
-      "watch_page_status": "no accessible caption track in current run",
-      "prior_content_analysis": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/competitor/competitor-recovery.md",
-      "current_retrieval_log": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/competitor/retrieval-log.md",
-      "checked_at": "2026-11-01T12:19:05+00:00"
+      "latest_video_id": "KFykmXJB8Vo",
+      "new_video_since_prior_run": true,
+      "new_video_ids": [
+        "KFykmXJB8Vo"
+      ],
+      "helper_status": "cloud IP blocked after isolated-venv install and retry",
+      "watch_page_status": "substantial transcript body recovered; oEmbed title/author validated; caption provenance/audio completeness unverified; extractor date conflict 17/18 Nov",
+      "transcript_section_characters": {
+        "KFykmXJB8Vo": 19916
+      },
+      "current_retrieval_log": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/retrieval-log.md",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "complete_stream_cutoff": null
     },
     "UN_A_81_L_8": {
       "status": "success_exact_document",
@@ -244,9 +358,73 @@
       "checked_at": "2026-11-01T12:19:05+00:00",
       "event_cutoff": "2026-10-29",
       "note": "Original ministry close-out release still not recovered; final agreement not yet due."
+    },
+    "RMG_wage_board_9_16_Nov": {
+      "status": "partial_primary_secondary_success",
+      "checked_at": "2026-11-15T12:19:23+00:00",
+      "event_cutoff": "2026-11-14",
+      "note": "Official notification page and two image PDFs recovered; worker proposal and dated unrest reporting recovered; 16 Nov outcome not yet due at cutoff; PDFs need visual/OCR audit."
+    },
+    "EC_UP_election_2026_27": {
+      "status": "official_index_and_secondary_success_primary_pdf_needs_ocr",
+      "checked_at": "2026-11-15T12:19:23+00:00",
+      "event_cutoff": "2026-11-12",
+      "note": "Five-phase schedule reported from EC briefing; official EC page and Government Press list SRO 404; clause text not audited."
+    },
+    "FSRU_CNEE_approval": {
+      "status": "secondary_reports_attribute_finance_ministry_statement_original_decision_docs_missing",
+      "checked_at": "2026-11-15T12:19:23+00:00",
+      "event_cutoff": "2026-11-12",
+      "note": "Approval and cost corroborated by Reuters/bdnews24; CCGP memo, matrix, feasibility study and contract not recovered."
+    },
+    "Bangladesh_political_violence_10_15_Nov": {
+      "status": "secondary_coverage_primary_incident_records_missing",
+      "checked_at": "2026-11-15T12:19:23+00:00",
+      "cutoff": null,
+      "note": "Current reporting recovered; no consolidated police/case/medical record set, so no event-completeness cutoff."
+    },
+    "migration_clearance_12_countries": {
+      "status": "late_indexed_secondary_report_original_directive_missing",
+      "checked_at": "2026-11-15T12:19:23+00:00",
+      "event_cutoff": "2026-11-06",
+      "note": "Logged as update to trafficking policy file; ministry directive/BAIRA circular not recovered; not selected under three-topic cap."
+    },
+    "ICJ_Gambia_v_Myanmar_2026": {
+      "status": "official_docket_success_pdf_blocked_secondary_and_party_responses_success",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "event_cutoff": "2026-11-19",
+      "complete_stream_cutoff": null,
+      "note": "Official case page and dated merits event recovered; direct official PDF returned 403 and archive recovery found no copy; UN News and Bangladesh/Myanmar response evidence saved."
+    },
+    "DGHS_measles_22Nov2026": {
+      "status": "secondary_daily_bulletin_success_official_dashboard_dynamic_failure",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "event_cutoff": "2026-11-22",
+      "complete_stream_cutoff": null,
+      "note": "TBS captured DGHS-attributed totals; public dashboard returned zero facility reports, so current totals are indirectly authenticated and no official-stream cutoff advanced."
+    },
+    "BB_BRPD1_L40_2026": {
+      "status": "secondary_corroboration_success_official_pdf_body_blocked",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "event_cutoff": "2026-11-19",
+      "complete_stream_cutoff": null,
+      "note": "Three independent reports agree on broad eligibility change; official current and base circular bodies not recovered; banking treatment held."
+    },
+    "RMG_wage_board_23Nov": {
+      "status": "NOT_YET_DUE",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "cutoff": null,
+      "next_trigger": "After scheduled 23 November meeting; employer proposal and outcome did not exist at research cutoff."
+    },
+    "Rooppur_unit1_grid_trial": {
+      "status": "candidate_secondary_and_official_attributed_success_not_selected",
+      "checked_at": "2026-11-22T12:15:46+00:00",
+      "event_cutoff": "2026-11-17",
+      "complete_stream_cutoff": null,
+      "note": "Material candidate logged but displaced by three-topic cap; requires regulator/safety-document review before production."
     }
   },
-  "deduplication": "Prior October 27 IGP, CPB and Malaysia-FTA events remain single underlying events. The FTA round close is an update, not a fourth topic. The three selected new events are LDC-extension adoption, RMG wage-board formation and the UN trafficking report concerning Bangladeshis.",
+  "deduplication": "New underlying events: 19 Nov ICJ merits judgment and BB eligibility directive. Measles is a material 22 Nov update to the continuing 2026 outbreak. RMG is an update to the existing wage-board event but the 23 Nov outcome was NOT_YET_DUE. July caretaker ruling was rejected as stale; Rooppur/admissions/social-media candidates were logged but not selected.",
   "artifacts": {
     "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-editorial-dossier.md",
     "script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-three-script-proposals.md",
@@ -255,14 +433,15 @@
     "reviewed_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/three-script-proposals-reviewed.md",
     "repair_evidence": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/evidence-recovery.md",
     "competitor_content_analysis": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/competitor/competitor-recovery.md",
-    "current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/editorial-dossier-reviewed.md",
-    "current_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/script-treatments-reviewed.md",
-    "current_review": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/gpt-5.6-sol-review.md",
-    "current_review_provenance": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/review-provenance.json",
-    "current_acceptance_checklist": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/acceptance-checklist.md",
-    "current_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/citation-ledger.json",
-    "current_evidence_dir": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/evidence",
-    "current_competitor_metadata": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/competitor/channel-metadata.json"
+    "current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
+    "current_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
+    "current_review": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/gpt-5.6-sol-review.md",
+    "current_review_provenance": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/review-provenance.json",
+    "current_acceptance_checklist": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/acceptance-checklist.md",
+    "current_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
+    "current_evidence_dir": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/evidence",
+    "current_competitor_metadata": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/channel-metadata.json",
+    "current_competitor_content": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/retrieval-log.md"
   },
   "evaluation": {
     "requested": "GPT-5.6 sol",
@@ -286,15 +465,17 @@
     "requested": "gpt-5.6-sol",
     "actual_model_verified": "gpt-5.6-sol",
     "provider": "openai-codex",
-    "session_id": "20261101_121428_db09d3",
+    "session_id": "20261122_121331_ee9eb9",
     "exit_code": 0,
     "api_call_count": 1,
+    "tool_call_count": 0,
     "billing_mode": "subscription_included",
-    "review_artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/gpt-5.6-sol-review.md",
-    "reviewed_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/editorial-dossier-reviewed.md",
-    "reviewed_revision": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/script-treatments-reviewed.md",
-    "reviewed_at": "2026-11-01T12:19:05+00:00",
-    "scope": "Independent desk review of supplied documents; no fresh source authentication or qualified legal review"
+    "estimated_cost_usd": 0.0,
+    "review_artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/gpt-5.6-sol-review.md",
+    "reviewed_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
+    "reviewed_revision": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
+    "reviewed_at": "2026-11-22T12:15:46+00:00",
+    "scope": "Independent desk review of supplied documents; no fresh source authentication or qualified legal/public-health review"
   },
   "repair_status": {
     "updated_at": "2026-10-27T17:41:58.440759+00:00",
@@ -377,47 +558,55 @@
   "acceptance_checklist_current": {
     "dossier_fields": {
       "status": "COMPLETE",
-      "topics": 3
+      "topics": 3,
+      "required_field_counts": 18
     },
     "source_evidence_citations": {
       "status": "COMPLETE",
       "dossier_verify_exit": 0,
       "treatments_verify_exit": 0,
-      "evidence_gate": true
+      "evidence_gate": true,
+      "cited_sources_with_quotes": 14
     },
     "requested_evaluation": {
       "status": "COMPLETE",
-      "session_id": "20261101_121428_db09d3",
+      "session_id": "20261122_121331_ee9eb9",
       "verified_model": "gpt-5.6-sol",
       "exit_code": 0
     },
     "competitor_metadata": {
       "status": "COMPLETE",
       "unique_entries": 30,
-      "coverage": "initial tab only"
+      "coverage": "initial tab only",
+      "new_entries": 1
     },
     "competitor_content": {
       "status": "PARTIAL",
-      "new_content_retrieved": false,
-      "prior_partial_transcript_retained": true,
-      "next_trigger": "new video or newly accessible lawful transcript/caption"
+      "new_content_retrieved": true,
+      "videos_with_substantial_watch_transcript": 1,
+      "remaining": "caption authorship/audio completeness and exact 17/18 Nov date unresolved"
     },
     "ten_total_selected_reels": {
       "status": "COMPLETE",
       "total": 10,
       "distribution": {
-        "trafficking": 4,
-        "ldc": 3,
-        "wage_board": 3
+        "icj": 4,
+        "measles": 3,
+        "banking": 3
       }
     },
     "storage_verification": {
       "status": "COMPLETE",
-      "artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/acceptance-checklist.md"
+      "artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/acceptance-checklist.md"
     },
     "final_release_review": {
       "status": "REQUIRES_HUMAN_REVIEW",
-      "missing": "case-specific legal review, rights/consent, response decisions and timed final narration"
+      "missing": "same-day updates, legal/public-health review, source responses, rights/consent and timed narration"
+    },
+    "banking_treatment": {
+      "status": "BLOCKED_ACCESS",
+      "missing": "readable current and base circulars",
+      "release_impact": "HOLD"
     }
   },
   "run_history": [
@@ -432,6 +621,30 @@
       "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/editorial-dossier-reviewed.md",
       "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-01/script-treatments-reviewed.md",
       "review_session": "20261101_121428_db09d3"
+    },
+    {
+      "completed_at": "2026-11-15T12:19:23+00:00",
+      "status": "complete_with_external_evidence_gaps",
+      "topics": [
+        "bd-2026-11-01-rmg-wage-board-formed",
+        "bd-2026-11-08-up-election-five-phase-existing-framework",
+        "bd-2026-11-12-third-fsru-cnee-approval"
+      ],
+      "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/editorial-dossier-reviewed.md",
+      "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/script-treatments-reviewed.md",
+      "review_session": "20261115_121533_e3e369"
+    },
+    {
+      "completed_at": "2026-11-22T12:15:46+00:00",
+      "status": "complete_with_external_evidence_gaps",
+      "topics": [
+        "bd-2026-11-19-icj-myanmar-rohingya-genocide-merits",
+        "bd-2026-11-22-measles-outbreak-dghs-toll-1352",
+        "bd-2026-11-19-bb-stimulus-stay-order-eligibility"
+      ],
+      "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
+      "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
+      "review_session": "20261122_121331_ee9eb9"
     }
   ]
 }

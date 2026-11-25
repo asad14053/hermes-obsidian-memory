@@ -1,0 +1,51 @@
+{
+  "scored_at": "2026-11-22T13:02:39Z",
+  "scale": "Each criterion scored 0-10; total is an unweighted sum out of 70.",
+  "criteria": [
+    "public_interest",
+    "timeliness",
+    "evidence_strength",
+    "novelty",
+    "channel_fit",
+    "viral_potential",
+    "meaningful_explanation"
+  ],
+  "candidates": [
+    {
+      "topic": "Riemann formal-community certification",
+      "scores": [10, 10, 10, 10, 9, 10, 10],
+      "total": 69,
+      "selected": true
+    },
+    {
+      "topic": "ICJ judgment to safe Rohingya return",
+      "scores": [10, 10, 9, 9, 10, 10, 10],
+      "total": 68,
+      "selected": false
+    },
+    {
+      "topic": "Measles: suspected versus confirmed deaths",
+      "scores": [10, 10, 8, 8, 10, 9, 10],
+      "total": 65,
+      "selected": false
+    },
+    {
+      "topic": "OpenAI protected-reasoning extraction",
+      "scores": [9, 9, 8, 10, 9, 9, 10],
+      "total": 64,
+      "selected": false
+    },
+    {
+      "topic": "Bangladesh Bank stay-order stimulus eligibility",
+      "scores": [9, 9, 7, 9, 10, 9, 10],
+      "total": 63,
+      "selected": false
+    },
+    {
+      "topic": "US chip controls follow rented compute",
+      "scores": [8, 9, 10, 9, 8, 8, 10],
+      "total": 62,
+      "selected": false
+    }
+  ]
+}

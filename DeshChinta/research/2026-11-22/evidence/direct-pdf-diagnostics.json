@@ -1,0 +1,12 @@
+{
+  "icj": {
+    "status": 403,
+    "final_url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-pre-01-00-en.pdf",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 5785,
+    "prefix": "3c21444f43545950452068746d6c3e3c68746d6c"
+  },
+  "bb": {
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.bb.org.bd\\', port=443): Max retries exceeded with url: /mediaroom/circulars/brpd/nov192026brpd-1l40.pdf (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.bb.org.bd\\', port=443): Failed to resolve \\'www.bb.org.bd\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "url": "http://mole.gov.bd/pages/notices/%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%AE%E0%A6%A4%E0%A6%AE-%E0%A6%AE%E0%A6%9C%E0%A7%81%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%AA%E0%A6%A8-4gzfe7-6ae73087ffd11fcb4be11691",
+    "title": "",
+    "error": "Keyless Keenable extract failed: {\"error\":\"Not found\",\"message\":\"The page does not exist at this URL. Check that the URL is correct.\",\"type\":\"target_error\",\"code\":\"page_not_found\",\"fix\":\"The site says the page does not exist. Retrying the same URL returns the same 404: check the URL, or use another search result.\",\"docs_url\":\"https://docs.keenable.ai/errors#page-not-found\",\"retryable\":false,\"request_id\":\"01a1df1a-5e13-7563-90fb-d0449cad37aa\"}. Set KEENABLE_API_KEY (https://keenable.ai) for reliable service.",
+    "chars": 0,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/01-mole-wage-board.md"
+  },
+  {
+    "id": 2,
+    "url": "https://www.tbsnews.net/economy/rmg/rmg-workers-propose-tk32000-minimum-wage-owners-get-4-days-submit-counterproposal",
+    "title": "RMG workers' representative propose Tk32,000 minimum wage; owners to submit counterproposal in 4 days",
+    "error": null,
+    "chars": 3922,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/02-tbs-wage-proposal.md"
+  },
+  {
+    "id": 3,
+    "url": "https://today.thefinancialexpress.com.bd/first-page/employers-may-boycott-wage-talks-unless-unrest-ends-1794508231",
+    "title": "Latest Financial News, Finance News today in Bangladesh",
+    "error": null,
+    "chars": 5099,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/03-fe-wage-unrest.md"
+  },
+  {
+    "id": 4,
+    "url": "https://www.hrw.org/news/2026/11/05/bangladesh-labor-protests-turn-violent",
+    "title": "Bangladesh Labor Protests Turn Violent",
+    "error": null,
+    "chars": 4248,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/04-hrw-labor.md"
+  },
+  {
+    "id": 5,
+    "url": "https://www.thedailystar.net/news/bangladesh/news/polls-ec-sticks-old-laws-key-reforms-left-out-4318836",
+    "title": "UP polls: EC sticks to old laws, key reforms left out",
+    "error": null,
+    "chars": 5038,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/05-dailystar-up-reform.md"
+  },
+  {
+    "id": 6,
+    "url": "https://en.prothomalo.com/bangladesh/2tlwfdb8um",
+    "title": "EC plans to hold first-phase elections in 1,000 UPs on 21 January  | Prothom Alo",
+    "error": null,
+    "chars": 2452,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/06-prothom-up-schedule.md"
+  },
+  {
+    "id": 7,
+    "url": "https://ecs.gov.bd/en/category/union-parishad-election",
+    "title": "",
+    "error": "Keyless Exa extract failed: Unrecognized MCP response shape. Set EXA_API_KEY (https://exa.ai) or another web backend via `hermes tools` for reliable service.",
+    "chars": 0,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/07-ecs-up-page.md"
+  },
+  {
+    "id": 8,
+    "url": "https://www.ti-bangladesh.org/en/articles/law-review/7514",
+    "title": "TIB's Review and Recommendations on the Draft Rules for Local Government Elections",
+    "error": null,
+    "chars": 1614,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/08-tib-local-election.md"
+  },
+  {
+    "id": 9,
+    "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/63429",
+    "title": "",
+    "error": "Keyless Exa extract failed: HTTP 429: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32000,\"message\":\"You've hit Exa's free MCP rate limit. Create a free Exa account to get your own usage allowance and rate limits. No payment method required.\\n\\nFix: Create API key at https://dashboard.exa.ai/api-keys , then either:\\n- Set the header: Authorization:. Set EXA_API_KEY (https://exa.ai) or another web backend via `hermes tools` for reliable service.",
+    "chars": 0,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/09-dpp-sro404.md"
+  },
+  {
+    "id": 10,
+    "url": "https://www.thedailystar.net/news/bangladesh/news/govt-approves-chinese-fsru-project-despite-higher-cost-4322641",
+    "title": "Govt approves Chinese FSRU project despite higher cost | The Daily Star",
+    "error": null,
+    "chars": 3233,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/10-dailystar-fsru.md"
+  },
+  {
+    "id": 11,
+    "url": "https://bdnews24.com/bangladesh/97egjcdad4",
+    "title": "Bangladesh approves China’s third LNG terminal project",
+    "error": null,
+    "chars": 3332,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/11-bdnews-fsru.md"
+  },
+  {
+    "id": 12,
+    "url": "https://au.marketscreener.com/news/bangladesh-picks-chinese-firm-to-build-third-floating-lng-terminal-ce785ed8de8cff21",
+    "title": "Bangladesh picks Chinese firm to build third floating LNG terminal | MarketScreener Australia",
+    "error": null,
+    "chars": 2886,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/12-reuters-fsru.md"
+  },
+  {
+    "id": 13,
+    "url": "https://petrobangla.org.bd/pages/static-pages/6922dced933eb65569e12c83",
+    "title": "চেয়ারম্যান মহোদয়ের বার্তা | পাতা | বাংলাদেশ তেল, গ্যাস ও খনিজসম্পদ কর্পোরেশন (পেট্রোবাংলা)",
+    "error": null,
+    "chars": 2733,
+    "path": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-15/evidence/13-petrobangla-context.md"
+  }
+]

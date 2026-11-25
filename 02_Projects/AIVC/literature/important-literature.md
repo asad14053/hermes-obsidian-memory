@@ -2,7 +2,7 @@
 type: literature-index
 project: "AIVC"
 status: active
-last_updated: 2026-11-07
+last_updated: 2026-11-14
 confidence: medium
 ---
 
@@ -274,3 +274,33 @@ This is a curated project index, not a claim that findings were reproduced in AI
 - **Durable use:** Consider perturbation-specific programs as a future bridge between response prediction and disease-genetic prioritization, requiring enrichment beyond steady-state annotations and independent neural/SCZ validation.
 - **Evidence limit:** No schizophrenia-specific validation; multiple learner/selection steps create modeling degrees of freedom.
 - **Radar source:** [[02_Projects/AIVC/literature/2026-11-06-literature-radar]].
+
+## Recent radar additions — November 9–13, 2026
+
+### The Delta Gap — delta-space evaluation is mandatory
+
+- **Citation:** Gao J. *The Delta Gap: Cellular World Models for Perturbation Response Prediction Are Far Harder Than Global Correlation Implies.* arXiv:2611.10658v1 (2026). https://arxiv.org/abs/2611.10658v1
+- **Durable use:** Score perturbation deltas, direction, amplitude, support distance, unchanged-control/mean-delta/linear baselines, and calibration separately from absolute-expression correlation; consider delta-aligned training only after the evaluation contract is frozen.
+- **Evidence limit:** One-author, cell-line-focused author-reported audit of GEARS; newer models, donors, disease tissue, and spatial contexts were not tested. No AIVC result.
+- **Radar source:** [[02_Projects/AIVC/literature/2026-11-11-literature-radar]].
+
+### SpaAxFormer — pure-transformer spatial comparator
+
+- **Citation:** Lee C, Xie X. *SpaAxFormer: Fine-Grained Token Modeling of Spatial Transcriptomics with Axial Transformers.* bioRxiv 2026.11.10.765756. https://doi.org/10.64898/2026.11.10.765756
+- **Durable use:** Compare explicit gene-token correspondence with graph and nonspatial encoders using donor × layer × perturbation holdouts; report encoder-only performance separately from post-hoc spatial refinement.
+- **Evidence limit:** Unreviewed preprint; DLPFC imputation/clustering results do not establish perturbation response, SCZ biology, causal edges, or unseen spatial-context transport.
+- **Radar source:** [[02_Projects/AIVC/literature/2026-11-13-literature-radar]].
+
+### CellVocal — sender-attributed spatial dynamics
+
+- **Citation:** Wang S, Wang J, Lai X, et al. *CellVocal Attributes Transcriptional Dynamics to Spatial Signalling.* bioRxiv 2026.11.10.765542. https://doi.org/10.64898/2026.11.10.765542
+- **Durable use:** Treat sender/module attribution as an interpretable hypothesis head only; require held-out ligand perturbation, receptor blockade, or another independent intervention check against intrinsic-only and rewired-neighborhood controls.
+- **Evidence limit:** Velocity, ligand–receptor compatibility, and proximity are indirect and error-prone; the reported examples are not intervention-identified causal effects.
+- **Radar source:** [[02_Projects/AIVC/literature/2026-11-13-literature-radar]].
+
+### AI for Biologists — knowledge-boundary registry
+
+- **Citation:** Cai T, Kleist A, Patel J, et al. *AI for Biologists: The Knowledge Boundaries of Foundation Models in the Age of Agentic Systems.* arXiv:2611.17015v1 (2026). https://arxiv.org/abs/2611.17015v1
+- **Durable use:** Maintain a prediction-support registry indexed by donor, diagnosis, cell type, developmental state, perturbation class, dose, time, assay, and spatial support distance; attach uncertainty and abstain outside validated regions.
+- **Evidence limit:** Review/framework rather than a new benchmark; boundary reporting needs calibrated OOD tests to become operational.
+- **Radar source:** [[02_Projects/AIVC/literature/2026-11-13-literature-radar]].

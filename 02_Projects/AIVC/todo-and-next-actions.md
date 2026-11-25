@@ -2,11 +2,20 @@
 type: todo
 project: "AIVC"
 status: active
-last_updated: 2026-10-24
+last_updated: 2026-11-21
 confidence: medium
 ---
 
 # AIVC — TODO and Next Actions
+
+## Current execution order — November 21 snapshot
+
+- TODO Issue the aging/AD premise-and-access **COMMIT/NO-GO** after a two-working-day metadata/access audit; do not create new aims or silently replace the canonical SCZ scope.
+- TODO Freeze and execute the GeneBridge disease-effect preservation benchmark with verified methods, donor/exclusion/fold manifests, measured-versus-imputed coefficients, donor bootstrap, and null calibration.
+- TODO Start the bounded SCZ context-value pilot only after the GeneBridge manifests are frozen; use nuisance-aware simple baselines, donor-grouped splits, support-matched shuffles, and an explicit advance/stop/inconclusive decision.
+- TODO Treat delta-space metrics, support-distance calibration, sender-attribution intervention checks, and model-boundary abstention as mandatory future benchmark controls.
+- TODO Add a strong simple-model control (OCCAM-style MLP or additive/reliability-aware residual baseline) to any future perturbation method panel before graph or transformer claims.
+- STOP architecture expansion and broad literature collection until these gates produce evidence.
 
 ## Priority 1 — Freeze the premise and benchmark
 

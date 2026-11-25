@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 17,
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "title": "OpenAI: Introducing ChatGPT Wallet",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "After the user approves, the payment network provides a payment token—a substitute for the user’s actual card details—with a card number, security code, and expiration date.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "url": "https://www.reuters.com/technology/openai-launches-chatgpt-wallet-letting-ai-agents-pay-purchases-2026-11-13",
+      "title": "Reuters: OpenAI launches ChatGPT Wallet",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Nov 13 (Reuters) - OpenAI said on Friday it has launched ChatGPT Wallet, which lets ​AI agents pay for purchases without ‌accessing users' card details, with a security check required for every transaction.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "url": "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available",
+      "title": "The Robot Report: Praxis-1 now available",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "It ranks fifth overall on the leaderboard.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
+      "title": "Runway: Praxis-1 is now available",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Praxis-1 is a [27B-parameter mixture-of-experts diffusion transformer](http://runway.com/research/praxis-1-video-pretraining-to-robot-control) that predicts video and actions together. It is the top-performing world action model on NVIDIA’s RoboLab-120 leaderboard, and it outperforms every open-weight VLA. On RoboLab-120, Praxis-1 reaches 46.2% success across 1,200 episodes, compared with 42.9% for FLUX 3 Action, 36.8% for Cosmos3 Nano and 28.0% for π0.5.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+      "title": "Google: Introducing Gemini 4 Hydrogen",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Hydrogen surpasses Argon on the [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/) at its default high thinking level (51 vs. 50, and reaching 54 at its highest xhigh thinking setting), while often completing tasks faster than models in its class. Gemini 4 Hydrogen is priced flat across its entire 1 million-token context window at $1.50 per million input tokens and $7.50 per million output tokens.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen",
+      "title": "Google DeepMind: Gemini 4 Hydrogen model card",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Gemini 4 Hydrogen is adapted from Gemini 4 Carbon.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "Gemini 4 Hydrogen may exhibit some general limitations such as hallucinations. In addition to this, we are continually working to improve jailbreak resistance and have further strengthened mitigations across Frontier Safety. There may also be occasional slowness or timeout issues, and at times the model may use more tokens to maximize performance, especially at higher thinking levels. The knowledge cutoff for Gemini 4 Hydrogen is March 2026, though in some domains the model’s knowledge may be less up to date.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "url": "https://venturebeat.com/technology/google-launches-gemini-4-hydrogen-a-faster-smarter-pricier-flash-successor",
+      "title": "VentureBeat: Gemini 4 Hydrogen",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "That puts Hydrogen in an unusual spot. It can take on some of the work teams might send to a more expensive reasoning model, but it costs 15 times as much per uncached input and output token as the lowest standard rates for [Anthropic’s Claude Haiku 5.5](https://platform.claude.com/docs/en/models/haiku-5-5/overview), [OpenAI’s GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) and [Meta’s Muse Ember](https://dev.meta.ai/models/muse-ember).",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "url": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+      "title": "Runway Research: Praxis-1",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Frontier multimodal models can now drive robot arms zero-shot, through tool or code interfaces. GPT-6 Astra placed above every public entry on RoboDojo when it was first evaluated, with 22.5% success ([Zhang et al., 2026](https://arxiv.org/abs/2609.24170)), and reaches 76.0% on RoboTwin 2.0 ([Zhou et al., 2026](https://arxiv.org/abs/2610.28259)). These agents are general: they solve a wide range of tasks zero-shot, and today they lead the [RoboLab-120 leaderboard](https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html?family=rfms&open=1), where the top two entries are LLM agents (86.0% and 57.1% success). Their drawbacks are latency and cost. On the AA-Robotics benchmark, Astra averaged 30 minutes and $16.36 per tabletop task, against 20 seconds for a person ([Artificial Analysis, 2026](https://artificialanalysis.ai/articles/aa-robotics)), and Zhou et al. report that its inference latency hinders practical deployment.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "- **Look-alike objects.** The most common real-robot failure is reaching for an object that resembles the target, and the wrong choice is usually already visible in the imagined video. The arm then carries out the plan it imagined, so the error starts in which future the video model predicts rather than in the action expert. This is consistent with Section 10.1, where most action error comes from the imagined future.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "url": "https://www.united.com/en/us/fly/help-center/digital-trust-center/artificial-intelligence/third-party-ai-agents.html",
+      "title": "United: Unauthorized third-party AI agents",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Just because you’ve given access to AI assistants doesn’t mean United will permit an AI assistant to transact with United.",
+          "added": "2026-11-14"
+        }
+      ]
+    }
+  ]
+}

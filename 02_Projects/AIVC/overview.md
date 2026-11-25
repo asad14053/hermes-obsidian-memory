@@ -2,7 +2,7 @@
 type: project-overview
 project: "AIVC"
 status: active
-last_updated: 2026-11-08
+last_updated: 2026-11-22
 confidence: high
 ---
 
@@ -47,9 +47,14 @@ Main interests:
 - [[02_Projects/AIVC/errors-and-fixes|Errors and fixes]]
 - [[02_Projects/AIVC/todo-and-next-actions|TODO and next actions]]
 - [[02_Projects/AIVC/literature/important-literature|Curated important literature]]
-- [[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-11-08 (8/9; stagnant; no material evidence change)]]
+- [[02_Projects/AIVC/reviews/2026-11-22-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-11-22 (8/9; stagnant; no material evidence change since November 21)]]
+- [[02_Projects/AIVC/reviews/2026-11-21-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-21 (8/9; getting weaker; competitive erosion without new project evidence)]]
+- [[02_Projects/AIVC/literature/2026-11-20-literature-radar|Latest literature radar — 2026-11-20 (reliability-aware transport, dynamic GRNs, identifiable niches, geometric controls, and paired longitudinal world models)]]
+- [[02_Projects/AIVC/reviews/2026-11-15-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-15 (8/9; stagnant; no material evidence change)]]
+- [[02_Projects/AIVC/reviews/2026-11-14-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-11-14 (8/9; stagnant; planning improved, no material evidence change)]]
+- [[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-08 (8/9; stagnant; no material evidence change)]]
 - [[02_Projects/AIVC/reviews/2026-11-07-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-07 (8/9; stagnant; controls strengthened, no material evidence change)]]
-- [[02_Projects/AIVC/literature/2026-11-06-literature-radar|Latest literature radar — 2026-11-06 (graph/perturbation comparators and foundation-model audit)]]
+- [[02_Projects/AIVC/literature/2026-11-13-literature-radar|Literature radar — 2026-11-13 (spatial transformers, dynamics, foundation-model boundaries and domain shift)]]
 - [[02_Projects/AIVC/reviews/2026-11-01-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-01 (8/9; stagnant; no material evidence change)]]
 - [[02_Projects/AIVC/reviews/2026-10-31-NIA-K99-study-section-review|NIA K99 study-section review — 2026-10-31 (8/9; stagnant; comparator field strengthened, no new project result)]]
 - [[02_Projects/AIVC/literature/2026-10-30-literature-radar|Literature radar — 2026-10-30 (evaluation, variant-to-function and SCZ context)]]

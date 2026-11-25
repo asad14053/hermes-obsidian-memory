@@ -2,7 +2,7 @@
 type: project-overview
 project: "ReelFactory"
 status: active
-last_updated: 2026-11-08
+last_updated: 2026-11-22
 confidence: high
 ---
 
@@ -44,11 +44,19 @@ Build a local-first automated reel/photo-card factory on Windows using local/ope
 - [[02_Projects/ReelFactory/errors-and-fixes|Errors and fixes]]
 - [[02_Projects/ReelFactory/todo-and-next-actions|TODO and next actions]]
 
-## Next production candidate
+## Current production candidate
 
-- [[02_Projects/ReelFactory/production-candidates/2026-11-08-bpc-deposit-money-trail|BPC-এর ৪,৮১৩ কোটি টাকা: ঋণ নিতে হলো, আমানত আটকাল কেন?]] — `source-backed-outline-not-script-locked`; a seven-member committee is reported to be examining Tk4,813.32 crore in deposits, while loan reporting uses conflicting `received` versus `set to provide` wording. The signed office order, bank-wise FDR schedule, loan agreement/transfer record, causality test, committee report, legal/public-finance review, rights, upload check and timed narration remain open.
+- **[[02_Projects/ReelFactory/production-candidates/2026-11-22-riemann-proof-certified-before-understood|Riemann proof certified, এখন মানুষকে বুঝতে হবে কেন]]** — `source-backed-outline-not-script-locked`; Lean and Mathlib communities now certify the formal statement and proof, but the MIT verification record is live, two long-running checks were still open at the 04:35 UTC capture, and readable explanation, broader mathematical acceptance and Clay conditions remain separate. Refresh every checker result, lock the artifact and scope, obtain specialist review, clear rights and time the Bangla narration before script lock. **⚠️ VERIFY** all live proof-status details.
 
 ## Research backlog
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-21-claude-riemann-proof-before-understanding|Claude, Riemann hypothesis এবং মানুষ বোঝার আগেই যাচাই হওয়া প্রমাণ]] — retained unproduced as the pre-certification brief; superseded editorially by the 22 November community-certification update, not marked produced.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-15-rmg-wage-proposal-to-payslip|৩২,০০০ টাকা কি মজুরি হয়ে গেছে? সত্যিটা ৪ ধাপে]] — `source-backed-outline-not-script-locked`; retained as unproduced research. Refresh the post-16 November meeting, employer submission, official notifications and any later gazette; keep closure categories and incident claims separate.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-14-chatgpt-wallet-merchant-consent|ChatGPT টাকা দিতে পারবে। দোকান কি তাকে ঢুকতে দেবে?]] — `source-backed-outline-not-script-locked`; retained as unproduced research. Publication-day rollout scope, current United wording, merchant acceptance and dispute evidence, rights, upload status and timed Bangla narration remain open.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-08-bpc-deposit-money-trail|BPC-এর ৪,৮১৩ কোটি টাকা: ঋণ নিতে হলো, আমানত আটকাল কেন?]] — `source-backed-outline-not-script-locked`; the signed office order, bank-wise FDR schedule, loan agreement/transfer record, causality test, committee report, legal/public-finance review, rights, upload check and timed narration remain open.
 
 - [[02_Projects/ReelFactory/production-candidates/2026-11-07-ai-data-center-public-permission|AI-এর নতুন bottleneck: মানুষের অনুমতি]] — `source-backed-outline-not-script-locked`; 40 of 41 local measures reportedly went against data centers, and OpenAI answered with cost, disclosure and NDA commitments for future campuses it owns and operates. Certified local results, site ownership, utility cost allocation, enforceability, rights, upload checks and timed narration remain open.
 

@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-11-08
+last_updated: 2026-11-22
 confidence: medium
 ---
 
@@ -20,17 +20,54 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
+### Latest review context — November 22, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-22-NIA-K99-study-section-review|November 22 NIA K99 review]] remains **Overall Impact 8/9 — STAGNANT** relative to November 21. No new aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, assay-access commitment, training plan, or ownership agreement was found.
+- The latest literature radar remains November 20, and the recovered November 20 funding-radar final output was `[SILENT]`; neither supplies applicant-generated evidence or verified policy changes. The November 21 competitive-erosion judgment remains, but no new evidence justifies further deterioration today.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — November 21, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-21-NIA-K99-study-section-review|November 21 NIA K99 review]] remains **Overall Impact 8/9** but changes the comparison status to **GETTING WEAKER** relative to November 15. No new project failure was documented; relative competitiveness declined because no aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge package, training commitment, or ownership agreement was found while close prior art and validation expectations advanced.
+- The November 20 literature adds reliability-aware additive/residual decomposition, dynamic GRNs, grouped identifiable niche representations, spatial registration controls, and paired longitudinal world-model supervision. These further weaken architecture-only novelty but are not applicant-generated results.
+- The latest supplied NIA K99 Funding Radar output was `[SILENT]`; it supplies no verified policy, eligibility, deadline, NOFO, or opportunity evidence and cannot establish that those items are unchanged.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Latest review context — November 15, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-15-NIA-K99-study-section-review|November 15 NIA K99 review]] remains **Overall Impact 8/9 — STAGNANT** relative to November 14. No new aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, assay-access commitment, training plan, or ownership/independence agreement was found.
+- The latest literature radar remains November 13 and the latest supplied funding output remains `[SILENT]`; neither adds applicant-generated evidence or verified funding-policy information. The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Latest literature update — November 16–20, 2026
+
+- The November 16–20 radar adds author-reported, unreviewed preprints but no executed AIVC result or approved scope change. Durable design constraints are: include a strong simple-model control (OCCAM-style MLP or additive/residual baseline), evaluate delta/effect space and support distance rather than global reconstruction alone, calibrate reliability before interaction modeling, and treat inferred spatial/causal edges as hypotheses requiring intervention or held-out validation.
+- The 22q11.2 schizophrenia mitophagy study is a potentially useful disease-focused validation axis—lysosomal acidity → mitophagy → mitochondrial biogenesis with partial rescue in donor-derived NGN2 neurons—but it is not an AIVC result and does not establish generalization to idiopathic SCZ, multicellular cortex, or in-vivo rescue.
+- The current execution order remains: issue the aging/AD premise-and-access **COMMIT/NO-GO**, freeze the GeneBridge evidence package, then run a bounded SCZ context-value pilot. Stop architecture expansion until these gates produce evidence.
+
 ### Source update — September 23, 2026
 
 - The user supplied a two-page broad outline and a multimodal architecture diagram, now preserved in [[02_Projects/AIVC/project-outline]]. A concrete proposed UR/VI architecture and evaluation plan are therefore documented; implementation and experimental completion are not established by this upload.
 - The PDF proposes 20 μm cell-type-stratified distance-weighted neighborhoods, attention-based activity prediction, and identity-matched environment-swap validation. The image proposes a richer multimodal, multi-scale conditional-VAE extension and explicit donor-held-out tests. Neither was designated to replace the other.
 - The image explicitly includes SCZ/NTC brain context; the broad PDF does not mandate a disease. Prior NIA aging/AD recommendations remain application-specific assistant proposals, not an approved replacement of the user's research scope.
 
-### Latest review context — November 8, 2026
+### Latest review context — November 14, 2026
 
-- The [[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review|November 8 NIA K99 review]] remains **Overall Impact 8/9 — STAGNANT** relative to November 7. No newly documented aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, or committed training/independence package was found; this does not establish absence of work elsewhere.
-- The latest supplied literature and funding outputs remain November 6. Literature monitoring adds comparators and safeguards rather than project results; the funding check could not access official sources, so eligibility, deadlines, NOFOs, and policy changes remain unverified.
+- The [[02_Projects/AIVC/reviews/2026-11-14-NIA-K99-study-section-review|November 14 NIA K99 review]] remains **Overall Impact 8/9 — STAGNANT** relative to November 8. Evaluation planning improved, but no newly documented aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, or committed training/independence package was found; this does not establish absence of work elsewhere.
+- Literature monitoring through November 13 adds delta-space, spatial-transformer, inferred-dynamics, support-boundary, and domain-shift controls rather than applicant-generated results. The November 13 funding output was `[SILENT]`; it supplies no new opportunity or policy evidence and does not establish that eligibility, deadlines, NOFOs, or policies are unchanged.
 - The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — November 8, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review|November 8 NIA K99 review]] remained **Overall Impact 8/9 — STAGNANT** relative to November 7. No newly documented aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, or committed training/independence package was found.
+- Literature monitoring later ran through November 13 and added comparators and safeguards rather than project results.
+
+### Research monitoring — November 9–13, 2026
+
+- The Delta Gap makes the evaluation rule explicit: global expression correlation can be high while perturbation-delta correlation is poor. Its reported GEARS comparison (global Pearson 0.977 versus delta Pearson 0.076; mean-delta baseline 0.267; delta-aligned training 0.179, or 0.217 with kNN) is author-reported, limited to cell-line settings, and not an AIVC result.
+- SpaAxFormer is a useful pure-transformer spatial comparator because it preserves gene correspondence while separating within-cell and across-neighbor attention. Its reported DLPFC gains are mixed outside DLPFC and partly depend on post-hoc refinement; no perturbation, donor-transfer, or SCZ result is established.
+- CellVocal motivates sender/module-attributed spatial-dynamics analysis, but velocity, ligand–receptor compatibility, and proximity remain indirect. Any AIVC use requires held-out perturbation or receptor/ligand-blockade validation rather than treating attribution as causality.
+- The foundation-model boundary review supports a registry of validated support across donor, diagnosis, cell type, perturbation, assay, and spatial context, with uncertainty and abstention outside supported regions. This is a design safeguard, not an executed AIVC capability.
+- No new AIVC benchmark, aging/AD premise decision, GeneBridge evidence freeze, or scope change was documented in these notes. Execution order remains: premise/access **COMMIT/NO-GO**, GeneBridge evidence freeze, then a bounded SCZ context-value pilot.
 
 ### Previous review context — November 7, 2026
 

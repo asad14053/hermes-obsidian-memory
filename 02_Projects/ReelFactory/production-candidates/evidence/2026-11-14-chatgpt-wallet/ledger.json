@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "title": "OpenAI: Introducing ChatGPT Wallet",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Before each purchase, the user reviews the items, total, and selected card, then approves it with a security check such as Face ID or a fingerprint scan. Each approval creates a clear record of the purchase the user authorized the agent to make.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "After the user approves, the payment network provides a payment token—a substitute for the user’s actual card details—with a card number, security code, and expiration date. The payment is charged to their selected card without ChatGPT Wallet sharing their actual card details with the business or agent.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "Users transact directly with businesses, which keep their customer relationships and control over pricing, fulfillment, returns, and customer service.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "ChatGPT Wallet begins rolling out today in dots, enabling users to have their dot complete purchases on their behalf. It will initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.united.com/en/us/fly/help-center/digital-trust-center/artificial-intelligence/third-party-ai-agents.html",
+      "title": "United: Unauthorized third-party AI agents",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Just because you’ve given access to AI assistants doesn’t mean United will permit an AI assistant to transact with United.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "As a result, United is taking steps to restrict access - directly within our digital platforms and indirectly via travel agencies and aggregators - prohibiting use by unauthorized third-party AI agents or assistants.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.reuters.com/technology/openai-launches-chatgpt-wallet-letting-ai-agents-pay-purchases-2026-11-13",
+      "title": "Reuters: OpenAI launches ChatGPT Wallet",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Nov 13 (Reuters) - OpenAI said on Friday it has launched ChatGPT Wallet, which lets ​AI agents pay for purchases without ‌accessing users' card details, with a security check required for every transaction.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://openai.com/policies/chatgpt-wallet-terms",
+      "title": "OpenAI: ChatGPT Wallet terms",
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "The merchant is the seller and merchant of record. Your purchase is a transaction between you and the merchant and is subject to the merchant’s terms, prices, privacy policy, shipping rules, return policy, warranties, and other conditions.",
+          "added": "2026-11-14"
+        },
+        {
+          "text": "For an order problem, cancellation, return, refund, or product dispute, contact the merchant. For a card charge, billing error, or unauthorized transaction, contact your issuer promptly.",
+          "added": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+      "title": "OpenAI Help: Making purchases with ChatGPT Wallet",
+      "accessed": "2026-11-14"
+    },
+    {
+      "id": 6,
+      "url": "https://www.united.com/en/us/fly/website-terms-conditions-legal-notices.html",
+      "title": "United: Terms and Legal Notices",
+      "accessed": "2026-11-14"
+    }
+  ]
+}

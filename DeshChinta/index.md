@@ -1,12 +1,22 @@
 ---
 type: project-research-index
 project: DeshChinta
-last_updated: 2026-11-01
+last_updated: 2026-11-22
 ---
 
 # DeshChinta research
 
 ## Latest completed research
+
+- [[DeshChinta/research/2026-11-22/editorial-dossier-reviewed|22 November reviewed dossier: ICJ Rohingya judgment, measles surveillance and BB stimulus eligibility]] — three current topics with confirmed/alleged/disputed/unknown fields, dated cutoffs and release gates; the banking treatment remains on hold pending both circulars.
+- [[DeshChinta/research/2026-11-22/script-treatments-reviewed|Reviewed treatments and ten total reel selections]] — four ICJ, three measles and three banking reels; differentiated treatments, not completed timed scripts.
+- [[DeshChinta/research/2026-11-22/gpt-5.6-sol-review|GPT-5.6 sol independent desk review]] — session `20261122_121331_ee9eb9`, exit 0, verified `openai-codex` subscription-included route, one API call and zero reviewer tools; no fresh source verification or legal/public-health advice.
+- [[DeshChinta/research/2026-11-22/review-disposition|Review disposition]], [[DeshChinta/research/2026-11-22/acceptance-checklist|acceptance checklist]] and [[DeshChinta/research/2026-11-22/competitor/retrieval-log|competitor retrieval/content log]] — corrections applied; one new competitor video has a substantial watch-page transcript capture with provenance, date and completeness caveats.
+
+- [[DeshChinta/research/2026-11-15/editorial-dossier-reviewed|15 November reviewed dossier: RMG wage proposal, UP election rules and third LNG terminal]] — three current topics with confirmed/alleged/disputed/unknown fields, dated cutoffs and release gates.
+- [[DeshChinta/research/2026-11-15/script-treatments-reviewed|Reviewed treatments and ten total reel selections]] — four wage, three UP-election and three LNG reels; differentiated treatments, not completed timed scripts.
+- [[DeshChinta/research/2026-11-15/gpt-5.6-sol-review|GPT-5.6 sol independent desk review]] — session `20261115_121533_e3e369`, exit 0, model and subscription-included OpenAI Codex route verified in `/opt/data/state.db`; no fresh source verification or legal advice.
+- [[DeshChinta/research/2026-11-15/review-disposition|Review disposition]], [[DeshChinta/research/2026-11-15/acceptance-checklist|acceptance checklist]] and [[DeshChinta/research/2026-11-15/competitor/retrieval-log|competitor retrieval/content log]] — corrections applied; three new competitor videos have substantial watch-page transcript captures with provenance/completeness caveats.
 
 - [[DeshChinta/research/2026-11-01/editorial-dossier-reviewed|1 November reviewed dossier: Russia recruitment trafficking, LDC 2029 and RMG wage board]] — current three-topic research with confirmed/alleged/disputed/unknown fields, evidence gates and dated coverage limits.
 - [[DeshChinta/research/2026-11-01/script-treatments-reviewed|Reviewed script treatments and ten total reel selections]] — four trafficking, three LDC and three wage-board reels; treatments, not completed timed scripts.

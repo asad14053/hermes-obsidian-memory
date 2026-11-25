@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://alpo.ge/remark.pdf",
+      "title": "Levent Alpöge: Riemann hypothesis claim",
+      "accessed": "2026-11-21",
+      "quotes": [
+        {
+          "text": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis.",
+          "added": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://math.mit.edu/~drew/grh",
+      "title": "Andrew Sutherland: RH Lean proof verification",
+      "accessed": "2026-11-21",
+      "quotes": [
+        {
+          "text": "The published Lean source compiles without errors, the five headline theorems depend only on the three standard axioms, every module has been replayed through the Lean kernel, two independently written kernels, nanoda and con-leche, accept the full exported proof, and lean4lean accepts every compiled module. con-leche's `--compare` mode, an independent implementation of Comparator's statement matching, confirms all five theorems against the challenge. The `lake comparator` run and the Lean-kernel replay of the export are still in progress.",
+          "added": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis",
+      "title": "Clay Mathematics Institute: Riemann hypothesis",
+      "accessed": "2026-11-21",
+      "quotes": [
+        {
+          "text": "The Riemann hypothesis asserts that all interesting solutions of the equation ζ(s) = 0 lie on a certain vertical straight line.",
+          "added": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://www.claymath.org/millennium-problems/rules",
+      "title": "Clay Mathematics Institute: Millennium Prize rules",
+      "accessed": "2026-11-21",
+      "quotes": [
+        {
+          "text": "Before CMI will consider a proposed solution, all three of the following conditions must be satisfied: (i) the proposed solution must be published in a Qualifying Outlet (see §6), and (ii) at least two years must have passed since publication, and (iii) the proposed solution must have received general acceptance in the global mathematics community",
+          "added": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest",
+      "title": "Scientific American: independent checks",
+      "accessed": "2026-11-21",
+      "quotes": [
+        {
+          "text": "Independent researchers, including Andrew Sutherland, a mathematician at the Massachusetts Institute of Technology, have now separately compiled Alpöge's result in Lean without issues.",
+          "added": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}
