@@ -1,0 +1,88 @@
+{
+  "totals": {
+    "admitted24h": 245389,
+    "confirmed24h": 27203,
+    "confirmedDeath24h": 107,
+    "discharged24h": 236242,
+    "serumSent24h": 72830,
+    "suspected24h": 273286,
+    "suspectedDeath24h": 1315
+  },
+  "breakdown": {
+    "Dhaka": {
+      "admitted24h": 90054,
+      "confirmed24h": 16801,
+      "confirmedDeath24h": 70,
+      "discharged24h": 87407,
+      "serumSent24h": 27145,
+      "suspected24h": 113268,
+      "suspectedDeath24h": 582
+    },
+    "Chattogram": {
+      "admitted24h": 53907,
+      "confirmed24h": 3895,
+      "confirmedDeath24h": 10,
+      "discharged24h": 50502,
+      "serumSent24h": 12545,
+      "suspected24h": 53903,
+      "suspectedDeath24h": 136
+    },
+    "Barisal": {
+      "admitted24h": 27901,
+      "confirmed24h": 813,
+      "confirmedDeath24h": 19,
+      "discharged24h": 26845,
+      "serumSent24h": 4266,
+      "suspected24h": 28890,
+      "suspectedDeath24h": 71
+    },
+    "Sylhet": {
+      "admitted24h": 24327,
+      "confirmed24h": 2109,
+      "confirmedDeath24h": 3,
+      "discharged24h": 23641,
+      "serumSent24h": 13646,
+      "suspected24h": 25288,
+      "suspectedDeath24h": 239
+    },
+    "Khulna": {
+      "admitted24h": 18415,
+      "confirmed24h": 588,
+      "confirmedDeath24h": 0,
+      "discharged24h": 17932,
+      "serumSent24h": 4538,
+      "suspected24h": 18830,
+      "suspectedDeath24h": 67
+    },
+    "Mymensingh": {
+      "admitted24h": 14506,
+      "confirmed24h": 790,
+      "confirmedDeath24h": 2,
+      "discharged24h": 13941,
+      "serumSent24h": 5746,
+      "suspected24h": 14922,
+      "suspectedDeath24h": 104
+    },
+    "Rajshahi": {
+      "admitted24h": 11664,
+      "confirmed24h": 1428,
+      "confirmedDeath24h": 3,
+      "discharged24h": 11623,
+      "serumSent24h": 1460,
+      "suspected24h": 12795,
+      "suspectedDeath24h": 93
+    },
+    "Rangpur": {
+      "admitted24h": 4615,
+      "confirmed24h": 779,
+      "confirmedDeath24h": 0,
+      "discharged24h": 4351,
+      "serumSent24h": 3484,
+      "suspected24h": 5390,
+      "suspectedDeath24h": 23
+    }
+  },
+  "debug": {
+    "reportCount": 23088
+  }
+}

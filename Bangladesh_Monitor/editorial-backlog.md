@@ -2,7 +2,7 @@
 type: editorial-backlog
 project: "Bangladesh Ministry Monitor"
 status: active
-last_updated: 2026-11-14
+last_updated: 2026-12-05
 confidence: medium
 ---
 
@@ -37,7 +37,33 @@ This is a dated editorial snapshot, not a live status ledger. Recheck the primar
 
 - **LPG pricing:** ⚠️ VERIFY the official record after the 2026-10-27 submission/registration cutoff and 2026-10-29 hearing before updating the [[02_Projects/ReelFactory/production-candidates/2026-10-17-lpg-price-versus-receipt|LPG candidate]] or claiming an outcome.
 
-## Leads awaiting primary records
+- **? UNCERTAIN** Nine ADP projects, EVM inventory/disposal, and Rangabali forest/lease claims: retain in dated triage notes until the cited committee/cancellation order, EC inventory/minutes, and gazette/map/lease/case records are available.
 
-- ? UNCERTAIN Gazipur–Airport BRT conversion: obtain the Cabinet decision, RTHD implementation letter, BUET appraisal, conversion cost, liabilities, and lender consent before promotion.
-- ? UNCERTAIN Nine ADP projects, EVM inventory/disposal, and Rangabali forest/lease claims: retain in dated triage notes until the cited committee/cancellation order, EC inventory/minutes, and gazette/map/lease/case records are available.
+## Dated current watch — December 4, 2026
+
+This is a dated editorial snapshot, not publication clearance. Primary government records were not consistently available in the source review.
+
+- **⚠️ VERIFY Bandarban border attack:** ISPR/BGB reporting and multiple media accounts described four security personnel killed and one BGB member plus two civilian drivers still missing at the December 4 cutoff. Attribution to KNF was preliminary; direct official URLs, complete incident records, and the role of other groups were not established. Keep casualty, attribution, motive, and road-project causation separate.
+- **⚠️ VERIFY NBR revenue shortfall:** the reported provisional July–November FY2026–27 collection was Tk166,800 crore against a Tk222,444 crore target, a Tk55,644 crore gap. TBS and Financial Express used the same provisional statement; the direct NBR statement URL was not retrieved. Treat the Tk3,500 crore Petrobangla arrears contribution as a reported component, not recurring tax performance.
+- **⚠️ VERIFY RMG loss survey:** BGMEA's 423-factory survey reportedly claimed $301 million air-shipped, $366 million discounted, and $554 million cancelled orders. These are industry-survey estimates with incomplete methodology and possible overlap; obtain the full survey and factory/order reconciliation.
+- **⚠️ VERIFY proposed public-information project:** a reported Tk49.27 crore 2026–29 DPP includes 8,976 screenings and 15 mobile LED vans. The DPP, procurement plan, approval status, and monitoring indicators were not public in the review; the December 7 PEC meeting outcome is the next document check. Do not call it approved expenditure or partisan propaganda without evidence.
+- **⚠️ VERIFY border-fence claim:** reporting conflicts over whether a fence near pillar 2275/5-S was removed or remained in place after joint inspection. Obtain signed minutes, joint photographs, strip maps, coordinates, and survey records before sovereignty or encroachment claims.
+- **⚠️ VERIFY / CONFLICT Ganges letter count:** the December 4 signal said four letters, while cited reporting documented three communications and the December 1 snapshot referred to two. Preserve the count as unresolved until the letters or an official register is obtained; do not use “four letters” as a settled fact.
+
+
+## Dated current watch — November 27, 2026
+
+This snapshot is derived from [[Bangladesh_Monitor/_editorial/2026-11-27-triage|27 November triage]]; it is not a publication clearance.
+
+### Immediate documentary leads
+
+- **⚠️ VERIFY RMG order diversion:** Reuters/BGMEA report an estimated **$254 million** in 1–18 November shifted orders and **$428 million** production loss from a partial 317-factory survey. Treat these as industry-survey estimates, not audited national totals. Obtain buyer-level orders, factory loss sheets, destination/status (shifted, postponed, cancelled), and shipment reconciliation before causal claims.
+- **⚠️ VERIFY Tungipara mass cases:** two cases reportedly name **13,034** accused, only 34 named and about 13,000 unnamed. Preserve the distinction between FIR allegations and individual guilt; obtain certified FIRs, arrest records, CCTV/video chain of custody, overlap analysis, and magistrate/court outcomes.
+- **⚠️ VERIFY FDI incentive:** the 2026 policy reportedly offers eligible lead generators **1.25%** of new equity-based FDI of at least **$1 million**, with pre-registration and staged payment. Obtain the signed gazette, budget ceiling, beneficiary/relationship disclosure, clawback rules, and additionality evidence; do not label it successful or corrupt without those records.
+
+### Watch items
+
+- **? UNCERTAIN Inani gas fire:** control after 31 days is an operational milestone, not proof of a sealed well, commercial reserve, or environmental safety. Await lab results, seal-completion records, incident chronology, and environmental sampling.
+- **⚠️ VERIFY Gopalganj power continuity warning:** WZPDCL reported a conditional blackout risk if infrastructure or staff are attacked; this is not evidence of an actual district-wide outage. Seek outage logs, maintenance backlog, security requests, and restoration plans.
+- **⚠️ VERIFY Petrobangla leadership changes:** simultaneous acting-MD appointments at Titas Gas, BAPEX, and RPGCL were reported, but the reason and expected operational effect remain undocumented. Preserve the office orders and seek the ministry/Petrobangla explanation.
+- **⚠️ VERIFY Rooppur fuel milestone:** reported completion of the ninth scheduled uranium shipment and Unit 1 trial generation are commissioning milestones, not commercial-operation or safety-clearance proof. Obtain regulator approvals and test logs.

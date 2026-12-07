@@ -1,12 +1,22 @@
 ---
 type: project-research-index
 project: DeshChinta
-last_updated: 2026-11-22
+last_updated: 2026-12-06
 ---
 
 # DeshChinta research
 
 ## Latest completed research
+
+- [[DeshChinta/research/2026-12-06/editorial-dossier-reviewed|6 December reviewed dossier: magistracy-power stay, CHT ambush/captivity and measles policy rethink]] — three current topics with confirmed/alleged/disputed/unknown fields, dated cutoffs and release gates.
+- [[DeshChinta/research/2026-12-06/script-treatments-reviewed|Reviewed treatments and ten total reel selections]] — four magistracy, three CHT and three measles reels; differentiated treatments, not completed timed scripts.
+- [[DeshChinta/research/2026-12-06/gpt-5.6-sol-review|GPT-5.6 sol independent desk review]] — session `20261206_121255_f29412`, exit 0, verified `openai-codex` subscription-included route, one API call and zero reviewer tools; no fresh source verification or legal/medical advice.
+- [[DeshChinta/research/2026-12-06/review-disposition|Review disposition]], [[DeshChinta/research/2026-12-06/acceptance-checklist|acceptance checklist]] and [[DeshChinta/research/2026-12-06/competitor/retrieval-log|competitor log]] — corrections applied; 30 initial-tab competitor entries yielded no new video ID, so new transcript retrieval was not due.
+
+- [[DeshChinta/research/2026-11-29/editorial-dossier-reviewed|29 November reviewed dossier: cyber-law draft, RMG Tk17,000 wage outcome and proposed US tariff]] — three current topics with confirmed/alleged/disputed/unknown fields, procedural labels and release gates.
+- [[DeshChinta/research/2026-11-29/script-treatments-reviewed|Reviewed treatments and ten total reel selections]] — four cyber, three wage and three tariff reels; differentiated treatments, not completed timed scripts.
+- [[DeshChinta/research/2026-11-29/gpt-5.6-sol-review|GPT-5.6 sol independent desk review]] — session `20261129_121336_401d42`, exit 0, verified `openai-codex` subscription-included route, one API call and zero reviewer tools; no fresh source verification or legal/trade advice.
+- [[DeshChinta/research/2026-11-29/review-disposition|Review disposition]], [[DeshChinta/research/2026-11-29/acceptance-checklist|acceptance checklist]] and [[DeshChinta/research/2026-11-29/competitor/retrieval-log|competitor log]] — corrections applied; 30 initial-tab competitor entries yielded no new video ID, so new transcript retrieval was not due.
 
 - [[DeshChinta/research/2026-11-22/editorial-dossier-reviewed|22 November reviewed dossier: ICJ Rohingya judgment, measles surveillance and BB stimulus eligibility]] — three current topics with confirmed/alleged/disputed/unknown fields, dated cutoffs and release gates; the banking treatment remains on hold pending both circulars.
 - [[DeshChinta/research/2026-11-22/script-treatments-reviewed|Reviewed treatments and ten total reel selections]] — four ICJ, three measles and three banking reels; differentiated treatments, not completed timed scripts.

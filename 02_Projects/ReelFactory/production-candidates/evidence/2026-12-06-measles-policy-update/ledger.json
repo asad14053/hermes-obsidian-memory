@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://measles.dghs.gov.bd/api/reports/bulletin-temporal?outbreakId=measles-2026&to=2026-12-06",
+      "title": "DGHS measles temporal bulletin, 6 December 2026",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "\"suspectedDeathCum\": 1315, \"confirmedDeathCum\": 107",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "\"suspected24h\": 1178, \"confirmed24h\": 75",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.bssnews.net/news/453861",
+      "title": "BSS: 7 suspected/measles-like and 1 confirmed death in 24 hours",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,422 since March 15.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.tbsnews.net/bangladesh/health/govt-eyes-pre-pregnancy-measles-vaccination-deaths-cross-1400-1621621",
+      "title": "TBS: proposed expansion of measles vaccination",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "The government plans to extend measles vaccination to children aged over five and is considering vaccinating women planning to conceive as the death toll from confirmed and suspected measles crossed 1,400 today (2 December).",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "Experts also questioned vaccination figures reported under the Expanded Programme on Immunisation (EPI), pointing to shortages of field-level health workers despite reported vaccination coverage of 121%.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content",
+      "title": "WHO South-East Asia epidemiological bulletin, 2 December 2026",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "Bangladesh continues to respond to the outbreak of measles, with more than 1000 suspected measles cases reported daily.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/7/daee306a-6e29-43c2-9e7e-d605a3995d9e.pdf",
+      "title": "DGHS National Guideline for the Management of Measles, 2026",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "Declining vaccination coverage in recent years, delays in conducting the national measles-rubella follow-up campaign scheduled for 2024, and sustained disruptions to routine immunization services created a growing pool of susceptible children across the country, particularly infants and children under five years of age.",
+          "added": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.
+
+And they said they have “restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.”

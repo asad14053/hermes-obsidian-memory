@@ -1,0 +1,3 @@
+We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.
+
+With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager. It can also complete a purchase and check out for you with ChatGPT Wallet, which we built in partnership with American Express, Chase, Mastercard, and Visa.

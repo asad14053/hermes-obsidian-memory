@@ -2,7 +2,7 @@
 type: project-overview
 project: "AIVC"
 status: active
-last_updated: 2026-11-22
+last_updated: 2026-12-05
 confidence: high
 ---
 
@@ -47,9 +47,14 @@ Main interests:
 - [[02_Projects/AIVC/errors-and-fixes|Errors and fixes]]
 - [[02_Projects/AIVC/todo-and-next-actions|TODO and next actions]]
 - [[02_Projects/AIVC/literature/important-literature|Curated important literature]]
-- [[02_Projects/AIVC/reviews/2026-11-22-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-11-22 (8/9; stagnant; no material evidence change since November 21)]]
+- [[02_Projects/AIVC/reviews/2026-12-06-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-12-06 (8/9; stagnant relative to December 5; no material evidence change)]]
+- [[02_Projects/AIVC/reviews/2026-12-05-NIA-K99-study-section-review|NIA K99 study-section review — 2026-12-05 (8/9; getting weaker; no project milestone closed while comparator and validation standards advanced)]]
+- [[02_Projects/AIVC/literature/2026-12-04-literature-radar|Latest literature radar — 2026-12-04 (sampling calibration, functional endpoints, program tokens, sequence priors, and variant perturbation)]]
+- [[02_Projects/AIVC/reviews/2026-11-29-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-29 (8/9; stagnant relative to November 28; no material evidence change)]]
+- [[02_Projects/AIVC/reviews/2026-11-28-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-28 (8/9; getting weaker; no new project evidence while comparator and audit standards advanced)]]
+- [[02_Projects/AIVC/reviews/2026-11-22-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-22 (8/9; stagnant; no material evidence change since November 21)]]
 - [[02_Projects/AIVC/reviews/2026-11-21-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-21 (8/9; getting weaker; competitive erosion without new project evidence)]]
-- [[02_Projects/AIVC/literature/2026-11-20-literature-radar|Latest literature radar — 2026-11-20 (reliability-aware transport, dynamic GRNs, identifiable niches, geometric controls, and paired longitudinal world models)]]
+- [[02_Projects/AIVC/literature/2026-11-27-literature-radar|Latest literature radar — 2026-11-27 (count/value audits, multimodal discordance, composition-versus-state separation, representation audits, and process-level graph hypotheses)]]
 - [[02_Projects/AIVC/reviews/2026-11-15-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-15 (8/9; stagnant; no material evidence change)]]
 - [[02_Projects/AIVC/reviews/2026-11-14-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-11-14 (8/9; stagnant; planning improved, no material evidence change)]]
 - [[02_Projects/AIVC/reviews/2026-11-08-NIA-K99-study-section-review|NIA K99 study-section review — 2026-11-08 (8/9; stagnant; no material evidence change)]]

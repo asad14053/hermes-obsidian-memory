@@ -2,22 +2,22 @@
 type: todo
 project: "ReelFactory"
 status: active
-last_updated: 2026-11-22
+last_updated: 2026-12-06
 confidence: medium
 ---
 
 # Reel Factory — TODO and Next Actions
 
-## Current production candidate — certified Riemann formal proof
+## Current production candidate — measles classification and accountability
 
-Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no assignment, outreach, purchase or publication occurred. Proposed task owner remains unresolved and due date is before script lock.
+Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no assignment, interview, purchase or publication occurred. Proposed task owner and calendar due date remain unresolved.
 
-- TODO Recapture Andrew Sutherland's live verification page immediately before script lock; timestamp every passed, running or failed check, especially the full `lake comparator` and export Lean-kernel replay.
-- TODO Lock the original archive parts, verified mirror and checksums; preserve the narrower Dirichlet-L-function scope of the current GRH claim.
-- TODO Obtain a formal-methods or number-theory review of the four certification criteria, checker ladder, theorem statement and Bangla explanations.
-- TODO Refresh any human-readable proof, expert reconstruction, publication, Clay-status or broader community-acceptance update; distinguish Lean/Mathlib certification from universal mathematical consensus.
-- TODO Clear document, portrait and interface rights; verify actual channel uploads and time the Bangla narration. **⚠️ VERIFY** all live proof-status details.
-- See [[02_Projects/ReelFactory/production-candidates/2026-11-22-riemann-proof-certified-before-understood|full production brief, evidence ledger and release gates]]. The [[02_Projects/ReelFactory/production-candidates/2026-11-21-claude-riemann-proof-before-understanding|21 November pre-certification brief]] remains unproduced research and is not marked published.
+- TODO Refresh the DGHS API immediately before recording and upload; keep confirmed and suspected/measles-like fields separate and record any revisions.
+- TODO Obtain the NITAG/DGHS/MOHFW protocol for any wider vaccination programme, or retain proposal/consideration language throughout.
+- TODO Audit what the reported 121% coverage figure measures; do not convert denominator, duplicate, migration, cold-chain or staffing hypotheses into findings without records.
+- TODO Obtain paediatric or epidemiology review of every classification, surveillance, policy and medical-safety line.
+- TODO Clear data, clinic and human-image rights; verify actual channel uploads and time the Bangla narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|full production brief, evidence ledger and release gates]].
 
 - TODO stabilize canonical config/folder structure.
 - TODO maintain deterministic no-audio path.
@@ -25,6 +25,45 @@ Status: `source-backed-outline-not-script-locked`. The candidate brief is saved;
 - TODO automated source/content QA.
 - TODO bounded retries per stage.
 - TODO separate research memory from generation memory.
+
+## Research backlog — AI cryptography warning and migration
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. Proposed task owner is unresolved and due date is before any future script lock.
+
+- TODO Refresh ONCD, NSA, CISA and NIST records; capture whether any affected algorithm, attack model, cost, artifact or product advisory becomes public.
+- TODO Keep the undisclosed government warning separate from public Anthropic lattice, HAWK and reduced-round AES findings; do not infer a connection.
+- TODO Obtain independent cryptographer/security-engineer review and verify vendor actions, rights, actual uploads and narration time.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-05-ai-cryptography-migration|full production brief]].
+
+## Research backlog — Bangladesh-US tariff clock
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. Proposed task owner remains unresolved and due date is before any future script lock.
+
+- TODO Refresh USTR dockets `USTR-2026-0727` and `USTR-2026-0741`, plus any final action; preserve proposal, hearing and final-action stages.
+- TODO Build a product-level table from the July action, the new notice, exemptions and final HTSUS instructions; do not add 18 percentage points to every product.
+- TODO Separate the importer of record's legal duty from measured economic pass-through; obtain Bangladesh's formal submission and trade-law/economics review.
+- TODO Clear rights, verify actual channel uploads and time the Bangla narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-11-29-us-tariff-proposal-clock|full production brief, evidence ledger and release gates]].
+
+## Research backlog — NVIDIA's 11-day CEO reversal
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. Proposed task owner remains unresolved and due date is before script lock.
+
+- TODO Refresh SEC filings and NVIDIA's newsroom; record whether the independent investigation closed, the new committee published a charter, or a Chief Compliance Officer was appointed.
+- TODO Keep the government's acknowledged input separate from its undisclosed content; do not claim pressure, coercion, exoneration or criminal wrongdoing without records.
+- TODO Obtain the current proxy, committee membership/authority, reporting lines and governance/legal review.
+- TODO Clear document, portrait and article rights; verify actual channel uploads and time the Bangla narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-11-28-nvidia-who-controls-the-company|full production brief, evidence ledger and release gates]].
+
+## Research backlog — certified Riemann formal proof
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. Proposed task owner is unresolved and due date is before script lock.
+
+- TODO Recapture Andrew Sutherland's live verification page immediately before script lock; timestamp every passed, running or failed check.
+- TODO Lock the original archive parts, verified mirror and checksums; preserve the narrower Dirichlet-L-function scope of the current GRH claim.
+- TODO Obtain formal-methods or number-theory review; refresh readable proof, publication, Clay status and broader acceptance.
+- TODO Clear document, portrait and interface rights; verify actual channel uploads and time the Bangla narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-11-22-riemann-proof-certified-before-understood|full production brief, evidence ledger and release gates]]. The [[02_Projects/ReelFactory/production-candidates/2026-11-21-claude-riemann-proof-before-understanding|21 November pre-certification brief]] remains unproduced research.
 
 ## Research backlog — RMG Tk32k proposal to payslip
 

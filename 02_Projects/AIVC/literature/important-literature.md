@@ -2,7 +2,7 @@
 type: literature-index
 project: "AIVC"
 status: active
-last_updated: 2026-11-14
+last_updated: 2026-12-05
 confidence: medium
 ---
 
@@ -304,3 +304,79 @@ This is a curated project index, not a claim that findings were reproduced in AI
 - **Durable use:** Maintain a prediction-support registry indexed by donor, diagnosis, cell type, developmental state, perturbation class, dose, time, assay, and spatial support distance; attach uncertainty and abstain outside validated regions.
 - **Evidence limit:** Review/framework rather than a new benchmark; boundary reporting needs calibrated OOD tests to become operational.
 - **Radar source:** [[02_Projects/AIVC/literature/2026-11-13-literature-radar]].
+
+## Recent radar additions — November 23–27, 2026
+
+### BiPert — linear donor/context transfer baseline
+
+- **Citation:** Sharma A, Zelezniak A. *How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling.* arXiv:2611.31227v1 (2026). https://arxiv.org/abs/2611.31227v1
+- **Durable use:** Include a shared-perturbation plus context-loading low-rank baseline before graph/transformer claims; test donor-, cell-type-, diagnosis-, and dataset-held-out response direction and magnitude separately.
+- **Evidence limit:** Author-reported preprint; overall performance is not a universal win, and nonlinear combinations, niche effects, and rare states remain uncertain.
+
+### GAIN — measured-singles plus interaction residual
+
+- **Citation:** An S, Gong Q, Cao K. *Population-level learning of non-additive effects enables accurate and efficient prediction of combinatorial perturbation responses.* bioRxiv 2026.11.20.768136v1. https://doi.org/10.64898/2026.11.20.768136
+- **Durable use:** Treat measured single effects plus a learned population-level residual as a mandatory interaction baseline; do not ask a complex model to relearn measured additive structure without proving incremental value.
+- **Evidence limit:** Author-reported datasets are not donor-held-out neural or spatial validation; pseudobulk and measured-single requirements limit transfer claims.
+
+### SpaDAG, CASPER, and process-level spatial networks — graph hypotheses, not causal facts
+
+- **Citations:** SpaDAG, https://arxiv.org/abs/2611.33094v1; CASPER, https://arxiv.org/abs/2611.31108v1; Hansen and Iyengar, https://doi.org/10.64898/2026.11.24.768887.
+- **Durable use:** Model spatial/regulatory edges as uncertain, assumption-dependent hypotheses. Require distance/degree/spatial-gradient nulls plus held-out perturbation, receptor-blockade, or orthogonal validation before causal or mechanistic language.
+- **Evidence limit:** Observational or simulation-heavy preprints; reported regional directions and process cooperation are not intervention-identified neural evidence.
+
+### Count/value and multimodal-discordance audits
+
+- **Citations:** Zhang et al., *Do single-cell foundation models need 512 dimensions for one number?* https://doi.org/10.64898/2026.11.24.768376; Fu et al., *scOnion*, https://doi.org/10.64898/2026.11.24.769043.
+- **Durable use:** Add nuisance-matched depth/detection/count controls and preserve RNA–ATAC disagreement as a possible state or reliability signal rather than forcing one shared latent.
+- **Evidence limit:** Masked-prediction, annotation, and observational concordance results do not establish donor-held-out response fidelity or causal regulatory edges.
+
+### SCATTER and BioScore — separate state from composition and audit representations
+
+- **Citations:** SCATTER, https://arxiv.org/abs/2611.34798v1; BioScore, https://arxiv.org/abs/2611.34930v1.
+- **Durable use:** Separate within-cell-type state from spatial composition and test whether internal features preserve measured response programs and rare states, not only aggregate reconstruction or label performance.
+- **Evidence limit:** Pseudo-spot, marker-derived, and pathology-focused evaluations do not establish AIVC perturbation or brain transfer.
+
+## Recent radar additions — November 30–December 4, 2026
+
+### RELAY — dense response transfer baseline
+
+- **Citation:** Zheng H, Yin S, Bie Y, et al. *Transferring Dense Response Contrasts to Distinguish Unseen Perturbations.* arXiv:2611.37414v1 (2026). https://arxiv.org/abs/2611.37414v1
+- **Durable use:** Include a training-only gene-prior/dense-kernel transfer baseline and test direction, magnitude, donor/context transport, and support distance before claiming graph-model value.
+- **Evidence limit:** Author-reported classification-focused preprint; no donor-held-out neural, spatial, full-distribution, or causal validation.
+
+### PerturbAlign — set-level response supervision
+
+- **Citation:** Deng J, Liu D, Zhang L. *PerturbAlign: Adaptive Multi-Reference Learning for Cell Perturbation Response Prediction with LLMs.* arXiv:2612.01864v1 (2026). https://arxiv.org/abs/2612.01864v1
+- **Durable use:** Do not create fictitious cell-level counterfactual pairs from destructive assays; compare condition-level/set-level supervision with OT or distributional baselines.
+- **Evidence limit:** Limited chemical-screen and L1000 evaluation; no donor-held-out, genetic VCC, spatial, or prospective validation.
+
+### CARD and COMET — dynamic and state-specific graph comparators
+
+- **Citations:** CARD, https://doi.org/10.64898/2026.11.26.769387; COMET, https://doi.org/10.64898/2026.11.30.770306.
+- **Durable use:** Compare continuous response dynamics and state-specific soft RNA–ATAC/GRN priors directly with graph-transformer proposals; keep inferred trajectories and “causal” edges non-causal until intervention-validated.
+- **Evidence limit:** Abstract-level, author-reported preprints without donor, spatial, intervention-fidelity, or prospective rescue evidence.
+
+### SCAPE — sampling-calibrated perturbation effects
+
+- **Citation:** Csendes G, Czakó B, Gyüre Z, et al. *Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models.* bioRxiv 2026.11.30.769898v1 (2026). https://doi.org/10.64898/2026.11.30.769898
+- **Durable use:** Add cells-per-perturbation sampling-null calibration before cross-study or architecture comparisons, while reporting heterogeneity/abundance separately.
+- **Evidence limit:** Seven CRISPRi datasets, no abstract effect sizes, and a declared commercial conflict; calibration may remove genuine rare responses.
+
+### FuncMap — functional endpoints beyond transcriptomics
+
+- **Citation:** Mao Y, Dann E, Zou J, et al. *Predicting T Cell Function Beyond the Transcriptome.* bioRxiv 2026.12.02.770971v1 (2026). https://doi.org/10.64898/2026.12.02.770971
+- **Durable use:** Treat electrophysiology, morphology, viability, synapse, and composition/function measures as possible AIVC endpoints rather than treating RNA fidelity as the sole outcome.
+- **Evidence limit:** T-cell-only, author-reported evidence; curation and hit-enrichment claims do not establish neural/SCZ transfer or calibrated phenotype magnitude.
+
+### Cell State Language — program-token hypothesis
+
+- **Citation:** Liu L, Yan J. *What is a cell state? A Schrödinger-inspired cell state language for foundation models of life.* bioRxiv 2026.12.02.770721v1 (2026). https://doi.org/10.64898/2026.12.02.770721
+- **Durable use:** Compare gene, program, and hierarchical tokens under matched parameter budgets; retain gene-level decoding for mechanistic audit and rare-state checks.
+- **Evidence limit:** Mostly K562 CRISPR tests and a conceptual framework; the combination-additivity result did not significantly beat the single-gene comparison.
+
+### Variant Perturb-Seq and RegBench — future disease-specific inputs
+
+- **Citations:** Variant Perturb-Seq, https://doi.org/10.64898/2026.12.02.770927; RegBench/AlphaGemini/s2fgrn, https://doi.org/10.64898/2026.12.02.770952.
+- **Durable use:** Consider endogenous allele-level perturbations and compact sequence-to-function priors as future SCZ tests, with gene-within-family holdouts and perturbation-validated edge audits.
+- **Evidence limit:** Cardiac-development and retinal/regulatory examples do not establish SCZ neural access, rare-state preservation, or causal edge recovery.

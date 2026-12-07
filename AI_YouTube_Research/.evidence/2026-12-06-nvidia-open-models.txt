@@ -1,0 +1,8 @@
+NVIDIA Nemotron™ 4 Super will be the first to debut in the new Nemotron 4 open model family, coming in early 2027.
+
+Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.
+
+NVIDIA Nemotron 4 Super is expected to be available in early 2027.
+NVIDIA Nemotron 3.5 Decision is planned for release mid-December.
+NVIDIA CodonFM 5B is now available.
+NVIDIA Kumo Transaction and the latest blueprint will be available this week.

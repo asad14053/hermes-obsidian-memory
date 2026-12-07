@@ -11,6 +11,7 @@ credibility_risk: medium
 viral_potential: 9
 production_gate: source-backed-outline-not-script-locked
 supersedes_queue_position: "[[2026-10-25-shipbreaking-clearance-versus-safety]]"
+superseded_by_topic_update: "[[2026-12-06-measles-numbers-to-missed-children]]"
 tags: [youtube, bangladesh, health, measles, vaccination, accountability]
 ---
 

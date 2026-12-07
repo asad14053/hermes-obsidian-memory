@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 18,
+      "url": "https://measles.dghs.gov.bd/api/reports/bulletin-temporal?outbreakId=measles-2026&to=2026-12-06",
+      "title": "",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "\"date\": \"2026-12-06\", \"suspected24h\": 1178, \"confirmed24h\": 75, \"admitted24h\": 1088, \"recovered24h\": 984, \"suspectedDeath24h\": 7, \"confirmedDeath24h\": 1, \"suspectedCum\": 273286, \"confirmedCum\": 27203",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "\"suspectedDeathCum\": 1315, \"confirmedDeathCum\": 107",
+          "added": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}

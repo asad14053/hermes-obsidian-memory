@@ -7,7 +7,7 @@ language: bn
 source_cutoff: 2026-11-22T13:02:39Z
 viral_potential: 10/10
 credibility_risk: high
-next_candidate: true
+next_candidate: false
 previous_candidate: 2026-11-21-claude-riemann-proof-before-understanding
 ---
 

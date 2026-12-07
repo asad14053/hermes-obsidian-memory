@@ -2,7 +2,7 @@
 type: todo
 project: "AIVC"
 status: active
-last_updated: 2026-11-21
+last_updated: 2026-12-05
 confidence: medium
 ---
 
@@ -15,6 +15,8 @@ confidence: medium
 - TODO Start the bounded SCZ context-value pilot only after the GeneBridge manifests are frozen; use nuisance-aware simple baselines, donor-grouped splits, support-matched shuffles, and an explicit advance/stop/inconclusive decision.
 - TODO Treat delta-space metrics, support-distance calibration, sender-attribution intervention checks, and model-boundary abstention as mandatory future benchmark controls.
 - TODO Add a strong simple-model control (OCCAM-style MLP or additive/reliability-aware residual baseline) to any future perturbation method panel before graph or transformer claims.
+- TODO Add a BiPert-style donor/context-aware low-rank transfer baseline and a GAIN-style measured-single-plus-interaction-residual baseline to any future perturbation panel; report response direction, magnitude, and donor-held-out performance separately.
+- TODO Add count/depth/detection controls, RNA–ATAC discordance checks, composition-versus-state controls, and a rare-state representation audit before interpreting foundation-model or multimodal gains.
 - STOP architecture expansion and broad literature collection until these gates produce evidence.
 
 ## Priority 1 — Freeze the premise and benchmark
@@ -37,3 +39,12 @@ confidence: medium
 - TODO Define graph construction/update rules and compare graph, transformer, and hybrid models only after a leakage-resistant baseline establishes a real prediction gap.
 - TODO Decide whether and how GeneBridge spatial context enters AIVC without implying perturbation evidence that GeneBridge does not contain.
 - TODO For a future perturbation benchmark, vary perturbation representation and response head independently; include prior-knowledge embedding plus simple kNN/ridge baselines; report within-state response and population-mass outcomes separately. Do not expand the immediate GeneBridge measured-target pilot for this.
+
+## Added from the December 2–4 literature radars
+
+- TODO Add a cells-per-perturbation sampling-null/precision calibration before any perturbation-model comparison; retain a separate heterogeneity/abundance output.
+- TODO Specify set-level or distributional supervision for destructive perturbation assays; do not manufacture cell-level control–response pairs.
+- TODO Add matched-budget gene-token versus program-token versus hierarchical-token ablations, with donor/target holdouts and rare-state/reliability audits. ? UNCERTAIN whether program-token gains will transfer to human DLPFC/SCZ.
+- TODO Define a functional-endpoint expansion path—electrophysiology, morphology, viability, synapse or composition measures—only where data access and independent validation are feasible.
+- TODO Add RELAY/BiPert-style transfer, GAIN-style measured-single-plus-interaction residual, and CARD-style flow baselines before claiming graph/transformer value.
+- TODO Combine sequence-to-function priors with state-specific RNA–ATAC and perturbational evidence only as soft graph inputs; require held-out intervention or orthogonal checks.

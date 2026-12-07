@@ -1,0 +1,88 @@
+{
+  "totals": {
+    "admitted24h": 1088,
+    "confirmed24h": 75,
+    "confirmedDeath24h": 1,
+    "discharged24h": 984,
+    "serumSent24h": 269,
+    "suspected24h": 1178,
+    "suspectedDeath24h": 7
+  },
+  "breakdown": {
+    "Dhaka": {
+      "admitted24h": 393,
+      "confirmed24h": 47,
+      "confirmedDeath24h": 1,
+      "discharged24h": 380,
+      "serumSent24h": 117,
+      "suspected24h": 473,
+      "suspectedDeath24h": 3
+    },
+    "Chattogram": {
+      "admitted24h": 218,
+      "confirmed24h": 8,
+      "confirmedDeath24h": 0,
+      "discharged24h": 174,
+      "serumSent24h": 26,
+      "suspected24h": 218,
+      "suspectedDeath24h": 0
+    },
+    "Sylhet": {
+      "admitted24h": 124,
+      "confirmed24h": 20,
+      "confirmedDeath24h": 0,
+      "discharged24h": 127,
+      "serumSent24h": 50,
+      "suspected24h": 125,
+      "suspectedDeath24h": 2
+    },
+    "Mymensingh": {
+      "admitted24h": 97,
+      "confirmed24h": 0,
+      "confirmedDeath24h": 0,
+      "discharged24h": 130,
+      "serumSent24h": 17,
+      "suspected24h": 97,
+      "suspectedDeath24h": 1
+    },
+    "Barisal": {
+      "admitted24h": 87,
+      "confirmed24h": 0,
+      "confirmedDeath24h": 0,
+      "discharged24h": 65,
+      "serumSent24h": 12,
+      "suspected24h": 87,
+      "suspectedDeath24h": 0
+    },
+    "Khulna": {
+      "admitted24h": 71,
+      "confirmed24h": 0,
+      "confirmedDeath24h": 0,
+      "discharged24h": 53,
+      "serumSent24h": 30,
+      "suspected24h": 71,
+      "suspectedDeath24h": 0
+    },
+    "Rajshahi": {
+      "admitted24h": 56,
+      "confirmed24h": 0,
+      "confirmedDeath24h": 0,
+      "discharged24h": 31,
+      "serumSent24h": 2,
+      "suspected24h": 58,
+      "suspectedDeath24h": 0
+    },
+    "Rangpur": {
+      "admitted24h": 42,
+      "confirmed24h": 0,
+      "confirmedDeath24h": 0,
+      "discharged24h": 24,
+      "serumSent24h": 15,
+      "suspected24h": 49,
+      "suspectedDeath24h": 1
+    }
+  },
+  "debug": {
+    "reportCount": 89
+  }
+}

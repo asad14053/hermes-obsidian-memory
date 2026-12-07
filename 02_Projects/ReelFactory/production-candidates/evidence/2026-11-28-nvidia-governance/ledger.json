@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "title": "NVIDIA Form 8-K: CEO resignation",
+      "accessed": "2026-11-28",
+      "quotes": [
+        {
+          "text": "On November 11, 2026, the Board of Directors, or the Board, of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang, as NVIDIA’s President, Chief Executive Officer and member of the Board, effective immediately.",
+          "added": "2026-11-28"
+        },
+        {
+          "text": "Following Mr. Huang’s resignation, the Board appointed NVIDIA’s Executive Vice President and Chief Financial Officer Colette M. Kress, age 59, to serve as interim Chief Executive Officer, while the Board conducts a search for a new Chief Executive Officer.",
+          "added": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "title": "NVIDIA Form 8-K: CEO reinstatement",
+      "accessed": "2026-11-28",
+      "quotes": [
+        {
+          "text": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA’s President, Chief Executive Officer and member of the Board of Directors, effective immediately.",
+          "added": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "title": "NVIDIA Board reinstatement press release",
+      "accessed": "2026-11-28",
+      "quotes": [
+        {
+          "text": "In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk.",
+          "added": "2026-11-28"
+        },
+        {
+          "text": "The Board reiterated that the committee’s investigation will proceed to conclusion.",
+          "added": "2026-11-28"
+        },
+        {
+          "text": "NVIDIA is commencing a search to fill a new position, Chief Compliance Officer, to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee.",
+          "added": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://apnews.com/article/nvidia-board-jensen-huang-reinstated-trump-7b0af450cb10c489ae00c51ae14af58a",
+      "title": "AP: Nvidia board scrutiny after reinstatement",
+      "accessed": "2026-11-28",
+      "quotes": [
+        {
+          "text": "NEW YORK (AP) — Jensen Huang has been under a spotlight for weeks, but after the 11-day period of disorder that included the resignation and reinstatement of the Nvidia executive, the company’s board is joining him at the center of scrutiny.",
+          "added": "2026-11-28"
+        },
+        {
+          "text": "The board’s stunning reversal has spurred questions about its independence and what Trump’s role means for the meeting of business and politics.",
+          "added": "2026-11-28"
+        }
+      ]
+    }
+  ]
+}

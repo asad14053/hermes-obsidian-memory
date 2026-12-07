@@ -2,13 +2,28 @@
 type: active-opportunities
 project: "Faculty Jobs"
 status: active
-last_updated: 2026-11-05
+last_updated: 2026-12-05
 confidence: medium
 ---
 
 # Faculty Jobs — Active Opportunities
 
-⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently November 5, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on November 5.
+⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently November 30, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on November 30.
+
+## Curator check — December 5, 2026
+
+- **⚠️ VERIFY stale dated targets:** Michigan 286177, Vanderbilt 196229, and Washington University 1011262 all had December 1, 2026 full-consideration or posting-end dates in the November 30 snapshot; Yale's priority date was November 30. Their current availability and late-consideration status are unknown and were not rechecked in this curation pass.
+- **⚠️ VERIFY still-future snapshot dates:** Columbia 197319 was listed for December 31, 2026 and CU Anschutz 41665 for January 15, 2027 preference/full consideration. These remain dated leads, not confirmed live openings.
+
+## Newly discovered — November 30
+
+Full assessments, official source links and eligibility caveats: [[2026-11-30-faculty-job-intelligence]]. Scores are agent judgments; all are **STRONG POSSIBILITY**.
+
+| Opportunity | Application target | Natural home / fit | Critical caveat / next action |
+|---|---|---|---|
+| [Michigan — Computational Medicine & Bioinformatics, 286177](https://careers.umich.edu/job_detail/286177/asst-professor) | **Dec 1, 2026 posting end** | HIGH / 8.5/10 | Most urgent and strongest new home: multiscale omics, methods and psychiatric disease. Confirm whether both the [external portal](https://careers.umich.edu/job_detail/apply/286177) and emailed materials are required; audit the independent method and short postdoctoral record. |
+| [Columbia — Biomedical Informatics, Interfolio 197319](https://apply.interfolio.com/197319) | **Dec 31, 2026** | HIGH / 8/10 | Lead through translational bioinformatics and multimodal genomics. Establish a generalizable informatics method and address the limited clinical/EHR/deployment record. |
+| [CU Anschutz — Biostatistics & Informatics, 41665](https://cu.taleo.net/careersection/2/jobdetail.ftl?job=41665&lang=en) | **Jan 15, 2027** preference; until finalists identified | HIGH / 8/10 | Exact multi-omics, statistical-genetics, spatial and neuroscience overlap, but the dossier must prove independent statistical-methods publications, equivalent training and graduate biostatistics teaching readiness. |
 
 ## Newly discovered — November 5
 

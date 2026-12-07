@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "watch": "DeshChinta public-interest research",
-  "last_run_completed_at": "2026-11-22T12:15:46+00:00",
+  "last_run_completed_at": "2026-12-06T12:15:31+00:00",
   "run_status": "complete_with_external_evidence_gaps",
   "last_successful_global_cutoff": null,
-  "global_cutoff_note": "No complete source-stream cutoff established; multilingual relevance-ranked search is not exhaustive and official DGHS/BB/ICJ document captures had gaps. Per-source event cutoffs only.",
+  "global_cutoff_note": "No complete source-stream cutoff established; relevance-ranked multilingual search is not exhaustive. Cabinet/High Court originals, CHT forensic records and final measles policy/audit remain partial; per-event cutoffs only.",
   "next_scan_overlap_days": 7,
   "watch_contract": {
     "scope": [
@@ -115,7 +115,7 @@
     {
       "id": "bd-2026-11-01-rmg-wage-board-formed",
       "event_date": "2026-11-01",
-      "latest_report_date": "2026-11-14",
+      "latest_report_date": "2026-11-26",
       "category": [
         "economy",
         "law",
@@ -123,15 +123,19 @@
         "public policy"
       ],
       "source_ids": [
-        4,
-        5,
-        6
+        10,
+        11,
+        12,
+        13,
+        14,
+        17
       ],
-      "decision": "MAKE process explainer after 16 November refresh; Tk32,000 remains worker proposal",
-      "evidence": "HIGH for proposal/process; MEDIUM for incident responsibility",
+      "decision": "MAKE process-and-pay-slip explainer after gazette refresh",
+      "evidence": "MEDIUM-HIGH for board vote and grades; PARTIAL for legally operative notification and payroll impact",
       "public_interest": 10,
       "reported_this_run": false,
-      "update": "Worker representative proposed Tk32,000 on 9 Nov; employer counterproposal absent from retrieved meeting report; next meeting scheduled 16 Nov; closures/unrest require dated classification."
+      "update": "Board voted 4-2 on 25 Nov for Tk17,000 Grade-4 minimum; Tk18,000 was the final worker-representative vote; gazette components and implementation remain release gates.",
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-29/citation-ledger.json"
     },
     {
       "id": "bd-2026-10-26-russia-war-recruitment-trafficking-un-report",
@@ -218,12 +222,12 @@
       "decision": "MAKE verdict-to-enforcement explainer after legal/status refresh",
       "evidence": "HIGH for judgment; MEDIUM for implementation forecast",
       "public_interest": 10,
-      "reported_this_run": true
+      "reported_this_run": false
     },
     {
       "id": "bd-2026-11-22-measles-outbreak-dghs-toll-1352",
       "event_date": "2026-11-22",
-      "latest_report_date": "2026-11-22",
+      "latest_report_date": "2026-12-06",
       "category": [
         "public policy",
         "health",
@@ -231,16 +235,18 @@
         "institutions"
       ],
       "source_ids": [
-        7,
-        8,
-        9,
-        10
+        13,
+        14,
+        15,
+        16,
+        18
       ],
-      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
-      "decision": "MAKE urgent classification-and-accountability explainer after current bulletin and clinical review",
-      "evidence": "MEDIUM-HIGH for indirectly authenticated daily totals; HIGH for earlier WHO/UNICEF context",
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/citation-ledger.json",
+      "decision": "MAKE classification-and-accountability explainer after bulletin/protocol refresh",
+      "evidence": "HIGH for dated DGHS totals and WHO trend; MEDIUM for policy expansion and causal diagnosis",
       "public_interest": 10,
-      "reported_this_run": true
+      "reported_this_run": true,
+      "update": "6 Dec official API: 1,315 suspected/measles-like deaths and 107 confirmed deaths (1,422 combined); reported plan to extend vaccination above age five and consider pre-pregnancy vaccination remains without recovered signed protocol."
     },
     {
       "id": "bd-2026-11-19-bb-stimulus-stay-order-eligibility",
@@ -261,6 +267,101 @@
       "decision": "HOLD until BRPD-1 Circular Letters 40 and 25 are read",
       "evidence": "MEDIUM-HIGH for broad reported change; MEDIUM for clause-level analysis",
       "public_interest": 9,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-23-cyber-protection-amendment-rights-warning",
+      "event_date": "2026-11-23",
+      "latest_report_date": "2026-11-23",
+      "category": [
+        "law",
+        "governance",
+        "civil rights",
+        "institutions"
+      ],
+      "source_ids": [
+        2,
+        3,
+        19
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-29/citation-ledger.json",
+      "decision": "MAKE procedure-first explainer after official-text/legal refresh",
+      "evidence": "MEDIUM-HIGH; official draft captured but machine text unsafe, post-consultation text unknown",
+      "public_interest": 10,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-25-ustr-section301-bangladesh-proposed-18",
+      "event_date": "2026-11-25",
+      "latest_report_date": "2026-11-26",
+      "category": [
+        "economy",
+        "international relations",
+        "public policy",
+        "civil rights"
+      ],
+      "source_ids": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        16,
+        20
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-29/citation-ledger.json",
+      "decision": "MAKE proposal-to-customs negotiation-clock explainer after docket refresh",
+      "evidence": "HIGH for USTR determination/proposal and dates; MEDIUM for impact forecast",
+      "public_interest": 9,
+      "reported_this_run": false
+    },
+    {
+      "id": "bd-2026-11-30-executive-magistrate-powers-hc-stay",
+      "event_date": "2026-11-30",
+      "latest_report_date": "2026-12-02",
+      "category": [
+        "law",
+        "governance",
+        "institutions",
+        "civil rights"
+      ],
+      "source_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/citation-ledger.json",
+      "decision": "MAKE process explainer after court/status refresh and qualified legal review",
+      "evidence": "HIGH for notification/stay reporting and statutory text; MEDIUM for final legality because original notification and written order are missing",
+      "public_interest": 10,
+      "reported_this_run": true
+    },
+    {
+      "id": "bd-2026-12-03-knf-hatichhara-ambush-captives",
+      "event_date": "2026-12-03",
+      "latest_report_date": "2026-12-06",
+      "category": [
+        "law",
+        "governance",
+        "civil rights",
+        "international relations",
+        "social problems"
+      ],
+      "source_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        19
+      ],
+      "source_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/citation-ledger.json",
+      "decision": "MAKE verified timeline after same-hour captive-status refresh; RESEARCH MORE before wider attribution",
+      "evidence": "MEDIUM-HIGH for deaths and official chronology; PARTIAL for attribution, forensic record and foreign-support allegations",
+      "public_interest": 10,
       "reported_this_run": true
     }
   ],
@@ -311,22 +412,17 @@
       "cutoff": null
     },
     "competitor": {
-      "status": "metadata_complete_content_partial_with_one_watch_transcript",
+      "status": "metadata_complete_no_new_content_due",
       "unique_entries": 30,
       "pagination": "first_tab_only_no_continuation_requested",
       "exact_latest_upload_date_verified": false,
       "latest_video_id": "KFykmXJB8Vo",
-      "new_video_since_prior_run": true,
-      "new_video_ids": [
-        "KFykmXJB8Vo"
-      ],
-      "helper_status": "cloud IP blocked after isolated-venv install and retry",
-      "watch_page_status": "substantial transcript body recovered; oEmbed title/author validated; caption provenance/audio completeness unverified; extractor date conflict 17/18 Nov",
-      "transcript_section_characters": {
-        "KFykmXJB8Vo": 19916
-      },
-      "current_retrieval_log": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/retrieval-log.md",
-      "checked_at": "2026-11-22T12:15:46+00:00",
+      "new_video_since_prior_run": false,
+      "new_video_ids": [],
+      "helper_status": "NOT_YET_DUE because latest ID unchanged; prior cloud-IP block retained as historical",
+      "watch_page_status": "prior substantial transcript capture remains latest content-level analysis",
+      "current_retrieval_log": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/competitor/retrieval-log.md",
+      "checked_at": "2026-12-06T12:15:31+00:00",
       "complete_stream_cutoff": null
     },
     "UN_A_81_L_8": {
@@ -411,10 +507,10 @@
       "note": "Three independent reports agree on broad eligibility change; official current and base circular bodies not recovered; banking treatment held."
     },
     "RMG_wage_board_23Nov": {
-      "status": "NOT_YET_DUE",
-      "checked_at": "2026-11-22T12:15:46+00:00",
-      "cutoff": null,
-      "next_trigger": "After scheduled 23 November meeting; employer proposal and outcome did not exist at research cutoff."
+      "status": "COMPLETE",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "event_cutoff": "2026-11-25",
+      "note": "The previously NOT_YET_DUE employer proposal/outcome occurred; the board voted 4-2 for Tk17,000. Gazette/implementation are tracked separately."
     },
     "Rooppur_unit1_grid_trial": {
       "status": "candidate_secondary_and_official_attributed_success_not_selected",
@@ -422,9 +518,126 @@
       "event_cutoff": "2026-11-17",
       "complete_stream_cutoff": null,
       "note": "Material candidate logged but displaced by three-topic cap; requires regulator/safety-document review before production."
+    },
+    "Cyber_Protection_Amendment_Nov2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "event_cutoff": "2026-11-23",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "ICT Division PDF direct download",
+        "web extraction",
+        "local PDF text extraction",
+        "Amnesty",
+        "Daily Star"
+      ],
+      "missing": "Safely machine-readable official Bangla text and any post-consultation final draft/bill.",
+      "release_impact": "No clause-level graphic or claim without visual Bangla legal review; label as draft.",
+      "next_trigger": "Post-consultation text, bill publication, or next scheduled run.",
+      "note": "Official PDF downloaded; extractor cross-page mismatch was quarantined and the PDF text layer required OCR/visual review."
+    },
+    "RMG_wage_board_25Nov2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "event_cutoff": "2026-11-26",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "Labour ministry/wage-board attributed reporting",
+        "TBS",
+        "Prothom Alo",
+        "Daily Star",
+        "official gazette search",
+        "Labour Act section 140"
+      ],
+      "missing": "Draft/final Gazette, pay-component table, objection record, first payroll compliance and verified incident records.",
+      "release_impact": "Process explainer allowed; do not call Tk17,000 legally operative or cash-in-hand without the Gazette.",
+      "next_trigger": "Draft/final Gazette, objection decision, or first revised payroll."
+    },
+    "USTR_Section301_Bangladesh_25Nov2026": {
+      "status": "COMPLETE",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "event_cutoff": "2026-11-25",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "USTR press release",
+        "Bangladesh Federal Register prepublication notice",
+        "USTR Bangladesh report",
+        "Bangladesh official response reporting"
+      ],
+      "missing": "Final action, final tariff rate/effective date, product exemptions, Bangladesh docket submission and measured incidence.",
+      "release_impact": "Report only determination and proposal; no claim that new duty is in force.",
+      "next_trigger": "Bangladesh submission, 5 Jan comment deadline, 25 Jan hearing, or final action.",
+      "future_process_state": "NOT_YET_DUE"
+    },
+    "Measles_29Nov2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "event_cutoff": "2026-11-29",
+      "complete_stream_cutoff": null,
+      "note": "Material count update discovered but not selected under three-topic cap; direct daily bulletin and independent review remain gaps.",
+      "next_trigger": "Independent review, district denominator/service-capacity data, major policy change, or recording refresh."
+    },
+    "UP_election_dialogue_29Nov2026": {
+      "status": "NOT_YET_DUE",
+      "checked_at": "2026-11-29T12:16:48+00:00",
+      "cutoff": null,
+      "note": "Three-day party dialogue began at cutoff; complete outcomes were not yet due.",
+      "next_trigger": "After the dialogue concludes and official minutes/outcomes are available."
+    },
+    "Executive_magistrate_30Nov2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-12-06T12:15:31+00:00",
+      "event_cutoff": "2026-12-02",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "Cabinet Division notices/search",
+        "Government Press/gazette search",
+        "Supreme Court domain search",
+        "bdnews24",
+        "Prothom Alo",
+        "TIB",
+        "official Constitution and CrPC"
+      ],
+      "missing": "Authenticated signed notification, High Court written order, government affidavit, appeal/modification and any use records.",
+      "release_impact": "Interim process explainer only; no final-illegality or actual-use claim.",
+      "next_trigger": "Court listing/appeal/written order, Cabinet publication, or publication-day refresh."
+    },
+    "CHT_KNF_Hatichhara_3Dec2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-12-06T12:15:31+00:00",
+      "event_cutoff": "2026-12-06",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "ISPR/BGB domain search",
+        "The Daily Star attributed statements",
+        "BSS",
+        "Prothom Alo",
+        "mortuary reporting",
+        "current rescue/negotiation coverage"
+      ],
+      "missing": "Full official releases, FIR/inquest/autopsy/ballistics, independent eyewitness record, current independently verified proof-of-life and evidence behind foreign-support allegations.",
+      "release_impact": "Timestamped verified timeline and preliminary KNF attribution only; no wider actor claim or operational detail.",
+      "next_trigger": "Same-hour captive-status check, rescue/release/casualty update, official investigation or forensic publication."
+    },
+    "Measles_6Dec2026": {
+      "status": "PARTIAL",
+      "checked_at": "2026-12-06T12:15:31+00:00",
+      "event_cutoff": "2026-12-06",
+      "complete_stream_cutoff": null,
+      "attempted_routes": [
+        "DGHS bulletin page",
+        "DGHS public JSON APIs",
+        "DGHS press releases and guideline",
+        "BSS",
+        "TBS",
+        "WHO regional bulletin"
+      ],
+      "missing": "Final independent EPI review/action plan, NITAG recommendation, signed age-expansion/pre-pregnancy protocol, denominator/duplicate/cold-chain/workforce audit and cause-specific death review.",
+      "release_impact": "Keep confirmed and suspected/measles-like categories separate; no individual medical advice.",
+      "next_trigger": "Publication-day bulletin refresh, NITAG/protocol, independent review or material data revision."
     }
   },
-  "deduplication": "New underlying events: 19 Nov ICJ merits judgment and BB eligibility directive. Measles is a material 22 Nov update to the continuing 2026 outbreak. RMG is an update to the existing wage-board event but the 23 Nov outcome was NOT_YET_DUE. July caretaker ruling was rejected as stale; Rooppur/admissions/social-media candidates were logged but not selected.",
+  "deduplication": "Selected one new legal/institutional event (30 Nov notification plus 2 Dec stay), one new 3 Dec CHT attack/captivity event, and one material update to the existing measles file (6 Dec totals plus reported age-band policy rethink). EC dialogue remained in progress; competitor latest ID was unchanged.",
   "artifacts": {
     "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-editorial-dossier.md",
     "script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-three-script-proposals.md",
@@ -433,15 +646,15 @@
     "reviewed_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/three-script-proposals-reviewed.md",
     "repair_evidence": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/evidence-recovery.md",
     "competitor_content_analysis": "/opt/data/obsidian-vault/DeshChinta/research/2026-10-27-repair/competitor/competitor-recovery.md",
-    "current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
-    "current_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
-    "current_review": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/gpt-5.6-sol-review.md",
-    "current_review_provenance": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/review-provenance.json",
-    "current_acceptance_checklist": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/acceptance-checklist.md",
-    "current_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/citation-ledger.json",
-    "current_evidence_dir": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/evidence",
-    "current_competitor_metadata": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/channel-metadata.json",
-    "current_competitor_content": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/competitor/retrieval-log.md"
+    "current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/editorial-dossier-reviewed.md",
+    "current_script_treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/script-treatments-reviewed.md",
+    "current_review": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/gpt-5.6-sol-review.md",
+    "current_review_provenance": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/review-provenance.json",
+    "current_acceptance_checklist": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/acceptance-checklist.md",
+    "current_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/citation-ledger.json",
+    "current_evidence_dir": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/evidence",
+    "current_competitor_metadata": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/competitor/channel-metadata.json",
+    "current_competitor_content": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/competitor/retrieval-log.md"
   },
   "evaluation": {
     "requested": "GPT-5.6 sol",
@@ -465,17 +678,17 @@
     "requested": "gpt-5.6-sol",
     "actual_model_verified": "gpt-5.6-sol",
     "provider": "openai-codex",
-    "session_id": "20261122_121331_ee9eb9",
+    "session_id": "20261206_121255_f29412",
     "exit_code": 0,
     "api_call_count": 1,
     "tool_call_count": 0,
     "billing_mode": "subscription_included",
     "estimated_cost_usd": 0.0,
-    "review_artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/gpt-5.6-sol-review.md",
-    "reviewed_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
-    "reviewed_revision": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
-    "reviewed_at": "2026-11-22T12:15:46+00:00",
-    "scope": "Independent desk review of supplied documents; no fresh source authentication or qualified legal/public-health review"
+    "review_artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/gpt-5.6-sol-review.md",
+    "reviewed_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/editorial-dossier-reviewed.md",
+    "reviewed_revision": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/script-treatments-reviewed.md",
+    "reviewed_at": "2026-12-06T12:15:31+00:00",
+    "scope": "Independent desk review of supplied documents; no fresh source authentication or qualified legal/medical review"
   },
   "repair_status": {
     "updated_at": "2026-10-27T17:41:58.440759+00:00",
@@ -566,11 +779,11 @@
       "dossier_verify_exit": 0,
       "treatments_verify_exit": 0,
       "evidence_gate": true,
-      "cited_sources_with_quotes": 14
+      "cited_sources_with_quotes": 18
     },
     "requested_evaluation": {
       "status": "COMPLETE",
-      "session_id": "20261122_121331_ee9eb9",
+      "session_id": "20261206_121255_f29412",
       "verified_model": "gpt-5.6-sol",
       "exit_code": 0
     },
@@ -578,35 +791,48 @@
       "status": "COMPLETE",
       "unique_entries": 30,
       "coverage": "initial tab only",
-      "new_entries": 1
+      "new_entries": 0
+    },
+    "competitor_full_channel": {
+      "status": "PARTIAL",
+      "missing": "continuation-page coverage"
     },
     "competitor_content": {
-      "status": "PARTIAL",
-      "new_content_retrieved": true,
-      "videos_with_substantial_watch_transcript": 1,
-      "remaining": "caption authorship/audio completeness and exact 17/18 Nov date unresolved"
+      "status": "NOT_YET_DUE",
+      "new_content_retrieved": false,
+      "reason": "No new video ID; prior latest-video content analysis remains current."
     },
     "ten_total_selected_reels": {
       "status": "COMPLETE",
       "total": 10,
       "distribution": {
-        "icj": 4,
-        "measles": 3,
-        "banking": 3
+        "magistracy": 4,
+        "cht": 3,
+        "measles": 3
       }
     },
     "storage_verification": {
       "status": "COMPLETE",
-      "artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/acceptance-checklist.md"
+      "artifact": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/acceptance-checklist.md"
     },
     "final_release_review": {
       "status": "REQUIRES_HUMAN_REVIEW",
-      "missing": "same-day updates, legal/public-health review, source responses, rights/consent and timed narration"
+      "missing": "same-day status refreshes, qualified legal/conflict/medical review, responses, rights clearance and timed narration"
     },
-    "banking_treatment": {
-      "status": "BLOCKED_ACCESS",
-      "missing": "readable current and base circulars",
-      "release_impact": "HOLD"
+    "magistracy_originals": {
+      "status": "PARTIAL",
+      "missing": "authenticated notification and written High Court order",
+      "release_impact": "interim process framing only"
+    },
+    "cht_forensics_and_captive_status": {
+      "status": "PARTIAL",
+      "missing": "full forensic/incident records and current independent status",
+      "release_impact": "preliminary attributed timeline only"
+    },
+    "measles_policy_and_audit": {
+      "status": "PARTIAL",
+      "missing": "signed protocol, NITAG recommendation and independent audit",
+      "release_impact": "classification/accountability framing only"
     }
   },
   "run_history": [
@@ -645,6 +871,30 @@
       "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/editorial-dossier-reviewed.md",
       "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-22/script-treatments-reviewed.md",
       "review_session": "20261122_121331_ee9eb9"
+    },
+    {
+      "completed_at": "2026-11-29T12:16:48+00:00",
+      "status": "complete_with_external_evidence_gaps",
+      "topics": [
+        "bd-2026-11-23-cyber-protection-amendment-rights-warning",
+        "bd-2026-11-01-rmg-wage-board-formed",
+        "bd-2026-11-25-ustr-section301-bangladesh-proposed-18"
+      ],
+      "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-29/editorial-dossier-reviewed.md",
+      "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-11-29/script-treatments-reviewed.md",
+      "review_session": "20261129_121336_401d42"
+    },
+    {
+      "completed_at": "2026-12-06T12:15:31+00:00",
+      "status": "complete_with_external_evidence_gaps",
+      "topics": [
+        "bd-2026-11-30-executive-magistrate-powers-hc-stay",
+        "bd-2026-12-03-knf-hatichhara-ambush-captives",
+        "bd-2026-11-22-measles-outbreak-dghs-toll-1352"
+      ],
+      "dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/editorial-dossier-reviewed.md",
+      "treatments": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-06/script-treatments-reviewed.md",
+      "review_session": "20261206_121255_f29412"
     }
   ]
 }

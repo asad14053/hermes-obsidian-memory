@@ -2,7 +2,7 @@
 type: decisions
 project: "AIVC"
 status: planning
-last_updated: 2026-11-21
+last_updated: 2026-12-05
 confidence: medium
 ---
 
@@ -17,3 +17,15 @@ confidence: medium
 - ✅ Do not relabel SCZ work as aging research; an NIA framing requires a selected aging/AD system and direct premise evidence.
 - ✅ Keep execution ordered as: aging/AD premise-and-access **COMMIT/NO-GO**, GeneBridge evidence freeze, then a bounded SCZ context-value pilot; do not expand architectures before these gates.
 - ✅ Require a strong simple/reliability-aware baseline, delta/effect-space metrics, support-distance reporting, and donor/target-family holdouts before treating graph or transformer complexity as useful.
+- ✅ Add donor/context-aware low-rank transfer and measured-single-plus-interaction-residual baselines before any complex perturbation architecture claim.
+- ✅ Treat spatial, regulatory, and process-level graph edges as uncertain hypotheses; require null graphs and held-out intervention or orthogonal validation before causal or mechanistic language.
+- ✅ Preserve multimodal discordance and separate composition from within-cell-type state; audit depth/count shortcuts and rare-state representation before scaling foundation-model inputs.
+
+## December 2026 literature-derived controls
+
+- ✅ Calibrate sampling effects, including cells-per-perturbation, before comparing perturbation models; keep heterogeneity/abundance separate from calibrated effect magnitude.
+- ✅ Treat perturbation outcomes as population/set-level observations rather than fictitious paired cells; require set/distribution metrics alongside effect direction and magnitude.
+- ✅ Compare gene, program, and hierarchical tokenizers under matched budgets and donor/target holdouts; program-token evidence remains author-reported and mostly K562-based.
+- ✅ Add functional endpoints beyond RNA when data and validation access exist; T-cell functional-prediction results do not establish neural/SCZ transfer.
+- ✅ Use state-specific, soft graph priors that can combine sequence, RNA–ATAC, and perturbational evidence; no causal or mechanistic claim without intervention or orthogonal validation.
+- ✅ Require compact/simple transfer and measured-single-plus-residual baselines, plus direct CARD-style flow comparison, before architecture expansion.

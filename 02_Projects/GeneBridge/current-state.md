@@ -2,7 +2,7 @@
 type: project-state
 project: "GeneBridge"
 status: active
-last_updated: 2026-11-21
+last_updated: 2026-11-28
 confidence: high
 ---
 
@@ -13,6 +13,7 @@ confidence: high
 - The weekly AIVC/GeneBridge strategy identifies GeneBridge as the nearest publication and preliminary-data route, but the all-fold evidence package is not frozen and no new verified benchmark result was documented.
 - Historical DE counts, method ranking/ENVI lead, donor inventory, prediction paths, fold manifests, and current outputs remain **⚠️ VERIFY** until recovered from canonical files and checksummed.
 - The next durable gate is a measured-versus-imputed SCZ diagnosis-effect benchmark on identical donor × layer units, with donor bootstrap and diagnosis-level null calibration; reconstruction quality alone is insufficient for disease-effect claims.
+- Through November 27, no verified all-fold package, current method/version table, or new benchmark result was documented. Historical counts, ranking, paths, and outputs remain **⚠️ VERIFY**; the evidence-freeze gate is still open.
 
 ## Xenium cohort
 

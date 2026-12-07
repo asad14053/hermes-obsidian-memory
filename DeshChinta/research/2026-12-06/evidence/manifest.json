@@ -1,0 +1,185 @@
+{
+  "run": "2026-12-06",
+  "generated_at": "2026-12-06T12:15:31Z",
+  "provenance": "Live retrievals and deterministic parser/API captures; files with source headers map to registered URLs. Technical scripts/chunks are retained for reproducibility.",
+  "files": [
+    {
+      "file": "01-tib-executive-magistrates.md",
+      "bytes": 3669,
+      "source": "https://www.ti-bangladesh.org/en/articles/press-release/7590"
+    },
+    {
+      "file": "02-bdnews-hc-stay.md",
+      "bytes": 2975,
+      "source": "https://bdnews24.com/bangladesh/7d455ka197"
+    },
+    {
+      "file": "03-constitution-art22.md",
+      "bytes": 859,
+      "source": "http://bdlaws.minlaw.gov.bd/act-367/section-24570.html"
+    },
+    {
+      "file": "04-constitution-art116a.md",
+      "bytes": 905,
+      "source": "http://bdlaws.minlaw.gov.bd/act-367/section-24674.html"
+    },
+    {
+      "file": "05-crpc-190.md",
+      "bytes": 3858,
+      "source": "https://bdlaws.minlaw.gov.bd/act-75/section-21014.html?lang=en"
+    },
+    {
+      "file": "06-crpc-11.md",
+      "bytes": 2281,
+      "source": "https://bdlaws.minlaw.gov.bd/act-print-75/section-print-14301.html"
+    },
+    {
+      "file": "07-dailystar-bgb-chief.md",
+      "bytes": 3282,
+      "source": "https://thedailystar.net/news/news/bandarban-attack-was-planned-killing-bgb-chief-4352746"
+    },
+    {
+      "file": "08-prothom-knf-autopsy.md",
+      "bytes": 3490,
+      "source": "https://en.prothomalo.com/bangladesh/e7w2pzvmf0"
+    },
+    {
+      "file": "09-dailystar-hostages.md",
+      "bytes": 3666,
+      "source": "https://thedailystar.net/news/crime-justice/news/efforts-bring-back-the-3-taken-knf-4353781"
+    },
+    {
+      "file": "10-bss-defence-adviser.md",
+      "bytes": 2594,
+      "source": "https://www.bssnews.net/news/453562"
+    },
+    {
+      "file": "11-dghs-cumulative.json",
+      "bytes": 2107
+    },
+    {
+      "file": "11-dghs-daily.json",
+      "bytes": 1974
+    },
+    {
+      "file": "11-dghs-district.json",
+      "bytes": 1974
+    },
+    {
+      "file": "11-dghs-measles-bulletin.html",
+      "bytes": 23250
+    },
+    {
+      "file": "11-dghs-measles-bulletin.md",
+      "bytes": 823,
+      "source": "https://measles.dghs.gov.bd/bulletin"
+    },
+    {
+      "file": "11-dghs-temporal.json",
+      "bytes": 93582
+    },
+    {
+      "file": "12-tbs-measles-policy.md",
+      "bytes": 8620,
+      "source": "https://www.tbsnews.net/bangladesh/health/govt-eyes-pre-pregnancy-measles-vaccination-deaths-cross-1400-1621621"
+    },
+    {
+      "file": "13-who-epi-bulletin.md",
+      "bytes": 1770,
+      "source": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content"
+    },
+    {
+      "file": "14-dghs-measles-guideline.md",
+      "bytes": 13015,
+      "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/7/daee306a-6e29-43c2-9e7e-d605a3995d9e.pdf"
+    },
+    {
+      "file": "15-youtube-channel.md",
+      "bytes": 2938,
+      "source": "https://www.youtube.com/@EnayetChowdhuryOfficial/videos"
+    },
+    {
+      "file": "16-bss-measles-current.md",
+      "bytes": 2497,
+      "source": "https://www.bssnews.net/news/453861"
+    },
+    {
+      "file": "17-dailystar-ispr-initial.md",
+      "bytes": 1037,
+      "source": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/army-member-killed-gunfight-knf-bandarban-ispr-4339621"
+    },
+    {
+      "file": "19-dailystar-cht-accord.md",
+      "bytes": 15416,
+      "source": "https://www.thedailystar.net/news/bangladesh/news/cht-peace-accord-two-thirds-provisions-not-fully-implemented-4338116"
+    },
+    {
+      "file": "dghs-chunk-00.js",
+      "bytes": 31932
+    },
+    {
+      "file": "dghs-chunk-01.js",
+      "bytes": 227425
+    },
+    {
+      "file": "dghs-chunk-02.js",
+      "bytes": 136911
+    },
+    {
+      "file": "dghs-chunk-03.js",
+      "bytes": 44022
+    },
+    {
+      "file": "dghs-chunk-04.js",
+      "bytes": 10614
+    },
+    {
+      "file": "dghs-chunk-05.js",
+      "bytes": 50459
+    },
+    {
+      "file": "dghs-chunk-06.js",
+      "bytes": 54763
+    },
+    {
+      "file": "dghs-chunk-07.js",
+      "bytes": 81613
+    },
+    {
+      "file": "dghs-chunk-08.js",
+      "bytes": 32992
+    },
+    {
+      "file": "dghs-chunk-09.js",
+      "bytes": 119833
+    },
+    {
+      "file": "dghs-chunk-10.js",
+      "bytes": 40297
+    },
+    {
+      "file": "dghs-chunk-11.js",
+      "bytes": 112594
+    },
+    {
+      "file": "dghs-chunk-12.js",
+      "bytes": 5598
+    },
+    {
+      "file": "fetch_dghs_api.py",
+      "bytes": 1110
+    },
+    {
+      "file": "fetch_dghs_bulletin.py",
+      "bytes": 781
+    },
+    {
+      "file": "inspect_dghs_chunks.py",
+      "bytes": 1027
+    },
+    {
+      "file": "scan_dghs_chunks.py",
+      "bytes": 582
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 type: project-overview
 project: "ReelFactory"
 status: active
-last_updated: 2026-11-22
+last_updated: 2026-12-06
 confidence: high
 ---
 
@@ -46,9 +46,17 @@ Build a local-first automated reel/photo-card factory on Windows using local/ope
 
 ## Current production candidate
 
-- **[[02_Projects/ReelFactory/production-candidates/2026-11-22-riemann-proof-certified-before-understood|Riemann proof certified, এখন মানুষকে বুঝতে হবে কেন]]** — `source-backed-outline-not-script-locked`; Lean and Mathlib communities now certify the formal statement and proof, but the MIT verification record is live, two long-running checks were still open at the 04:35 UTC capture, and readable explanation, broader mathematical acceptance and Clay conditions remain separate. Refresh every checker result, lock the artifact and scope, obtain specialist review, clear rights and time the Bangla narration before script lock. **⚠️ VERIFY** all live proof-status details.
+- **[[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|হামের হিসাব ১,৪২২: ১০৭ confirmed, ১,৩১৫ suspected]]** — `source-backed-outline-not-script-locked`; the 6 December update separates the combined death total, tests the reported 121% coverage problem, and keeps wider vaccination as a reported plan until an approved protocol is recovered. Refresh DGHS data, obtain the policy record and specialist review, audit the denominator claim, clear rights, check actual uploads, and time the Bangla narration before script lock.
 
 ## Research backlog
+
+- [[02_Projects/ReelFactory/production-candidates/2026-12-05-ai-cryptography-migration|AI কি encryption ভেঙেছে? সরকার যা বলেছে, যা বলেনি]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the newer measles accountability update, not marked produced. Refresh agency/NIST records, obtain independent cryptography review, verify vendor actions, clear rights, check actual uploads, and time the narration.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-29-us-tariff-proposal-clock|১৮% tariff কি আজ থেকেই? বাংলাদেশের সামনে ৫ ধাপের ঘড়ি]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the newer AI-cryptography migration story, not marked produced. Refresh the dockets and final-action status, verify product-level arithmetic, separate legal responsibility from economic burden, obtain trade-law/economics review, clear rights, check uploads and time the narration.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-28-nvidia-who-controls-the-company|Jensen ১১ দিনে ফিরলেন। NVIDIA আসলে কে চালায়?]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the newer Bangladesh tariff-clock story, not marked produced. Investigation, committee, Chief Compliance Officer, government-input, governance/legal, rights, upload and timing checks remain open.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-11-22-riemann-proof-certified-before-understood|Riemann proof certified, এখন মানুষকে বুঝতে হবে কেন]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the newer NVIDIA governance story, not marked produced. Live proof-check status, artifact identity, specialist review, rights and timed narration remain open.
 
 - [[02_Projects/ReelFactory/production-candidates/2026-11-21-claude-riemann-proof-before-understanding|Claude, Riemann hypothesis এবং মানুষ বোঝার আগেই যাচাই হওয়া প্রমাণ]] — retained unproduced as the pre-certification brief; superseded editorially by the 22 November community-certification update, not marked produced.
 
@@ -62,7 +70,7 @@ Build a local-first automated reel/photo-card factory on Windows using local/ope
 
 - [[02_Projects/ReelFactory/production-candidates/2026-11-01-business-visa-to-battlefield|Business visa থেকে যুদ্ধক্ষেত্র: বাংলাদেশিদের নিয়ে জাতিসংঘ কী পেয়েছে?]] — `source-backed-outline-not-script-locked`; strong UN evidence supports the 29-country finding, Bangladesh's inclusion and the business-visa detail. A complete Bangladesh case or casualty total, investigation files, current responses, legal review, rights, upload checks and timed narration remain open.
 
-- [[02_Projects/ReelFactory/production-candidates/2026-10-31-measles-missed-children|হামের টিকা অভিযান হলো—তবু কোন শিশুরা বাদ পড়ল?]] — `source-backed-outline-not-script-locked`; October 31 combined total must remain split into 105 laboratory-confirmed and 1,147 suspected deaths. Current DGHS bulletin, denominator audit, district data, public-health review, rights, upload checks and timed narration remain open. No vaccine-failure claim is supported.
+- [[02_Projects/ReelFactory/production-candidates/2026-10-31-measles-missed-children|হামের টিকা অভিযান হলো—তবু কোন শিশুরা বাদ পড়ল?]] — retained as the earlier topic version and superseded editorially by the [[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|6 December data and policy update]], not marked produced.
 
 - [[02_Projects/ReelFactory/production-candidates/2026-10-25-shipbreaking-clearance-versus-safety|জাহাজভাঙা: লাল থেকে কমলা হলে কী বদলাবে?]] — `source-backed-outline-not-script-locked`; current committee decision is Prothom Alo-attributed. Signed minutes, authoritative rules/amendment, legal and technical review, rights, upload checks and timed narration remain open. No effective legal change or safety outcome established.
 

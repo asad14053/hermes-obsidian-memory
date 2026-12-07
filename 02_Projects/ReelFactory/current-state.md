@@ -2,18 +2,18 @@
 type: project-state
 project: "ReelFactory"
 status: active
-last_updated: 2026-11-21
+last_updated: 2026-12-05
 confidence: high
 ---
 
 # Reel Factory — Current State
 
-## Current production status — November 21, 2026
+## Current production status — December 5, 2026
 
-- The active candidate is the Bangla explainer on the Claude-assisted Riemann hypothesis proof claim: formal machine verification has advanced much further than human-readable explanation or community acceptance. It is a source-backed outline, not script-locked, assigned, published, or evidence that the theorem has been formally accepted.
-- Before script lock, recapture Andrew Sutherland's live verification log; lock archive checksums and the GRH scope; obtain formal-methods or number-theory review; preserve `claimed proof` language; clear rights and time the narration.
-- The RMG wage proposal explainer remains unproduced research backlog and still requires a post-16 November status refresh.
-- Recent editorial reviews establish a reusable release rule: attributed reporting is not an independent finding, and legal, technical and rights review remains required for high-risk or technically difficult claims.
+- The active candidate is the Bangla AI-cryptography warning and migration explainer. US agencies confirm undisclosed AI-company findings affecting some cryptography in use, while assessing no immediate and widespread threat. It is a source-backed outline, not proof that RSA, TLS, banking, messaging or the internet has been broken, and not a script lock, assignment or publication.
+- Before script lock, refresh ONCD/NSA/CISA and NIST records; keep the undisclosed warning separate from public Anthropic research; obtain independent cryptography review; verify vendor actions, clear rights, check actual channel uploads and time the narration.
+- The 29 November Bangladesh-US tariff-clock explainer remains unproduced research backlog and is not marked published.
+- The standing release rule remains: published evidence, undisclosed claims and editorial inference must stay separate; a migration recommendation is not proof of a practical exploit.
 
 ## Historical local stack
 

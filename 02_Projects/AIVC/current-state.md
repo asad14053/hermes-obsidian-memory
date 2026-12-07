@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-11-22
+last_updated: 2026-12-06
 confidence: medium
 ---
 
@@ -20,7 +20,33 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
-### Latest review context — November 22, 2026
+### Latest review context — December 6, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-12-06-NIA-K99-study-section-review|December 6 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 5. No relevant source note was modified after the December 5 review cutoff, and no new applicant-generated result, aging/AD COMMIT/NO-GO, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
+- The December 5 competitive-erosion judgment stands, but no newer literature or funding output was supplied for this run, so another deterioration label is not justified.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — December 5, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-12-05-NIA-K99-study-section-review|December 5 NIA K99 review]] remains **Overall Impact 8/9** and is **GETTING WEAKER** relative to November 29. No new aging/AD COMMIT/NO-GO artifact, executed AIVC benchmark, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
+- The December 2–4 literature raises the minimum standard through sampling calibration, set-level response supervision, simple transfer/residual/flow baselines, matched-budget program-token tests, functional endpoints, and state-specific soft graph priors. These are author-reported competitive constraints, not applicant-generated results.
+- The December 4 NIA funding run again lacked web/filesystem tools. Current NOFO, eligibility, deadline, and NIA-priority status remain unverified; this is a coverage gap, not evidence of no change.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — November 29, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-29-NIA-K99-study-section-review|November 29 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to November 28. No new aging/AD COMMIT/NO-GO artifact, executed AIVC benchmark, frozen GeneBridge package, assay-access commitment, training plan, ownership agreement, or newer literature/funding evidence was found.
+- The November 28 competitive-erosion judgment remains; there is no additional evidence today to justify a further deterioration label.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — November 28, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-11-28-NIA-K99-study-section-review|November 28 NIA K99 review]] remains **Overall Impact 8/9** but changes the comparison status to **GETTING WEAKER** relative to November 22. No new aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, assay-access commitment, training plan, or ownership agreement was found.
+- November 23–27 literature raises the comparator and audit standard through BiPert/GAIN-style simple baselines, count/value shortcut tests, multimodal-discordance handling, composition-versus-state separation, representation audits, and stricter graph nulls. These are author-reported literature findings, not applicant-generated results.
+- The November 27 funding-radar run could not access web or filesystem tools. Current NOFO, eligibility, deadline, and NIA-priority status therefore remain unverified; no-opportunity reporting from that run would be invalid.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — November 22, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-11-22-NIA-K99-study-section-review|November 22 NIA K99 review]] remains **Overall Impact 8/9 — STAGNANT** relative to November 21. No new aging/AD premise-and-access decision, executed AIVC benchmark, frozen GeneBridge evidence package, assay-access commitment, training plan, or ownership agreement was found.
 - The latest literature radar remains November 20, and the recovered November 20 funding-radar final output was `[SILENT]`; neither supplies applicant-generated evidence or verified policy changes. The November 21 competitive-erosion judgment remains, but no new evidence justifies further deterioration today.
@@ -43,6 +69,14 @@ confidence: medium
 - The November 16–20 radar adds author-reported, unreviewed preprints but no executed AIVC result or approved scope change. Durable design constraints are: include a strong simple-model control (OCCAM-style MLP or additive/residual baseline), evaluate delta/effect space and support distance rather than global reconstruction alone, calibrate reliability before interaction modeling, and treat inferred spatial/causal edges as hypotheses requiring intervention or held-out validation.
 - The 22q11.2 schizophrenia mitophagy study is a potentially useful disease-focused validation axis—lysosomal acidity → mitophagy → mitochondrial biogenesis with partial rescue in donor-derived NGN2 neurons—but it is not an AIVC result and does not establish generalization to idiopathic SCZ, multicellular cortex, or in-vivo rescue.
 - The current execution order remains: issue the aging/AD premise-and-access **COMMIT/NO-GO**, freeze the GeneBridge evidence package, then run a bounded SCZ context-value pilot. Stop architecture expansion until these gates produce evidence.
+
+### Latest literature context — November 23–27, 2026
+
+- The new radar does not establish an AIVC result or approve a scope change. It raises the minimum benchmark: include BiPert-style donor/context-aware low-rank transfer and GAIN-style measured-single-plus-interaction-residual baselines before complex graph or transformer claims.
+- Treat spatial/causal graph edges as uncertain, assumption-dependent hypotheses. SpaDAG, CASPER, and process-level networks do not convert observational structure into intervention evidence; require distance/degree/spatial-gradient nulls and held-out intervention or orthogonal validation.
+- Preserve RNA–ATAC discordance rather than forcing a single shared latent; separate spatial composition from within-cell-type state; and audit whether representations encode measured response programs, including rare states.
+- Count/value encoding, depth, detection, and gene identity require nuisance-matched controls before interpreting high-dimensional embeddings as biological signal. These are author-reported preprint findings and design constraints, not reproduced AIVC results.
+- Execution order remains: aging/AD premise-and-access COMMIT/NO-GO, GeneBridge evidence freeze, then a bounded SCZ measured-target context pilot. Stop architecture expansion until these gates produce evidence.
 
 ### Source update — September 23, 2026
 
@@ -137,3 +171,12 @@ confidence: medium
 - The October 5 weekly strategy sharpened deliverables but did not add completed evidence. A full-rank design is necessary for algebraic estimability but does not establish causal identification, adequate overlap, or freedom from hidden confounding.
 - The next decision remains a bounded aging/AD premise-and-access audit ending in **commit/no-go**. If no eligible system exists, document the minimum collaborator-generated pilot rather than relabeling SCZ data.
 - ? UNCERTAIN The canonical goal remains SCZ-centered, while an aging/AD branch is being evaluated for NIA fit. No permanent disease-focus change has been approved.
+
+## Current curation — December 5, 2026
+
+- The December 2–4 literature radars add no executed AIVC result, access decision, or approved scope change. They are author-reported and mostly unreviewed; the project remains in learning/design phase.
+- Sampling calibration should precede perturbation-model comparisons because cells-per-perturbation can distort effect magnitudes. Preserve a separate heterogeneity/abundance output so calibration does not erase biological selection.
+- Treat population/set-level response supervision as a requirement; compare against simple transfer, low-rank, measured-single-plus-residual, and flow-style baselines before complex graph/transformer claims.
+- Program-token and functional-endpoint directions are promising but unvalidated for human DLPFC/SCZ. ? UNCERTAIN transfer from K562/T-cell evidence to the canonical program.
+- State-specific sequence, RNA–ATAC, and perturbational graph priors remain soft hypotheses. Require intervention or orthogonal validation before causal or mechanistic language.
+- Execution order is unchanged: aging/AD premise-and-access **COMMIT/NO-GO**, GeneBridge evidence freeze, then a bounded SCZ measured-target context pilot; stop architecture expansion until these gates produce evidence.

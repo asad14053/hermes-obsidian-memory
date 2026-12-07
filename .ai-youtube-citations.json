@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "OpenAI and Anthropic: recent advances in cryptography",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "title": "CISA/NSA/ONCD joint statement on cryptographic capabilities",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "title": "TechCrunch: OpenAI and Anthropic cryptography vulnerabilities",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "OpenAI: Bringing dots to more people in ChatGPT",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "title": "The Verge: OpenAI Dots expands to Plus",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "OpenAI’s Dots AI agents will be available on ChatGPT’s $20-per-month Plus tier beginning today, the company announced.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "title": "NVIDIA open models for agents, robotics, and industry",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "NVIDIA Nemotron™ 4 Super will be the first to debut in the new Nemotron 4 open model family, coming in early 2027.",
+          "added": "2026-12-06"
+        },
+        {
+          "text": "Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.",
+          "added": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "title": "CNBC: Nvidia Nemotron 4 open models",
+      "accessed": "2026-12-06",
+      "quotes": [
+        {
+          "text": "Nvidia said Super will be the first to launch, in early 2027, and that it is accurate enough for coding and knowledge work.",
+          "added": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}
