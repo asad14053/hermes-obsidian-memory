@@ -7,7 +7,7 @@ language: bn
 source_cutoff: 2026-12-06T13:01:08Z
 viral_potential: 9/10
 credibility_risk: medium
-next_candidate: true
+next_candidate: false
 previous_candidate: 2026-12-05-ai-cryptography-migration
 supersedes_topic_version: 2026-10-31-measles-missed-children
 ---

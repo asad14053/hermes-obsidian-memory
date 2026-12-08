@@ -2,7 +2,7 @@
 type: project-overview
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 confidence: high
 ---
 
@@ -46,9 +46,11 @@ Build a local-first automated reel/photo-card factory on Windows using local/ope
 
 ## Current production candidate
 
-- **[[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|হামের হিসাব ১,৪২২: ১০৭ confirmed, ১,৩১৫ suspected]]** — `source-backed-outline-not-script-locked`; the 6 December update separates the combined death total, tests the reported 121% coverage problem, and keeps wider vaccination as a reported plan until an approved protocol is recovered. Refresh DGHS data, obtain the policy record and specialist review, audit the denominator claim, clear rights, check actual uploads, and time the Bangla narration before script lock.
+- **[[02_Projects/ReelFactory/production-candidates/2026-12-07-cht-verified-timeline|CHT হামলা: ৪ জন নিহত, ৩ জন আটক—কোন তথ্য নিশ্চিত?]]** — `source-backed-outline-not-script-locked`; the 7 December brief reconstructs the Hatichhara Para attack through a source-labelled timeline and separates confirmed events, BGB's preliminary KNF attribution, and wider unsupported claims. Refresh the three people's status in the same hour, recover original official and case records, obtain conflict-sensitive/legal review, clear every visual, check uploads, and time the Bangla narration before script lock.
 
 ## Research backlog
+
+- [[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|হামের হিসাব ১,৪২২: ১০৭ confirmed, ১,৩১৫ suspected]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the time-sensitive CHT status update, not marked produced. Refresh DGHS data, obtain the policy record and specialist review, audit the denominator claim, clear rights, check actual uploads, and time the Bangla narration.
 
 - [[02_Projects/ReelFactory/production-candidates/2026-12-05-ai-cryptography-migration|AI কি encryption ভেঙেছে? সরকার যা বলেছে, যা বলেনি]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the newer measles accountability update, not marked produced. Refresh agency/NIST records, obtain independent cryptography review, verify vendor actions, clear rights, check actual uploads, and time the narration.
 

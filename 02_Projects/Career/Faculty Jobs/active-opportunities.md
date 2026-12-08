@@ -2,13 +2,26 @@
 type: active-opportunities
 project: "Faculty Jobs"
 status: active
-last_updated: 2026-12-05
+last_updated: 2026-12-07
 confidence: medium
 ---
 
 # Faculty Jobs — Active Opportunities
 
-⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently November 30, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on November 30.
+⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 7, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 7.
+
+## Newly discovered — December 7
+
+Full assessments, official source links, evidence boundaries, and eligibility caveats: [[2026-12-07-faculty-job-intelligence]]. Scores are agent judgments; all are **STRONG POSSIBILITY**. ISB is conditional because its genuine institute-faculty search is not advertised as tenure-track.
+
+| Opportunity | Application target | Natural home / fit | Critical caveat / next action |
+|---|---|---|---|
+| [Baylor College of Medicine — Molecular & Human Genetics / Computational Genetics](https://www.nature.com/naturecareers/job/12866156/department-of-molecular-and-human-genetics-tenured-and-tenure-track-research-faculty-positions) | Rolling until filled; Nature board closes **Jan 26, 2027** | HIGH / 8.5/10 | Strongest new tenure-track home. Email application to `mhgfacultyrecruits@bcm.edu`; establish a candidate-owned method and genetics contribution beyond spatial-imputation benchmarking. |
+| [Penn — Informatics Assistant Professor, Interfolio 193737](https://apply.interfolio.com/193737) | **Nov 20, 2028, 11:59 p.m. ET** | HIGH / 8/10 | Exact biomedical-AI/multimodal-methods remit, but agentic/generative AI and clinical deployment are not demonstrated. Lead with GeneBridge and a transferable integration method. |
+| [CU Anschutz — Biomedical Informatics, 41057](https://cu.taleo.net/careersection/2/jobdetail.ftl?job=41057&lang=en) | Dec 1 preference passed; until finalists identified | HIGH / 8/10 | Confirm current late-cycle consideration and ECE under “related technical field.” Show reusable software, broad validation, and a credible clinical-collaboration path. |
+| [UMBC — Bioinformatics & Computational Biology, 495467](https://facultyjobs.umbc.edu/cwfac/en-us/job/495467/assistant-professor-in-bioinformatics-and-computational-biology) | Immediate rolling review; until filled | HIGH / 8/10 | Newly posted Dec 4. Targeted computational-biology home; audit independent funding/method evidence, teaching breadth, and relevant-field interpretation for ECE. [Application](https://apply.interfolio.com/198565). |
+| [Institute for Systems Biology — Computational Biology, ML & Digital Health](https://isbscience.bamboohr.com/careers/71) | No deadline stated | HIGH / 8.5/10 | Genuine Assistant/Associate/Full Professor institute search, but not labeled tenure-track and no university tenure home is promised. Confirm appointment security and advising structure before treating it as tenure-track-equivalent. |
+| [UMD College Park — Computational Neuroscience, JR105162](https://umd.wd1.myworkdayjobs.com/en-US/UMCP/job/Open-Rank---Assistant-Professor--Associate-Professor-in-Computational-Neuroscience_JR105162) | **Dec 31, 2026** best consideration; until filled | MEDIUM / 7.5/10 | Computational neurogenetics and dry-lab scope fit, but circuit/NeuroAI identity is a gap. Confirm sponsorship because current official text and an indexed rendering conflicted. |
 
 ## Curator check — December 5, 2026
 
@@ -149,6 +162,8 @@ Details, evidence levels and retrieved source links: [[2026-10-05-faculty-job-in
 
 ## Source reports
 
+- [[02_Projects/Career/Faculty Jobs/2026-12-07-faculty-job-intelligence]]
+- [[02_Projects/Career/Faculty Jobs/2026-11-30-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-11-05-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-10-26-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-10-22-faculty-job-intelligence]]

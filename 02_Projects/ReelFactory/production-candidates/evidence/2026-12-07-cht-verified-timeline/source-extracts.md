@@ -1,6 +1,6 @@
 # Source extracts: Hatichhara attack and reported captivity
 
-Source cutoff: 2026-12-07T09:18:29Z.
+Source cutoff: 2026-12-07T09:27:15Z.
 
 ## [1] bdnews24, updated 7 December
 
@@ -26,7 +26,7 @@ Source cutoff: 2026-12-07T09:18:29Z.
 
 > The BGB chief said three BGB members and one army personnel had been killed, while another BGB member and two chander gari drivers had been abducted.
 
-## [5] BSS, 7 December
+## [4] BSS, 7 December
 
 > "A team was formed on Sunday to facilitate the dialogue, and discussions with the group are ongoing," he said while replying to a question about the update of talks with KNF at Bangladesh Secretariat here.
 
@@ -34,7 +34,7 @@ Source cutoff: 2026-12-07T09:18:29Z.
 
 > The minister said, "We want the BGB soldier and the two civilians to be returned alive, safe and unharmed. We will make every possible effort to bring them back."
 
-## [6] The Daily Star citing ISPR, 4 December
+## [5] The Daily Star citing ISPR, 4 December
 
 > An army corporal was killed and four Border Guard Bangladesh (BGB) members and two civilians went missing following an exchange of fire between security forces and the Kuki-Chin National Front (KNF) in the Hatichhara Para border area of Bandarban yesterday.
 

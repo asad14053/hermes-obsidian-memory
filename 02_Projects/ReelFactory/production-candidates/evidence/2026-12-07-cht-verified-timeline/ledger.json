@@ -55,12 +55,6 @@
     },
     {
       "id": 4,
-      "url": "https://www.bssnews.net/news/453562",
-      "title": "Defence adviser visits Hatichhara attack site",
-      "accessed": "2026-12-07"
-    },
-    {
-      "id": 5,
       "url": "https://www.bssnews.net/news-flash/454142",
       "title": "Government continues dialogue with KNF for safe return",
       "accessed": "2026-12-07",
@@ -76,7 +70,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 5,
       "url": "https://thedailystar.net/news/bangladesh/armed-forces/news/army-member-killed-gunfight-knf-bandarban-ispr-4339621",
       "title": "Initial ISPR account of Hatichhara attack",
       "accessed": "2026-12-07",
@@ -86,30 +80,6 @@
           "added": "2026-12-07"
         }
       ]
-    },
-    {
-      "id": 7,
-      "url": "https://en.prothomalo.com/bangladesh/e7w2pzvmf0",
-      "title": "Mortuary reporting on three BGB members",
-      "accessed": "2026-12-07"
-    },
-    {
-      "id": 8,
-      "url": "https://www.thedailystar.net/news/crime-justice/news/efforts-bring-back-the-3-taken-knf-4353781",
-      "title": "Efforts to bring back three reported captives",
-      "accessed": "2026-12-07"
-    },
-    {
-      "id": 9,
-      "url": "https://www.thedailystar.net/news/bangladesh/news/cht-peace-accord-two-thirds-provisions-not-fully-implemented-4338116",
-      "title": "Disputed status of CHT Peace Accord implementation",
-      "accessed": "2026-12-07"
-    },
-    {
-      "id": 10,
-      "url": "https://www.bssnews.net/news-flash/454063",
-      "title": "Government and KNF begin talks; BGB statement",
-      "accessed": "2026-12-07"
     }
   ]
 }
