@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://measles.dghs.gov.bd/dashboard",
+      "title": "DGHS Measles Outbreak Monitoring Dashboard",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "0 facility reports",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.prothomalo.com/bangladesh/d147r1vrkv",
+      "title": "হামের উপসর্গে আরও ৭ জনের মৃত্যু, মোট মৃত্যু ১,৪৩২",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও সাতজনের মৃত্যু হয়েছে।",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://bdnews24.com/health/xowcj9fj0b",
+      "title": "Bangladesh records seven more deaths with measles symptoms",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Bangladesh has recorded seven more deaths with measles symptoms in the past 24-hour count, while reporting 1,162 new suspected and 106 confirmed infections nationwide.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://www.prothomalo.com/bangladesh/olinh8d97i",
+      "title": "হামে মৃত্যু ১৪০০ ছাড়িয়ে গেল, একের পর এক ভুলের খেসারত",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "গত ৯ নভেম্বর স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন ঢাকার এক অনুষ্ঠানে হামে শিশুমৃত্যুর দায় নিজের কাঁধে নেন।",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.prothomalo.com/business/economics/6ibp3wgtb2",
+      "title": "ইউনিয়ন থেকে উপজেলা, স্বাস্থ্য অবকাঠামোয় ৫৮ হাজার কোটি টাকার প্রকল্প",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "দেশের ইউনিয়ন ও উপজেলা পর্যায়ের স্বাস্থ্যসেবার অবকাঠামো উন্নয়নে ৫৮ হাজার ৩০৮ কোটি টাকা ব্যয় করবে সরকার।",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://thefinancialexpress.com.bd/bangladesh/ecnec-approves-eight-projects-worth-tk-72745-billion",
+      "title": "ECNEC approves eight projects worth Tk 727.45 billion",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "The Executive Committee of the National Economic Council (ECNEC) on Tuesday approved eight development projects involving a total estimated cost of Tk 727.45 billion, including three major health sector projects aimed at improving the country's healthcare services.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.tbsnews.net/bangladesh/air-force-detects-9-suspected-indian-uavs-trespassing-bangladeshs-airspace-ispr-1626306",
+      "title": "Air Force detects 9 suspected Indian UAVs: ISPR",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "The Bangladesh Air Force detected nine flying objects, suspected to be Indian unmanned aerial vehicles (UAVs), entering the country's airspace from the western and north-western directions on Monday (7 December).",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://www.prothomalo.com/bangladesh/q2rxcgeump",
+      "title": "ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "বাংলাদেশের আকাশসীমা লঙ্ঘন করে ভারতের ৯টি ড্রোন প্রবেশের ব্যাখ্যা চেয়ে আজ মঙ্গলবার ঢাকায় ভারতের ভারপ্রাপ্ত হাইকমিশনার পবন বাধেকে পররাষ্ট্র মন্ত্রণালয়ে তলব করা হয়েছে।",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://www.prothomalo.com/bangladesh/my0cgqu54g",
+      "title": "ড্রোন নয়, পরিযায়ী পাখি হতে পারে: ভারতের দাবি",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোনের অনুপ্রবেশের বিষয়টি অস্বীকার করেছে ভারত।",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://www.tbsnews.net/foreign-policy/india-denies-drone-flights-along-bangladesh-border-1627286",
+      "title": "India denies drone flights along Bangladesh border",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "India today (8 December) denied operating unmanned aerial vehicles (UAVs) along the Bangladesh-India border, saying neither the Indian Air Force nor the Indian Army had flown any drones in the area.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://piqmarkets.com/reuters/bangladesh-garment-workers-fired-or-suspended-after-wage-protests-2026-12-08-06-33-48",
+      "title": "Reuters: Bangladesh garment workers fired or suspended after wage protests",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Nearly 2,500 garment workers",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://bdnews24.com/bangladesh/1debi0cu0n",
+      "title": "Promise of better pay gives way to uncertainty as garment factories shed workers",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "A list obtained by bdnews24.com records 1,573 cases, including 547 in those two areas, with the rest in Gazipur.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906",
+      "title": "Labour leaders say 2,500 garment workers dismissed or suspended",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "The Industrial Police could not provide specific figures on the number of workers affected.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://www.thedailystar.net/news/news/93-workers-sacked-two-gazipur-garment-factories-following-wage-protests-4338346",
+      "title": "93 workers sacked from two Gazipur garment factories",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Two garment factories in Gazipur -- Moonlight Garments Limited and Ehsan Garments Limited -- have terminated 93 workers and displayed their names and photographs at the factory gates.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://sec.gov.bd/act-rules-and-regulations",
+      "title": "BSEC Act, Rules and Regulations / Orders index",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Order regarding unfreezing of BO accounts",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.tbsnews.net/economy/stocks/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr-1627326",
+      "title": "BSEC lifts freeze on 20 Beximco-linked BO accounts",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "The Bangladesh Securities and Exchange Commission (BSEC) has conditionally lifted trading restrictions on 20 beneficiary owner (BO) accounts linked to the Beximco Group, allowing transactions in share portfolios holding more than Tk200 crore in funds that had been stuck under the freeze.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.arthosuchak.com/archives/986090/%E0%A6%AC%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A6%95%E0%A7%8B-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A7%A8%E0%A7%A6-%E0%A6%AC",
+      "title": "বেক্সিমকো-সংশ্লিষ্ট ২০ বিও হিসাবে নিষেধাজ্ঞা শিথিল",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "url": "https://www.newagebd.net/post/stocks/320867/bsec-to-lift-trading-restrictions-on-some-frozen-bo-accounts",
+      "title": "BSEC to lift trading restrictions on some frozen BO accounts",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
