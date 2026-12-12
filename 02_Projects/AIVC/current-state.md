@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 confidence: medium
 ---
 
@@ -23,7 +23,8 @@ confidence: medium
 ### Latest review context — December 6, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-12-06-NIA-K99-study-section-review|December 6 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 5. No relevant source note was modified after the December 5 review cutoff, and no new applicant-generated result, aging/AD COMMIT/NO-GO, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
-- The December 5 competitive-erosion judgment stands, but no newer literature or funding output was supplied for this run, so another deterioration label is not justified.
+- The December 5 competitive-erosion judgment stands, but no newer literature or funding output was supplied for that review, so another deterioration label is not justified.
+- Later December 7–11 literature radars add design constraints only; they do not change the review score or constitute applicant-generated results.
 - The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
 
 ### Previous review context — December 5, 2026
@@ -180,3 +181,12 @@ confidence: medium
 - Program-token and functional-endpoint directions are promising but unvalidated for human DLPFC/SCZ. ? UNCERTAIN transfer from K562/T-cell evidence to the canonical program.
 - State-specific sequence, RNA–ATAC, and perturbational graph priors remain soft hypotheses. Require intervention or orthogonal validation before causal or mechanistic language.
 - Execution order is unchanged: aging/AD premise-and-access **COMMIT/NO-GO**, GeneBridge evidence freeze, then a bounded SCZ measured-target context pilot; stop architecture expansion until these gates produce evidence.
+
+## Literature-derived controls — December 11, 2026
+
+- [[02_Projects/AIVC/literature/2026-12-11-literature-radar|December 11 literature radar]] adds no applicant-generated result or schizophrenia-specific validation. Its findings remain author-reported and mostly preprint-based.
+- For unseen perturbations, semantic evidence should be an inspectable, field-level-audited prior upstream of the numerical predictor; isolate language models from labels, folds, and metrics, and ablate each evidence field. ? UNCERTAIN whether such priors transfer to SCZ compounds or risk genes.
+- Separate shared perturbation response from donor/cell-type/disease-specific residuals and evaluate both under donor × cell-type × perturbation holdouts; aggregate gains can hide failure on the context-specific effect that AIVC needs.
+- Keep donor/disease/cell-state context persistent through graph, spatial, perturbation, and multimodal interactions; compare against simple context modulation and late-fusion controls before using a graph transformer.
+- Require count-aware CAR/distance-only spatial baselines, blocked-region and donor holdouts, and calibrated uncertainty before attributing gains to morphology-aware graph edges; the latest paper's main gains came from spatial smoothing, not morphology alone.
+- Make abstention and measurement acquisition explicit: accept, add a replicate/donor, acquire an orthogonal functional or spatial assay, or abstain under shift. These are design requirements, not executed AIVC capabilities.

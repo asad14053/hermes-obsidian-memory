@@ -2,18 +2,18 @@
 type: project-state
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-05
+last_updated: 2026-12-12
 confidence: high
 ---
 
 # Reel Factory — Current State
 
-## Current production status — December 5, 2026
+## Current production status — latest ReelFactory record: December 7, 2026
 
-- The active candidate is the Bangla AI-cryptography warning and migration explainer. US agencies confirm undisclosed AI-company findings affecting some cryptography in use, while assessing no immediate and widespread threat. It is a source-backed outline, not proof that RSA, TLS, banking, messaging or the internet has been broken, and not a script lock, assignment or publication.
-- Before script lock, refresh ONCD/NSA/CISA and NIST records; keep the undisclosed warning separate from public Anthropic research; obtain independent cryptography review; verify vendor actions, clear rights, check actual channel uploads and time the narration.
-- The 29 November Bangladesh-US tariff-clock explainer remains unproduced research backlog and is not marked published.
-- The standing release rule remains: published evidence, undisclosed claims and editorial inference must stay separate; a migration recommendation is not proof of a practical exploit.
+- The active candidate in the ReelFactory queue is [[02_Projects/ReelFactory/production-candidates/2026-12-07-cht-verified-timeline|the CHT verified timeline]], stored as `source-backed-outline-not-script-locked`. It is a source-labelled outline, not a finished script, assignment, publication, or proof of final attribution.
+- Before script lock, refresh the status of the three reported captives in the same hour, recover original BGB/ISPR and case records, keep KNF as a preliminary finding unless stronger evidence appears, obtain conflict-sensitive/legal review, clear visuals, check uploads, and time the Bangla narration.
+- The measles classification/accountability brief remains unproduced research backlog and is not marked published. The AI-cryptography warning and migration explainer remains unproduced backlog, not the active candidate.
+- The standing release rule remains: published evidence, preliminary/undisclosed claims and editorial inference must stay separate; a migration recommendation is not proof of a practical exploit.
 
 ## Historical local stack
 

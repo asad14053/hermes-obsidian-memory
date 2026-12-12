@@ -1,7 +1,7 @@
 ---
 type: project-research-index
 project: DeshChinta
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # DeshChinta research
@@ -44,6 +44,13 @@ last_updated: 2026-12-06
 - Monitoring state: `DeshChinta/watch-state.json`.
 - Evidence and citation ledgers: `02_Projects/ReelFactory/research/2026-10-27-deshchinta/`.
 - Related production project: [[02_Projects/ReelFactory/overview]]. The existing production queue was not changed.
+
+## Durable editorial controls from the 6 December review
+
+- Keep confirmed events, official preliminary attribution, disputed legal characterization, allegations and unknowns on separate evidence levels.
+- Use `reported captive/abducted` with a timestamp when custody status or coercive-demand evidence is incomplete; do not use `hostage` as an unqualified fact.
+- Keep confirmed and suspected/measles-like deaths separate in titles, scripts and graphics; no individual medical or vaccination advice without qualified review.
+- Treatments remain editorial proposals, not timed scripts or publication clearance. Same-day status refresh, qualified legal/medical/conflict review, rights checks and upload verification remain mandatory.
 
 ## Verification record
 

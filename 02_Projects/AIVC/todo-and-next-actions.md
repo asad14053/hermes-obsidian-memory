@@ -2,7 +2,7 @@
 type: todo
 project: "AIVC"
 status: active
-last_updated: 2026-12-05
+last_updated: 2026-12-12
 confidence: medium
 ---
 
@@ -48,3 +48,8 @@ confidence: medium
 - TODO Define a functional-endpoint expansion path—electrophysiology, morphology, viability, synapse or composition measures—only where data access and independent validation are feasible.
 - TODO Add RELAY/BiPert-style transfer, GAIN-style measured-single-plus-interaction residual, and CARD-style flow baselines before claiming graph/transformer value.
 - TODO Combine sequence-to-function priors with state-specific RNA–ATAC and perturbational evidence only as soft graph inputs; require held-out intervention or orthogonal checks.
+- TODO Define an auditable evidence-capsule schema for target/pathway/cell-state/BBB/genetic-support fields, uncertainty, provenance, and field-level ablations; keep all language-model processing upstream of labels, folds, and metrics.
+- TODO Split future perturbation outputs into shared-response and context-specific residual heads; prespecify donor × cell-type × perturbation holdouts and report both components separately.
+- TODO Compare persistent donor/disease/cell-state conditioning against simple affine modulation and late-fusion controls under double-OOD splits before adding context-conditioned graph interactions.
+- TODO Add a count-aware CAR or distance-only spatial baseline with blocked-region and donor holdouts, calibrated intervals, and a morphology-versus-distance ablation.
+- TODO Specify an operational accept/add-replicate/add-orthogonal-assay/abstain policy under treatment, donor, and experiment shift; do not force unsupported predictions.

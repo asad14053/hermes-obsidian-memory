@@ -2,7 +2,7 @@
 type: decisions
 project: "AIVC"
 status: planning
-last_updated: 2026-12-05
+last_updated: 2026-12-12
 confidence: medium
 ---
 
@@ -29,3 +29,8 @@ confidence: medium
 - ✅ Add functional endpoints beyond RNA when data and validation access exist; T-cell functional-prediction results do not establish neural/SCZ transfer.
 - ✅ Use state-specific, soft graph priors that can combine sequence, RNA–ATAC, and perturbational evidence; no causal or mechanistic claim without intervention or orthogonal validation.
 - ✅ Require compact/simple transfer and measured-single-plus-residual baselines, plus direct CARD-style flow comparison, before architecture expansion.
+- ✅ Keep semantic knowledge priors inspectable and upstream of numerical prediction; isolate language models from outcomes and ablate evidence fields before claiming value.
+- ✅ Separate shared response from context-specific residuals and require donor × cell-type × perturbation holdouts for both components.
+- ✅ Keep donor/disease/cell-state context persistent through model branches; compare simple context modulation and late fusion before context-conditioned graph complexity.
+- ✅ Require count-aware CAR or distance-only spatial baselines, blocked-region/donor holdouts, and calibrated uncertainty before claiming morphology-aware graph value.
+- ✅ Treat abstention and measurement acquisition as explicit outputs alongside prediction; prediction outside supported conditions must not be forced.

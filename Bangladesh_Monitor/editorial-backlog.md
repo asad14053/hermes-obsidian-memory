@@ -2,7 +2,7 @@
 type: editorial-backlog
 project: "Bangladesh Ministry Monitor"
 status: active
-last_updated: 2026-12-05
+last_updated: 2026-12-12
 confidence: medium
 ---
 
@@ -50,6 +50,16 @@ This is a dated editorial snapshot, not publication clearance. Primary governmen
 - **⚠️ VERIFY border-fence claim:** reporting conflicts over whether a fence near pillar 2275/5-S was removed or remained in place after joint inspection. Obtain signed minutes, joint photographs, strip maps, coordinates, and survey records before sovereignty or encroachment claims.
 - **⚠️ VERIFY / CONFLICT Ganges letter count:** the December 4 signal said four letters, while cited reporting documented three communications and the December 1 snapshot referred to two. Preserve the count as unresolved until the letters or an official register is obtained; do not use “four letters” as a settled fact.
 
+
+## Dated current watch — December 10, 2026
+
+This is a dated editorial snapshot, not publication clearance. The triage identified three durable documentary leads and two items that should not be promoted without new evidence.
+
+- **⚠️ VERIFY Matarbari channel depth:** a TBS document-led report described a fall from 15.82 m in February 2024 to below 10 m by October 2025, followed by emergency dredging and a return to 12.5 m permissible draught. The CPA letter, hydrographic survey and relevant JICA chapter were not directly recovered in the review. Keep depth, permissible draught, emergency spending, long-run dredging estimates and causal responsibility separate; obtain the primary records, procurement data and disposal plan before alleging negligence or loss.
+- **⚠️ VERIFY government-network intrusion:** BGD e-GOV CIRT reported forensic findings across multiple government institutions including webshells, remote command execution, privilege escalation, credential theft, persistence, lateral movement and unauthorized database access. The advisory did not identify affected institutions, data accessed, successful exfiltration, actor, containment status or citizen impact. Do not convert the advisory into a confirmed citizen-data breach; obtain agency-level disclosure and post-incident records.
+- **⚠️ VERIFY banking-sector reform response:** the Finance Ministry reportedly responded to Moody's with a 15-point agenda while acknowledging capital ratio deterioration from -2.6% at end-2025 to -3.8% in June 2026 and a 33.8% September headline NPL ratio. The 33.8% and Moody's broader distressed-loan measure use different definitions/periods; do not merge them or infer fiscal cost, implementation or a new sovereign downgrade. Obtain the ministry statement, full Moody's report and an owner–deadline–status tracker.
+- **⚠️ VERIFY CHT negotiations and Accord characterization:** a mediator reportedly described progress toward releasing three reported captives, while the Home Minister separately characterized the 1997 CHT Accord's legal status. Keep hostage-safe-return reporting separate from the treaty/legal question; current proof-of-life, release timing, formal transcript and legal record remain incomplete. Do not call the Accord cancelled or the captives released without primary confirmation.
+- **No-new-signal rule — prisons:** the 1,17,535-inmate/two-permanent-doctor figures were judged repetitive and dependent on unpublished prison statistics, with capacity and roster discrepancies. Do not promote a new story without a raw time series, reconciled facility/doctor records or a new accountability document.
 
 ## Dated current watch — November 27, 2026
 
