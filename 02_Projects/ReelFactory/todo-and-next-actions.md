@@ -8,16 +8,16 @@ confidence: medium
 
 # Reel Factory — TODO and Next Actions
 
-## Current production candidate — measles classification and accountability
+## Current production candidate — GPT-6.3 Astra and the permission boundary
 
-Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no assignment, interview, purchase or publication occurred. Proposed task owner and calendar due date remain unresolved.
+Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no product test, assignment, interview, purchase or publication occurred. Proposed task owner and calendar due date remain unresolved.
 
-- TODO Refresh the DGHS API immediately before recording and upload; keep confirmed and suspected/measles-like fields separate and record any revisions.
-- TODO Obtain the NITAG/DGHS/MOHFW protocol for any wider vaccination programme, or retain proposal/consideration language throughout.
-- TODO Audit what the reported 121% coverage figure measures; do not convert denominator, duplicate, migration, cold-chain or staffing hypotheses into findings without records.
-- TODO Obtain paediatric or epidemiology review of every classification, surveillance, policy and medical-safety line.
-- TODO Clear data, clinic and human-image rights; verify actual channel uploads and time the Bangla narration.
-- See [[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|full production brief, evidence ledger and release gates]].
+- TODO Refresh OpenAI's launch page, system card, Codex documentation, Responses API limit and pricing immediately before script lock and upload.
+- TODO Keep the math, KernelGen, Chrome and permission results labelled as OpenAI evaluations; do not present them as independent deployment rates.
+- TODO If access exists, run one sandboxed persistent-mode task with fixed tools, approval gates, token/cost logging, checkpoints and rollback. Otherwise remove first-person testing language.
+- TODO Obtain agent-systems or AI-safety review of permission, cyber, evaluation-awareness and control-framework claims.
+- TODO Clear product-screen and other asset rights; audit actual channel uploads and time the Bangla long and short narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|full production brief, evidence ledger and release gates]].
 
 - TODO stabilize canonical config/folder structure.
 - TODO maintain deterministic no-audio path.

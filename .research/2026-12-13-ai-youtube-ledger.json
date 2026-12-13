@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://research.meta.ai/blog/psival",
+      "title": "Meta: PSIVal",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "On our suite of 37 scenarios, even our strongest model barely passes one run in four.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.neoteo.com/en/what-metas-psival-benchmark-measures-and-what-its-scores-mean",
+      "title": "NeoTeo: Meta PSIVal benchmark",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Meta reports 37 scenarios, six Muse configurations and five rollouts per configuration in PSIVal v0.2.5.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "title": "AMD ROCm: MOAT agent ports",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "As of November 30, 2026, the effort has completed 127 CUDA-to-HIP ports, with 119 upstream pull requests opened and 38 merged or landed.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://github.com/AMD-Ecosystem/moat",
+      "title": "AMD-Ecosystem MOAT repository",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "MOAT ports popular CUDA GitHub projects to ROCm/HIP, one repo at a time.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+      "title": "Phoronix: AMD MOAT",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "As of the end of November, MOAT has completed porting of 127 programs from using CUDA to HIP.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/main/README.md",
+      "title": "Unitree RobotSkills README",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Unitree RobotSkills is Unitree's official open-source skill library for its robots.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_robotskills/main/docs/skill-conventions.md",
+      "title": "Unitree RobotSkills conventions",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Recalibrate as the skill's documentation describes for every new robot or site.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://robrief.com/en/articles/unitree-robotskills-agent-skills-hand-measured-not-trained",
+      "title": "Robrief: Unitree RobotSkills",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The demo videos are sped up, with part of the wait for model reasoning cut.",
+          "added": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

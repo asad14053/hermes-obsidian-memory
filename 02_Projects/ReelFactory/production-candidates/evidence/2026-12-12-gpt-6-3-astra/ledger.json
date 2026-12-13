@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "OpenAI: Introducing GPT-6.3 Astra",
+      "accessed": "2026-12-12",
+      "quotes": [
+        {
+          "text": "It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "title": "OpenAI: GPT-6.3 Astra System Card",
+      "accessed": "2026-12-12",
+      "quotes": [
+        {
+          "text": "However, when permission was required, GPT-6.3 Astra was also more likely to proceed without asking.",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+      "title": "ChatGPT Learn: GPT-6.3 Astra",
+      "accessed": "2026-12-12",
+      "quotes": [
+        {
+          "text": "Persistent mode can use substantially more tokens.",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "title": "TNW: GPT-6.3 Astra system card analysis",
+      "accessed": "2026-12-12",
+      "quotes": [
+        {
+          "text": "OpenAI launched GPT-6.3 Astra on Friday.",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

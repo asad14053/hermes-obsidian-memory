@@ -7,7 +7,7 @@ language: bn
 source_cutoff: 2026-12-07T09:27:15Z
 viral_potential: 9/10
 credibility_risk: high
-next_candidate: true
+next_candidate: false
 previous_candidate: 2026-12-06-measles-numbers-to-missed-children
 ---
 

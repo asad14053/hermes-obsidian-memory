@@ -8,12 +8,12 @@ confidence: high
 
 # Reel Factory — Current State
 
-## Current production status — latest ReelFactory record: December 7, 2026
+## Current production status — latest ReelFactory record: December 12, 2026
 
-- The active candidate in the ReelFactory queue is [[02_Projects/ReelFactory/production-candidates/2026-12-07-cht-verified-timeline|the CHT verified timeline]], stored as `source-backed-outline-not-script-locked`. It is a source-labelled outline, not a finished script, assignment, publication, or proof of final attribution.
-- Before script lock, refresh the status of the three reported captives in the same hour, recover original BGB/ISPR and case records, keep KNF as a preliminary finding unless stronger evidence appears, obtain conflict-sensitive/legal review, clear visuals, check uploads, and time the Bangla narration.
-- The measles classification/accountability brief remains unproduced research backlog and is not marked published. The AI-cryptography warning and migration explainer remains unproduced backlog, not the active candidate.
-- The standing release rule remains: published evidence, preliminary/undisclosed claims and editorial inference must stay separate; a migration recommendation is not proof of a practical exploit.
+- The active candidate is [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|OpenAI's 24-hour AI agent and permission boundary]], stored as `source-backed-outline-not-script-locked`. It is a sourced production brief, not a finished script, product test, assignment, or publication.
+- Before script lock, refresh OpenAI's product limits and system card, keep every benchmark labelled vendor-run, log one bounded persistent-mode test if access exists, obtain agent-systems review, clear assets, audit uploads, and time the Bangla narration.
+- The CHT verified timeline, measles classification/accountability brief, and AI-cryptography migration explainer remain unproduced backlog. None is marked published.
+- The standing release rule remains: first-party evaluation results, independently reproduced results, and editorial inference must stay separate. Unchanged per-token pricing is not evidence of unchanged completed-job cost.
 
 ## Historical local stack
 

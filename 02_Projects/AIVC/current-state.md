@@ -20,7 +20,14 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
-### Latest review context — December 6, 2026
+### Latest review context — December 12, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-12-12-NIA-K99-study-section-review|December 12 NIA K99 review]] remains **Overall Impact 8/9** and is **GETTING WEAKER** relative to December 6. No applicant-generated result, aging/AD COMMIT/NO-GO, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
+- December 7–11 literature strengthens the minimum standard through retrieval/transfer baselines, state-versus-abundance and spatial-leakage controls, separate scoring of shared and context-specific effects, count-aware spatial smoothing baselines, auditable semantic priors, and accept/acquire-more/abstain policies. These are author-reported competitive constraints, not AIVC results.
+- The December 11 funding output was `[SILENT]`; it supplies no verified policy, eligibility, deadline, NOFO, or priority update and cannot establish that these are unchanged.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — December 6, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-12-06-NIA-K99-study-section-review|December 6 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 5. No relevant source note was modified after the December 5 review cutoff, and no new applicant-generated result, aging/AD COMMIT/NO-GO, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
 - The December 5 competitive-erosion judgment stands, but no newer literature or funding output was supplied for that review, so another deterioration label is not justified.
