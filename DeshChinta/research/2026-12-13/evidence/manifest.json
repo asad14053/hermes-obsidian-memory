@@ -1,0 +1,31 @@
+{
+  "run": "2026-12-13",
+  "cutoff": "2026-12-13T12:23:00Z",
+  "discovery_ledger": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-13/citation-ledger.json",
+  "search_coverage": "Relevance-ranked multilingual search with targeted official-domain follow-up; not an exhaustive source stream.",
+  "selected_evidence": [
+    {"topic": "ganges", "source_id": 233, "file": "ganges-07-treaty.md", "kind": "primary treaty text", "status": "COMPLETE"},
+    {"topic": "ganges", "source_id": 211, "file": "ganges-01.md", "kind": "Bangladesh JRC context", "status": "COMPLETE_WITH_ENCODING_DAMAGE_OUTSIDE_ENGLISH_BODY"},
+    {"topic": "ganges", "source_id": 226, "file": "ganges-02.md", "kind": "India MEA briefing", "status": "COMPLETE"},
+    {"topic": "ganges", "source_id": 249, "file": "ganges-06.md", "kind": "India parliamentary answer", "status": "COMPLETE"},
+    {"topic": "ganges", "source_id": 241, "file": "ganges-03.md", "kind": "Bangladesh minister interview", "status": "COMPLETE"},
+    {"topic": "ganges", "source_id": 139, "file": "ganges-05.md", "kind": "Bangladesh diplomatic position reporting", "status": "COMPLETE"},
+    {"topic": "ganges", "source_id": 138, "file": "ganges-04.md", "kind": "Indian-side attributed reporting", "status": "COMPLETE_WITH_UNNAMED_SOURCE_LIMIT"},
+    {"topic": "nhrc", "source_id": 155, "file": "nhrc-01-direct.txt", "kind": "official statute section", "status": "COMPLETE"},
+    {"topic": "nhrc", "source_id": 12, "file": "nhrc-02.md", "kind": "court-event reporting", "status": "COMPLETE"},
+    {"topic": "nhrc", "source_id": 17, "file": "nhrc-03.md", "kind": "backlog/operational reporting", "status": "COMPLETE"},
+    {"topic": "nhrc", "source_id": 35, "file": "nhrc-04.md", "kind": "law-minister statement reporting", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 164, "file": "up-01.md", "kind": "official EC document index", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 53, "file": "up-03.md", "kind": "EC briefing via BSS", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 158, "file": "up-04.md", "kind": "independent schedule corroboration", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 113, "file": "up-06.md", "kind": "party demand and EC response", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 73, "file": "up-07.md", "kind": "party security proposals", "status": "COMPLETE"},
+    {"topic": "up_elections", "source_id": 279, "file": null, "kind": "official Circular No. 63 PDF", "status": "PARTIAL_CORRUPT_TEXT_LAYER_REQUIRES_VISUAL_AUDIT"}
+  ],
+  "coverage_failures": [
+    {"source": "Ganges successor/interim instrument", "status": "NOT_FOUND_PUBLICLY", "impact": "No categorical claim of nonexistence or post-expiry operating rule."},
+    {"source": "NHRC High Court written order and official complaint export", "status": "NOT_FOUND_PUBLICLY", "impact": "Rule/backlog framing only."},
+    {"source": "UP Circular No. 63 clause text", "status": "PARTIAL", "impact": "Human visual/OCR audit required before publication."},
+    {"source": "Competitor helper transcript", "status": "BLOCKED_ACCESS", "impact": "Watch-page text used with completeness/timestamp caveats."}
+  ]
+}

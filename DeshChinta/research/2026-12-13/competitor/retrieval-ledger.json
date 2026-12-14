@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 209,
+      "url": "https://www.youtube.com/watch?v=xf_r0cuEpSo",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "যতদিন পর্যন্ত একটা বাচ্চার কাছে দুই বেলা খাবারের চেয়ে দুই বেলা ড্যান্ডির দাম সস্তা থাকবে ততদিন ওরা ক্ষুধা ভুলানোর জন্য একটা না একটা রাস্তা খুইজা বাইর করবেই।",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dxf_r0cuEpSo&format=json",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "\"author_name\": \"Enayet Chowdhury\"",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "url": "https://www.youtube.com/@EnayetChowdhuryOfficial/videos",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "\"channel_og_title\": \"Enayet Chowdhury\"",
+          "added": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

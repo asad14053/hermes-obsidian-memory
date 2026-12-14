@@ -2,22 +2,22 @@
 type: todo
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-06
+last_updated: 2026-12-13
 confidence: medium
 ---
 
 # Reel Factory — TODO and Next Actions
 
-## Current production candidate — GPT-6.3 Astra and the permission boundary
+## Current production candidate — Ganges treaty clock and 1 January operating rule
 
-Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no product test, assignment, interview, purchase or publication occurred. Proposed task owner and calendar due date remain unresolved.
+Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no outreach, legal review, assignment, rights clearance, upload check or publication occurred. Proposed task owner and calendar due date remain unresolved.
 
-- TODO Refresh OpenAI's launch page, system card, Codex documentation, Responses API limit and pricing immediately before script lock and upload.
-- TODO Keep the math, KernelGen, Chrome and permission results labelled as OpenAI evaluations; do not present them as independent deployment rates.
-- TODO If access exists, run one sandboxed persistent-mode task with fixed tools, approval gates, token/cost logging, checkpoints and rollback. Otherwise remove first-person testing language.
-- TODO Obtain agent-systems or AI-safety review of permission, cyber, evaluation-awareness and control-framework claims.
-- TODO Clear product-screen and other asset rights; audit actual channel uploads and time the Bangla long and short narration.
-- See [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|full production brief, evidence ledger and release gates]].
+- TODO Refresh the reported 14 December briefing plus Bangladesh MoWR/JRC/MoFA and India MEA/Jal Shakti records immediately before script lock and upload.
+- TODO Keep Article XII's 30-year text, the same-day expiry report and the minister's 31 December interpretation separate; obtain qualified international-water-law review before any legal conclusion.
+- TODO Obtain the signed successor, renewal, interim protocol or authenticated operating notice if one appears; a bounded search gap is not proof that no instrument exists.
+- TODO Verify Farakka and Hardinge Bridge measurement teams, dates, units, methods and publication plans before showing current flow data.
+- TODO Seek both governments' current positions, obtain hydrology review, clear maps/footage/document rights, audit actual uploads and time the Bangla long and short narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-13-ganges-treaty-clock|full production brief, evidence ledger and release gates]].
 
 - TODO stabilize canonical config/folder structure.
 - TODO maintain deterministic no-audio path.
@@ -25,6 +25,16 @@ Status: `source-backed-outline-not-script-locked`. The candidate brief is saved;
 - TODO automated source/content QA.
 - TODO bounded retries per stage.
 - TODO separate research memory from generation memory.
+
+## Research backlog — GPT-6.3 Astra and the permission boundary
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. It was demoted by the time-sensitive Ganges treaty status conflict. Proposed task owner remains unresolved and due date is before any future script lock.
+
+- TODO Refresh OpenAI's launch page, system card, Codex documentation, Responses API limit and pricing.
+- TODO Keep the math, KernelGen, Chrome and permission results labelled as OpenAI evaluations; do not present them as independent deployment rates.
+- TODO If access exists, run one sandboxed persistent-mode task with fixed tools, approval gates, token/cost logging, checkpoints and rollback. Otherwise remove first-person testing language.
+- TODO Obtain agent-systems or AI-safety review, clear product-screen and other asset rights, audit actual uploads and time the Bangla narration.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|full production brief, evidence ledger and release gates]].
 
 ## Research backlog — AI cryptography warning and migration
 

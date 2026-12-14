@@ -1,0 +1,1809 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.tbsnews.net/bangladesh/ec-holds-inter-ministerial-meeting-law-and-order-ahead-polls-1625671",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 2,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/law-and-order-conducive-polls-4355171",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 3,
+      "url": "https://carnegieendowment.org/research/2026/05/bangladeshs-unfinished-revolution",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 4,
+      "url": "https://www.congress.gov/crs_external_products/R/HTML/R48975.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 5,
+      "url": "https://www.chathamhouse.org/2026/12/sheikh-hasinas-planned-return-bangladesh-has-upended-countrys-return-normalcy",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 6,
+      "url": "https://www.aljazeera.com/news/2026/2/11/bangladesh-election-2026-what-happens-when-and-whats-at-stake",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 7,
+      "url": "https://www.reuters.com/world/china/bangladesh-election-main-parties-issues-2025-12-11",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 8,
+      "url": "https://www.crisisgroup.org/brf/asia-pacific/bangladesh/b187-bangladeshs-new-government-gets-down-business",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 9,
+      "url": "https://bssnews.net/news-flash/454773",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 10,
+      "url": "https://devlensbd.org/2026/12/08/cabinet-approves-carbon-market-framework-article-6-waste-to-energy-tax-break",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 11,
+      "url": "https://devlensbd.org/2026/12/09/high-court-rule-nhrc-act-section-19-rights-commission-probe-security-forces",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 12,
+      "url": "https://thedailystar.net/news/bangladesh/news/why-cant-nhrc-probe-members-forces-4356181",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The High Court yesterday questioned the legality of a provision requiring the National Human Rights Commission to rely on reports from forces, including police, BGB, and SRB, instead of conducting independent investigations when their members are accused of human rights violations.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://bdnews24.com/bangladesh/hh4j82xudo",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 14,
+      "url": "https://thedailystar.net/news/governance/legal-system/news/hc-rejects-writ-restore-bkash-nagad-rocket-services-gopalganj-4359771",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 15,
+      "url": "https://prokerala.com/news/articles/a1846222.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 16,
+      "url": "https://theworldopinion.com/world/bangladesh-court-remand-former-hasina-aide",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 17,
+      "url": "http://www.dhakatribune.com/bangladesh/laws-rights/427174/human-rights-commission-remains-paralysed-despite",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Bangladesh’s National Human Rights Commission remains effectively paralysed, leaving 1,596 complaints unresolved despite a new law, increased budgetary allocation and steps to appoint commissioners.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.dhakatribune.com/bangladesh/427147/rights-day-finds-bangladesh-s-watchdog-stalled",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 19,
+      "url": "https://www.bssnews.net/news/455912",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 20,
+      "url": "https://tob.news/bangladeshs-human-rights-situation-are-the-most-vulnerable-protected",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 21,
+      "url": "https://www.jmbf.org/2026/12/world-human-rights-day-2026-bangladesh-political-repression-impunity.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 22,
+      "url": "https://devlensbd.org/2026/12/10/devlens-analysis-adb-cuts-growth-forecast-3-5-percent-inflation-9-5-percent",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 23,
+      "url": "http://www.thedailystar.net/business/news/women-losing-ground-bangladeshs-job-market-4357826",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 24,
+      "url": "https://greenwatchbd.com/human-rights/116631/human-rights-must-be-realised-in-daily-lives-of-people-shama",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 25,
+      "url": "https://www.thedailystar.net/news/news/hasinas-return-campaign-fuelling-dangerous-wave-unrest-crisis-group-4358306",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 26,
+      "url": "https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 27,
+      "url": "https://ibgnews.com/2026/11/23/bangladesh-at-a-geopolitical-crossroads-why-narendra-modis-december-decisions-could-shape-south-asias-future",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 28,
+      "url": "https://www.instagram.com/p/DgzbaXanNFV",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 29,
+      "url": "https://www.nbr.org/publication/the-future-trajectory-of-bangladeshs-foreign-policy-views-from-emerging-leaders",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 30,
+      "url": "https://www.instagram.com/reel/Dg2K49ckfuJ",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 31,
+      "url": "https://bssnews.net/news/456054",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 32,
+      "url": "https://devlensbd.org/2026/12/12/foreign-project-aid-cut-tk-35000-crore-revised-adp-aid-halves",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 33,
+      "url": "https://tbsnews.net/bangladesh/court/hc-dismisses-writ-seeking-restoration-mobile-financial-services-gopalganj-1631821",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 34,
+      "url": "https://tbsnews.net/economy/govt-aims-raise-sme-contribution-gdp-60-muktadir-1631286",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 35,
+      "url": "https://bdnews24.com/bangladesh/jzbk2rez84",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The selection committee tasked with forming the National Human Rights Commission is expected to hold its first meeting in the final week of December, Law Minister Md Asaduzzaman has said.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://bdnews24.com/bangladesh/5qwdial89i",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 37,
+      "url": "https://bdnews24.com/bangladesh/d21ntrwhbx",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 38,
+      "url": "https://thefinancialexpress.com.bd/bangladesh/remittance-inflows-slide-despite-takas-recovery-against-dollar",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 39,
+      "url": "https://bd-report.com/article/details/finance/monetary/bangladesh-seeks-fresh-imf-deal",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 40,
+      "url": "https://www.bd-report.com/article/details/homeland/tk-30000-wage-demand-pm-reviews-garment-sector-unrest",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 41,
+      "url": "https://bdnews24.com/politics/m4hz8mpdqh",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 42,
+      "url": "https://bd-report.com/article/details/finance/govt-to-seek-delay-in-ldc-graduation-commerce-minister",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 43,
+      "url": "https://gmt8press.com/flash/detail/1546010",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 44,
+      "url": "https://www.dawn.com/news/2050562",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 45,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/bangladesh-needs-fix-finance-energy-revenue-4359306",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 46,
+      "url": "https://www.bssnews.net/news/455637",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 47,
+      "url": "https://www.bssnews.net/news/455436",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 48,
+      "url": "https://www.bssnews.net/business/455005",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 49,
+      "url": "https://www.bssnews.net/news/453817",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 50,
+      "url": "https://www.bssnews.net/business/454277",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 51,
+      "url": "https://www.bssnews.net/others/456197",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 52,
+      "url": "https://www.bssnews.net/news/453045",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 53,
+      "url": "https://www.bssnews.net/news-flash/455389",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The Election Commission (EC) today announced the schedule for elections to 1,035 Union Parishads (UPs) in 127 upazilas across 63 districts in the first phase, with voting scheduled for January 21.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.parliament.gov.bd/media/press-release",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 55,
+      "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_month_wise/2026",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 56,
+      "url": "https://ecs.gov.bd/en",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 57,
+      "url": "https://www.parliament.gov.bd",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 58,
+      "url": "https://washington.mofa.gov.bd",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 59,
+      "url": "https://www.dpp.gov.bd/bgpress/index.php/document/gazettes/140",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 60,
+      "url": "https://ecs.gov.bd/en/polling-station",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 61,
+      "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2025-12-01",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 62,
+      "url": "https://thedailystar.net/business/economy/news/bangladesh-faces-s-asias-second-lowest-growth-highest-inflation-4357106",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 63,
+      "url": "https://thedailystar.net/business/economy/news/govt-says-moodys-banking-sector-concerns-being-addressed-4357991",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 64,
+      "url": "https://thedailystar.net/news/bangladesh?page=3355",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 65,
+      "url": "https://thedailystar.net/news/bangladesh/news/bangladesh-needs-fix-finance-energy-revenue-4359306",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 66,
+      "url": "https://thedailystar.net/news/power-and-energy/news/hc-stays-activities-bercs-lpg-tariff-recommendation-committee-six-months-4354246",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 67,
+      "url": "https://thedailystar.net/business/news/unpopular-decisions-may-be-needed-revive-economy-finance-minister-4353946",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 68,
+      "url": "https://thedailystar.net/news/bangladesh/news/hc-stays-activities-lpg-pricing-panel-6-months-4354526",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 69,
+      "url": "https://thedailystar.net/business/economy/news/domestic-weaknesses-slow-recovery-despite-external-gains-experts-4354396",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 70,
+      "url": "https://www.tbsnews.net/economy/adb-cuts-fy27-growth-forecast-35-trails-imf-wb-projections-1628006",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 71,
+      "url": "https://www.tbsnews.net/economy/govt-borrows-tk76000cr-banks-first-5-months-fy27-68-annual-target-1625386",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 72,
+      "url": "https://www.tbsnews.net/bangladesh/caucus-system-needed-ensure-33-womens-representation-parties-2030-swapon-1629571",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 73,
+      "url": "https://www.tbsnews.net/bangladesh/politics/polls-jamaat-led-alliance-proposes-army-deployment-cctv-all-polling-centres",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "A Jamaat-e-Islami-led 11-party alliance has placed 29-point demands and proposals before the Election Commission (EC), calling for army deployment at polling centres, restrictions on administrators contesting local government elections.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://www.tbsnews.net/economy/debt-burden-emerging-bangladeshs-next-major-economic-vulnerability-debapriya-1626241",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 75,
+      "url": "https://www.tbsnews.net/bangladesh/constitutional-amendments-planned-prevent-authoritarian-rule-salahuddin-1627471",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 76,
+      "url": "https://www.tbsnews.net/bangladesh/politics/nahid-warns-united-resistance-over-water-rights-border-aggression-1631036",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 77,
+      "url": "https://www.tbsnews.net/bangladesh/politics/awami-league-running-office-near-kolkata-plot-against-bangladesh-rizvi-1631106",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 78,
+      "url": "https://en.prothomalo.com/bangladesh/ewith2ifut",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 79,
+      "url": "https://en.prothomalo.com/opinion/op-ed/obkzs8kj18",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 80,
+      "url": "https://en.prothomalo.com/bangladesh/politics/bpvtf2pxon",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 81,
+      "url": "https://en.prothomalo.com/bangladesh/96ssccs54a",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 82,
+      "url": "https://en.prothomalo.com/opinion/interview/g4ltm8ps8b",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 83,
+      "url": "https://en.prothomalo.com/bangladesh/7q1j0zn8pq",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 84,
+      "url": "https://en.prothomalo.com/bangladesh/6s6z41okas",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 85,
+      "url": "https://en.prothomalo.com/bangladesh/politics/8pxb61huxm",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 86,
+      "url": "https://ecs.gov.bd/page/national-parliament-election-law",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 87,
+      "url": "https://legislativediv.gov.bd/pages/static-pages/69595a8d2b767a2ae71c42b5",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 88,
+      "url": "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A6%BC%E0%A7%8B%E0%A6%A6%E0%A6%B6_%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6_%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 89,
+      "url": "http://bdlaws.minlaw.gov.bd/act-details-1733.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 90,
+      "url": "https://www.youtube.com/watch?v=ircXb5ZB2zw",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 91,
+      "url": "https://moi.gov.bd/pages/miscellaneous-info-types/%E0%A6%86%E0%A6%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%9C-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-4d2930-694425b5a31054345f0fd267",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 92,
+      "url": "https://www.facebook.com/dbcnews.tv/videos/%E0%A6%B8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%81-%E0%A6%93-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-dbc-ne/2315639042621342",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 93,
+      "url": "https://www.bbc.com/bengali/articles/clyndwr7q28o",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 94,
+      "url": "https://dailyinqilab.com/national/news/973649",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 95,
+      "url": "https://dailyamardesh.com/national/amd3yzaejvfga",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 96,
+      "url": "https://jugantor.com/politics/1197961",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 97,
+      "url": "https://jugantor.com/politics/1198013",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 98,
+      "url": "https://barta24.com/details/politics/67562",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 99,
+      "url": "https://barta24.com/details/politics/171701",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 100,
+      "url": "https://dailyinqilab.com/politics/news/973857",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 101,
+      "url": "https://dailyinqilab.com/campus/news/973546",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 102,
+      "url": "https://supremecourt.gov.bd/resources/contents/notice_20261210_517.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 103,
+      "url": "https://www.tbsnews.net/bangladesh/court/high-court-suspends-executive-magistrates-judicial-power-1620786",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 104,
+      "url": "https://supremecourt.gov.bd/resources/contents/notice_20261203_509.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 105,
+      "url": "http://www.dhakatribune.com/bangladesh/court/426392/hc-stays-notification-granting-executive",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 106,
+      "url": "https://www.newagebd.net/post/country/325156/hc-stays-executive-magistrates-judicial-powers",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 107,
+      "url": "https://www.dhakatribune.com/bangladesh/court/426376/hc-suspends-executive-magistrates-judicial-powers",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 108,
+      "url": "https://bdnews24.com/bangladesh/7d455ka197",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 109,
+      "url": "https://en.prothomalo.com/bangladesh/nt1uu7ro9p",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 110,
+      "url": "https://tob.news/army-guards-cctv-11-party-bloc-lays-down-29-point-poll-charter",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 111,
+      "url": "https://www.dhakatribune.com/bangladesh/426779/cec-seeks-political-parties-cooperation-for",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 112,
+      "url": "https://www.newagebd.net/post/politics/325027/political-parties-demand-neutral-field-admin-for-fair-up-polls",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 113,
+      "url": "https://www.tbsnews.net/bangladesh/bnp-urges-ec-bar-leaders-activities-banned-party-contesting-polls-1626736",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The ruling BNP has urged the Election Commission (EC) to prevent leaders of a political party whose activities have been banned, referring to the ousted Awami League, from contesting the upcoming union parishad (UP) elections.",
+          "added": "2026-12-13"
+        },
+        {
+          "text": "However, Election Commissioner Abdur Rahmanel Masud said anyone who is legally eligible to vote can contest local government elections.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "url": "https://observerbd.com/news/611940",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 115,
+      "url": "https://www.tbsnews.net/bangladesh/if-all-players-intend-foul-referee-cannot-run-match-cec-says-seeking-parties-cooperation",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 116,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/local-govt-polls-11-party-alliances-further-participation-hinges-first-phase-4354381",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 117,
+      "url": "https://www.facebook.com/sozootoday/posts/the-30-year-ganges-water-sharing-treaty-between-bangladesh-and-india-officially-/1499999202261044",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 118,
+      "url": "https://www.facebook.com/apnawatan.tv/videos/the-30-year-ganga-water-sharing-treaty-between-india-and-bangladesh-has-expired/1026102636593675",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 119,
+      "url": "https://www.thehindubusinessline.com/news/india-bangladesh-ganges-water-treaty-expires-without-renewal/article71806986.ece",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 120,
+      "url": "https://www.facebook.com/sanskritiias/videos/india-bangladesh-treaty-set-to-expire-on-12-december-2026-what-happens-next-the/2976520846045770",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 121,
+      "url": "https://www.youtube.com/watch?v=n9hrkW2njU4",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 122,
+      "url": "https://www.facebook.com/thefinancialexpress/posts/the-ganga-water-treaty-between-india-and-bangladesh-expired-in-december-2026-ami/1642944764527776",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 123,
+      "url": "https://www.instagram.com/reel/DgwTnQyorvF",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 124,
+      "url": "https://www.thedailystar.net/opinion/views/news/dont-let-the-ganges-treaty-expire-without-plan-what-comes-next-4330741",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 125,
+      "url": "http://mofa.gov.bd/pages/statements",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 126,
+      "url": "http://bdembjp.mofa.gov.bd/index.php/government/prime-minster",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 127,
+      "url": "https://mofa.gov.bd/pages/press-releases/6b09c9f8ace001488a683136",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 128,
+      "url": "https://nypm.mofa.gov.bd/pages/press-releases/bangladesh-calls-for-global-treaty-to-protect-victims-of-crimes-against-humanity-13-october-2026-p0gpvy-6acff3ba693754e6a68ad1b6",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 129,
+      "url": "https://nypm.mofa.gov.bd/pages/press-releases",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 130,
+      "url": "https://nypm.mofa.gov.bd/pages/static-pages/6acd4c9c011ef1fa8e21f3f1",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 131,
+      "url": "https://mofa.gov.bd/pages/press-releases/6afd62788fe07d539bf42fac",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 132,
+      "url": "https://mofa.gov.bd/pages/press-releases/6b09c8a916fb3d6bd1f43e70",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 133,
+      "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece?mrfcid=202612096b15bec0bd828b08685c5e5c",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 134,
+      "url": "https://www.afp.com/en/india-bangladesh-water-treaty-vital-millions-nears-expiry",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 135,
+      "url": "http://www.bbc.co.uk/news/articles/cm62p1xjx365o",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 136,
+      "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 137,
+      "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 138,
+      "url": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Uncertainty prevails over how India and Bangladesh will navigate issues relating to the sharing of Ganges waters, as a landmark 30-year treaty broadly governing water flows and allocations during dry seasons is expiring on Friday (December 11, 2026) night.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/ganges-water-treaty-dhaka-seeks-bilateral-solution-keeps-mediators-door-open-4356256",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Bangladesh wants to resolve the issue of renewing the Ganges Water Sharing Treaty with India through bilateral negotiations but has not ruled out international mediation or arbitration if necessary, State Minister for Foreign Affairs Humaiun Kobir said yesterday.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "url": "https://en.prothomalo.com/bangladesh/qsyt3v5a9o",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 141,
+      "url": "https://www.facebook.com/NewAgeBDNews/posts/the-high-court-on-tuesday-issued-a-rule-nisi-asking-the-government-to-explain-wh/1633580495463650",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 142,
+      "url": "https://en.bonikbarta.com/bangladesh/xta8bx9NtxzAjjer",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 143,
+      "url": "https://www.ti-bangladesh.org/en/articles/press-release/7497",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 144,
+      "url": "https://www.hlr.wordpress.hull.ac.uk/wp-content/uploads/2026/04/13.-Hull-Law-Review-Vol-2-Abdul-Halim-Assessing-the-Effectiveness-of-the-NHRC-of-Bangladesh.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 145,
+      "url": "https://www.banglajol.info/index.php/DULJ/article/download/57013/39720/170194",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 146,
+      "url": "https://www.instagram.com/p/DgsRvRJDpM0",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 147,
+      "url": "https://www.article19.org/resources/bangladesh-pass-laws-protect-future-human-rights",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 148,
+      "url": "https://www.nutshelltoday.com/article/hc-questions-section-19-nhrc-security-forces-scrutiny",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 149,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 150,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736/section-print-59614.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 151,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1736/section-59595.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 152,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736/section-print-59582.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 153,
+      "url": "http://bdlaws.minlaw.gov.bd/act-print-1736.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 154,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736/section-print-59637.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 155,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736/section-print-59595.html",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "এই আইনের অন্যান্য বিধানে যাহা কিছুই থাকুক না কেনো, শৃঙ্খলা-বাহিনী বা ইহার কোনো সদস্যের বিরুদ্ধে মানবাধিকার লঙ্ঘনের অভিযোগের ক্ষেত্রে কমিশন নিজ উদ্যোগে বা কোনো আবেদনের ভিত্তিতে সংশ্লিষ্ট সংস্থা বা প্রতিষ্ঠানের নিকট হইতে প্রতিবেদন চাহিতে পারিবে।",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1736/section-print-59627.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 157,
+      "url": "https://ecs.gov.bd/en/page/union-parishad-election-law",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 158,
+      "url": "https://en.prothomalo.com/bangladesh/q1a3c5ja59",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The Election Commission (EC) has announced the schedule for the first phase of union parishad (UP) elections. In this phase, voting will be held on 21 January in 1,035 union parishads across 127 upazilas in 63 districts, excluding Kishoreganj.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "url": "https://eng.bangladeshsomoy.com/national/6b1a744304b9a",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 160,
+      "url": "https://en.bonikbarta.com/bangladesh/rT2SHZhDm34c3cHA",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 161,
+      "url": "https://dailynewnation.com/news/877003",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 162,
+      "url": "https://bdnews24.com/bangladesh/ogex1akzbo",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 163,
+      "url": "https://www.agamirsomoy.com/en/bangladesh/nsc6h5agxjqo",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 164,
+      "url": "https://ecs.gov.bd/en/category/union-parishad-election?page=1",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "(নং-৬৩) পরিপত্র-১ঃ ইউনিয়ন পরিষদ সাধারণ নির্বাচন-২০২৬ উপলক্ষে প্রথম ধাপের নির্বাচনি সময়সূচি, রিটার্নিং অফিসার নিয়োগসহ অন্যান্য কার্যক্রম গ্রহণ।",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "url": "https://ecs.gov.bd/category/union-parishad-election?page=1",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 166,
+      "url": "https://ecs.gov.bd/category/union-parishad-election",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 167,
+      "url": "https://ecs.gov.bd/en/category/union-parishad-election?page=2",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 168,
+      "url": "https://ecs.gov.bd/en/category/2027+election+time+table",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 169,
+      "url": "https://ecs.gov.bd/category/union-parishad-election?page=16",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 170,
+      "url": "https://ecs.gov.bd/en/page/union-parishad-",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 171,
+      "url": "https://www.adb.org/outlook/editions/december-2026",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 172,
+      "url": "https://www.instagram.com/p/Dg17xBBlBIE",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 173,
+      "url": "https://www.adb.org/publications/series/asian-development-outlook",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 174,
+      "url": "https://www.facebook.com/DailyStarNews/posts/the-asian-development-bank-adb-has-lowered-bangladeshs-growth-forecast-and-raise/1521520020129272",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 175,
+      "url": "https://www.adb.org/where-we-work/bangladesh/economy",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 176,
+      "url": "https://www.adb.org/outlook/editions",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 177,
+      "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-s-asias-second-lowest-growth-highest-inflation-4357106",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 178,
+      "url": "https://www.adb.org/outlook/editions/july-2026",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 179,
+      "url": "https://tbsnews.net/economy/break-foreign-project-loans-debt-burden-balloons-1620436",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 180,
+      "url": "https://thefinancialexpress.com.bd/economy/external-financing-of-adp-being-slashed-by-tk-350b",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 181,
+      "url": "https://bdtimesnews.com/government-cuts-foreign-project-loans-by-tk35000-crore-as-debt-payments-outpace-aid",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 182,
+      "url": "https://devlensbd.org/2026/12/02/devlens-research-summary-erd-foreign-aid-july-october-fy27-commitments-double-disbursements-fall-47-percent",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 183,
+      "url": "https://arthalabbd.com/news/adp-foreign-funding-cut-tk350-billion-revised-adp-2026-12-11",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 184,
+      "url": "https://thefinancialexpress.com.bd/economy/higher-adp-trimming-likely-this-fy-on-severe-institutional-inertia",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 185,
+      "url": "https://lankabd.com/Home/news?id=98349",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 186,
+      "url": "https://www.dhakatribune.com/bangladesh/parliament/426662/constitutional-reform-report-faces-three-key",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 187,
+      "url": "https://www.thedailystar.net/news/governance/parliament/news/special-committee-hopes-prepare-report-proposed-constitutional-amendments-december-4339506",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 188,
+      "url": "https://www.dhakatribune.com/bangladesh/426542/constitution-amendment-report-expected-by-december",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 189,
+      "url": "https://bdnews24.com/bangladesh/jo0w6cpzwr",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 190,
+      "url": "https://www.bssnews.net/at-a-glance/453045",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 191,
+      "url": "https://bangladeshpost.net/posts/special-committee-aims-to-finalise-constitutional-amendment-report-by-december-176195",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 192,
+      "url": "https://unb.com.bd/category/Bangladesh/special-committee-aims-to-finalise-constitutional-amendment-report-by-december/201914",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 193,
+      "url": "https://www.facebook.com/ManipurUpdate/posts/large-numbers-of-suspected-kuki-chin-knf-members-arrested-in-broader-crackdowns-/1203946635298373",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 194,
+      "url": "https://www.instagram.com/p/DgkZ-1uhAqc",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 195,
+      "url": "https://www.instagram.com/reel/Dgw6ms3yoZy",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 196,
+      "url": "https://www.facebook.com/dailysunbangladesh/posts/hills-hostages-and-a-hidden-army-the-full-story-of-the-knfknf-kukichin-banglades/1618709370300795",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 197,
+      "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 198,
+      "url": "https://www.thedailystar.net/news/crime-justice/news/knf-ambush-hostage-talks-no-release-date-yet-4358576",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 199,
+      "url": "https://www.facebook.com/ManipurUpdate/posts/bangladesh-armyborder-guard-bangladesh-launches-massive-joint-operation-against-/1200042785688758",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 200,
+      "url": "https://www.instagram.com/p/DgnwiAoHCzq",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 201,
+      "url": "https://bdnews24.com/bangladesh/qold598gsd",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 202,
+      "url": "https://tbsnews.net/bangladesh/health/measles-death-toll-reaches-1452-5-more-children-die-1631831",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 203,
+      "url": "https://thefinancialexpress.com.bd/health/five-more-children-die-with-measles-symtoms-1",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 204,
+      "url": "https://tob.news/5-die-with-measles-symptoms-in-24-hours-46-cases-confirmed",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 205,
+      "url": "https://viewsbangladesh.com/five-more-children-die-with-measles-symptoms-1797155044948",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 206,
+      "url": "https://bdnews24.com/health/h3qbmei2nw",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 207,
+      "url": "https://dailywaadaa.com/health/2026/12/13/5-more-children-die-with-measles-like-symptoms",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 208,
+      "url": "https://viewsbangladesh.com/five-more-die-with-measles-symptoms-death-toll-reaches-1447",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 209,
+      "url": "https://www.youtube.com/watch?v=xf_r0cuEpSo",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "যতদিন পর্যন্ত একটা বাচ্চার কাছে দুই বেলা খাবারের চেয়ে দুই বেলা ড্যান্ডির দাম সস্তা থাকবে ততদিন ওরা ক্ষুধা ভুলানোর জন্য একটা না একটা রাস্তা খুইজা বাইর করবেই।",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dxf_r0cuEpSo&format=json",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "\"author_name\": \"Enayet Chowdhury\"",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dcbc933eb65569e11bdc",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The Ganges Water Sharing Treaty between India and Bangladesh was signed in 1996 for a period of 30 years. The treaty has been implemented for a period of five months (January to May) in every year since 1997. The current treaty will be expired in 2026.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dbb4933eb65569e0bfa4",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 213,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dd55933eb65569e148f8",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 214,
+      "url": "https://jrcb.gov.bd/site/page/f2c38970-7927-4eca-87e5-4d44b164d6f0/-",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 215,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922ddb0933eb65569e15e33",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 216,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dd3e933eb65569e14150",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 217,
+      "url": "https://jrcb.gov.bd/pages/files/6922da98933eb65569e0597c",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 218,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dce0933eb65569e12867",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 219,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dc94933eb65569e110c8",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 220,
+      "url": "https://jrcb.gov.bd/pages/static-pages/6922dc5a933eb65569e0fe5c",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 221,
+      "url": "https://mea.gov.in/lok-sabha.htm?dtl/40759/question+no+2405+ganga+water+sharing+treaty=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 222,
+      "url": "https://mea.gov.in/lok-sabha.htm?dtl/38022/QUESTION+NO+833+RENEWAL+OF+GANGA+WATER+TREATY=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 223,
+      "url": "https://mea.gov.in/lok-sabha.htm?dtl/39925/question+no+2210+renewal+of+the+ganga+water+treaty=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 224,
+      "url": "https://mea.gov.in/bilateral-documents.htm?dtl/37897/IndiaBangladesh_Shared_Vision_for_Future_Enhancing_Connectivity_Commerce_and_Collaboration_for_Shared_Prosperity=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 225,
+      "url": "https://mea.gov.in/Speeches-Statements.htm?dtl/37895/English_Translation_of_Press_Statement_by_Prime_Minister_Shri_Narendra_Modi_during_the_State_Visit_of_Prime_Minister_of_Bangladesh_to_India=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 226,
+      "url": "https://mea.gov.in/media-briefings?dtl/42027/Transcript_of_Biweekly_Media_Briefing_by_the_Official_Spokesperson_December_04_2026=",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Kallol, on Ganga Water Treaty, I will repeat what I have said earlier that between India and Bangladesh we have a bilateral Joint Rivers Commission that discusses all matters on cross-boundary rivers, including the Ganga.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "url": "https://mea.gov.in/bilateral-documents.htm?dtl/37896/List_of_Outcomes_State_Visit_of_Prime_Minister_of_Bangladesh_to_India=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 228,
+      "url": "https://mea.gov.in/press-releases?dtl/41984=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 229,
+      "url": "https://mea.gov.in/media-briefings?dtl/42016/Transcript_of_Biweekly_Media_Briefing_by_the_Official_Spokesperson_December_01_2026=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 230,
+      "url": "https://mea.gov.in/media-briefings?dtl/42005/Transcript_of_Biweekly_Media_Briefing_by_the_Official_Spokesperson_November_25_2026=",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 231,
+      "url": "https://lpr.adb.org/sites/default/files/resource/1610/ganges-water-sharing-treaty-1996.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 232,
+      "url": "https://mowr.nic.in/core/WebsiteUpload/2023/2023011877.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 233,
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-jrcb/2024/12/d4837c1be70b40039b651f8f162a12ef.pdf",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "This Treaty shall enter into force upon signature and shall remain in force for a period of thirty years and it shall be renewable on the basis of mutual consent.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "url": "https://faolex.fao.org/docs/pdf/bi-17351.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 235,
+      "url": "https://leap.unep.org/countries/bd/national-legislation/treaty-sharing-ganges-waters-farakka",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 236,
+      "url": "https://www.iea.ulaval.ca/en/treaty-text/1040/175642",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 237,
+      "url": "https://lpr.adb.org/resource/treaty-between-bangladesh-and-india-sharing-ganges-water-farakka",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 238,
+      "url": "https://digitallibrary.un.org/nanna/record/231765/files/A_51_806-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 239,
+      "url": "https://faolex.fao.org/docs/pdf/bi-180254.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 240,
+      "url": "http://www.cawater-info.net/bk/water_law/pdf/india_bangladesh_1996.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 241,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/dhaka-wants-new-treaty-guarantee-clause-4357161",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "Bangladesh has proposed a new Ganges water-sharing agreement with India, with a guarantee clause modelled on the 1977 pact, instead of renewing the 30-year treaty that expires on December 12.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "url": "https://www.instagram.com/reel/DguS8AThST4",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 243,
+      "url": "https://www.etvbharat.com/en/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation-enn26120903945",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 244,
+      "url": "https://www.youtube.com/watch?v=GsA4s7vVzAk",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 245,
+      "url": "https://www.tribuneindia.com/news/world/bangladesh-minister-claims-ganges-treaty-valid-until-dec-31-despite-crossing-30-years",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 246,
+      "url": "https://www.facebook.com/rdrcbd/videos/how-can-india-and-bangladesh-share-the-waters-of-the-ganges-fairly-meet-the-day/1149436088071464",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 247,
+      "url": "https://www.instagram.com/p/Dgu3bGyjib6",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 248,
+      "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation-101796808604043.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 249,
+      "url": "https://www.mea.gov.in/lok-sabha?dtl/40759/QUESTION_NO_2405_GANGA_WATER_SHARING_TREATY",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "The India-Bangladesh Ganga/Ganges Water Treaty was signed on December 12, 1996 and is expiring in December 2026. Discussions for its renewal are yet to commence between the two countries.",
+          "added": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "url": "https://nhrc.org.bd/pages/static-pages/%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-kxl64j-698581d102745e4fff78c215",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 251,
+      "url": "http://complaint.nhrc.org.bd",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 252,
+      "url": "https://nhrc.org.bd/pages/internal-eservices/complaint-managment-system-04653e-6922d97adbfbab28ce04d0ba",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 253,
+      "url": "https://nhrc.org.bd",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 254,
+      "url": "https://nhrc.org.bd/site/page/1c65dfa1-f9c2-48e9-a66b-eab8de75d9b1/-",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 255,
+      "url": "http://nhrc.org.bd/pages/press-releases/69885783d42c19fb860b14dc",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 256,
+      "url": "https://nhrc.org.bd/site/page/21379272-8033-421c-ac44-804f9244ccb4/-",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 257,
+      "url": "https://nhrc.org.bd/pages/press-releases/%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE-%E0%A6%85%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%81%E0%A6%A3%E0%A7%8D%E0%A6%A3-%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A7%87-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B9%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A8-%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%AD%E0%A7%8B%E0%A6%97%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%86%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%9F-evecey-69af9b56e79e59e52d1bc9a9",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 258,
+      "url": "https://nhrc.org.bd/pages/news/6922d956933eb65569dfe55a",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 259,
+      "url": "https://nhrc.org.bd/site/view/officer_list/%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 260,
+      "url": "http://bdlaws.minlaw.gov.bd/act-print-367.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 261,
+      "url": "http://bdlaws.minlaw.gov.bd/act-367/section-24580.html?lang=bn",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 262,
+      "url": "https://bdlaws.minlaw.gov.bd/act-367/section-24580.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 263,
+      "url": "https://bdlaws.minlaw.gov.bd/act-367/act-part-print-200.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 264,
+      "url": "http://bdlaws.minlaw.gov.bd/act-details-367.html?lang=bn",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 265,
+      "url": "http://bdlaws.minlaw.gov.bd/act-367/section-24575.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 266,
+      "url": "http://bdlaws.minlaw.gov.bd/act-details-367.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 267,
+      "url": "http://bdlaws.minlaw.gov.bd/act-367/section-24579.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 268,
+      "url": "http://bdlaws.minlaw.gov.bd/act-367/act-part-print-198.html",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 269,
+      "url": "http://bdlaws.minlaw.gov.bd/act-367.html?lang=en",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 270,
+      "url": "https://nutshelltoday.com/article/nhrc-selection-three-votes",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 271,
+      "url": "https://publisher.tbsnews.net/bangladesh/govt-making-all-out-efforts-bring-back-hadis-killers-law-minister-1630691",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 272,
+      "url": "https://bssnews.net/news-flash/456013",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 273,
+      "url": "https://thedailystar.net/news/bangladesh/news/nhrc-ordinances-govts-rationale-repeal-flawed-4151291",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 274,
+      "url": "https://bdnews24.com/bangladesh/7bb8c7948f81",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 275,
+      "url": "https://thedailystar.net/news-0/news/moyeenul-islam-chowdhury-appointed-nhrc-chairman-4099056",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 276,
+      "url": "https://thedailystar.net/news/bangladesh/news/government-reconstitutes-nhrc-4099391",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 277,
+      "url": "https://thedailystar.net/news/bangladesh/news/nhrc-disappearances-draft-laws-clip-powers-granted-ordinances-4178261",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 278,
+      "url": "https://ayar.news/article/f8094c81-4e14-4285-979d-ff1d0a89d326",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 279,
+      "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/12/085d4f78-d5db-4747-b6bb-89474baa75bd.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 280,
+      "url": "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/12/27eb32e4-6159-44ec-9bde-154306b6f35d.pdf",
+      "title": "",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": 281,
+      "url": "https://www.youtube.com/@EnayetChowdhuryOfficial/videos",
+      "title": "",
+      "accessed": "2026-12-13",
+      "quotes": [
+        {
+          "text": "\"channel_og_title\": \"Enayet Chowdhury\"",
+          "added": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

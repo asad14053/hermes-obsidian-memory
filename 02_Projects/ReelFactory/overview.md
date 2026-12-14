@@ -2,7 +2,7 @@
 type: project-overview
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-07
+last_updated: 2026-12-13
 confidence: high
 ---
 
@@ -46,9 +46,13 @@ Build a local-first automated reel/photo-card factory on Windows using local/ope
 
 ## Current production candidate
 
-- **[[02_Projects/ReelFactory/production-candidates/2026-12-07-cht-verified-timeline|CHT হামলা: ৪ জন নিহত, ৩ জন আটক—কোন তথ্য নিশ্চিত?]]** — `source-backed-outline-not-script-locked`; the 7 December brief reconstructs the Hatichhara Para attack through a source-labelled timeline and separates confirmed events, BGB's preliminary KNF attribution, and wider unsupported claims. Refresh the three people's status in the same hour, recover original official and case records, obtain conflict-sensitive/legal review, clear every visual, check uploads, and time the Bangla narration before script lock.
+- **[[02_Projects/ReelFactory/production-candidates/2026-12-13-ganges-treaty-clock|Ganges Treaty: ১২ ডিসেম্বর শেষ, না ৩১ ডিসেম্বর পর্যন্ত?]]** — `source-backed-outline-not-script-locked`; the brief compares Article XII's 30-year term, same-day reporting that no renewal/new agreement had been reached, and a Bangladesh minister's claim that the treaty remains effective through 31 December. Refresh the 14 December briefing and authenticated records, obtain international-water-law and hydrology review, request both governments' current positions, verify flow/measurement evidence, clear rights, check uploads, and time the Bangla narration before script lock.
 
 ## Research backlog
+
+- [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|OpenAI-এর ২৪ ঘণ্টার AI agent: কাজ থামবে কোথায়?]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted by the time-sensitive Ganges treaty status conflict, not marked produced. Refresh product limits, keep OpenAI evaluation labels, run a bounded test only if access exists, obtain agent-systems review, clear rights, check uploads, and time the narration.
+
+- [[02_Projects/ReelFactory/production-candidates/2026-12-07-cht-verified-timeline|CHT হামলা: ৪ জন নিহত, ৩ জন আটক—কোন তথ্য নিশ্চিত?]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted earlier, not marked produced. Refresh the three people's status in the same hour, recover original official and case records, obtain conflict-sensitive/legal review, clear every visual, check uploads, and time the Bangla narration before script lock.
 
 - [[02_Projects/ReelFactory/production-candidates/2026-12-06-measles-numbers-to-missed-children|হামের হিসাব ১,৪২২: ১০৭ confirmed, ১,৩১৫ suspected]] — retained unproduced as `source-backed-outline-not-script-locked`; demoted from the active slot by the time-sensitive CHT status update, not marked produced. Refresh DGHS data, obtain the policy record and specialist review, audit the denominator claim, clear rights, check actual uploads, and time the Bangla narration.
 

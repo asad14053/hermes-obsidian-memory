@@ -1,0 +1,202 @@
+{
+  "verified_at": "2026-12-13T12:24:33.797505+00:00",
+  "files": {
+    "editorial-dossier-draft.md": {
+      "exists": true,
+      "bytes": 34136
+    },
+    "editorial-dossier-reviewed.md": {
+      "exists": true,
+      "bytes": 34327
+    },
+    "script-treatments-draft.md": {
+      "exists": true,
+      "bytes": 25011
+    },
+    "script-treatments-reviewed.md": {
+      "exists": true,
+      "bytes": 25307
+    },
+    "review-input.txt": {
+      "exists": true,
+      "bytes": 60432
+    },
+    "review-stdout.txt": {
+      "exists": true,
+      "bytes": 8352
+    },
+    "review-stderr.txt": {
+      "exists": true,
+      "bytes": 36
+    },
+    "review-exit-code.txt": {
+      "exists": true,
+      "bytes": 2
+    },
+    "gpt-5.6-sol-review.md": {
+      "exists": true,
+      "bytes": 8352
+    },
+    "review-provenance.json": {
+      "exists": true,
+      "bytes": 1514
+    },
+    "review-disposition.md": {
+      "exists": true,
+      "bytes": 3656
+    },
+    "acceptance-checklist.md": {
+      "exists": true,
+      "bytes": 6605
+    },
+    "citation-ledger.json": {
+      "exists": true,
+      "bytes": 58142
+    },
+    "dossier-reviewed-ledger.json": {
+      "exists": true,
+      "bytes": 9000
+    },
+    "treatments-reviewed-ledger.json": {
+      "exists": true,
+      "bytes": 9189
+    },
+    "competitor/channel-metadata.json": {
+      "exists": true,
+      "bytes": 9650
+    },
+    "competitor/channel-html-capture.html": {
+      "exists": true,
+      "bytes": 1422321
+    },
+    "competitor/retrieval-log.md": {
+      "exists": true,
+      "bytes": 5061
+    },
+    "competitor/xf_r0cuEpSo-watch-extract.md": {
+      "exists": true,
+      "bytes": 38610
+    },
+    "competitor/xf_r0cuEpSo-oembed.json": {
+      "exists": true,
+      "bytes": 1011
+    },
+    "competitor/xf_r0cuEpSo-helper-exit.txt": {
+      "exists": true,
+      "bytes": 2
+    },
+    "competitor/xf_r0cuEpSo-caption-retrieval.json": {
+      "exists": true,
+      "bytes": 522
+    },
+    "evidence/manifest.json": {
+      "exists": true,
+      "bytes": 3235
+    }
+  },
+  "field_counts": {
+    "TOPIC": 3,
+    "WHAT HAPPENED": 3,
+    "WHAT IS CONFIRMED": 3,
+    "WHAT IS ALLEGED": 3,
+    "WHAT IS DISPUTED": 3,
+    "WHAT REMAINS UNKNOWN": 3,
+    "WHY IT MATTERS": 3,
+    "LEGAL / POLICY CONTEXT": 3,
+    "HISTORICAL CONTEXT": 3,
+    "PRIMARY SOURCES": 3,
+    "RELIABLE SECONDARY SOURCES": 3,
+    "QUESTIONS THAT REMAIN": 3,
+    "POSSIBLE VIDEO THESIS": 3,
+    "HOOK": 3,
+    "PUBLIC INTEREST": 3,
+    "VIRAL POTENTIAL": 3,
+    "EVIDENCE QUALITY": 3,
+    "ACTION": 3
+  },
+  "citation_verify": {
+    "dossier": {
+      "exit_code": 0,
+      "stdout": "info: stats: 147 prose sentence(s), 63 with declared provenance (43%) — 63 cited, 0 marked [unverified] (a sentence may be both); 16 distinct source(s) cited, 16 in ledger (16 with evidence quotes)\ncitations OK",
+      "stderr": ""
+    },
+    "treatments": {
+      "exit_code": 0,
+      "stdout": "info: stats: 157 prose sentence(s), 37 with declared provenance (24%) — 37 cited, 0 marked [unverified] (a sentence may be both); 16 distinct source(s) cited, 16 in ledger (16 with evidence quotes)\ncitations OK",
+      "stderr": ""
+    },
+    "review_disposition": {
+      "exit_code": 0,
+      "stdout": "info: stats: 19 prose sentence(s), 1 with declared provenance (5%) — 1 cited, 0 marked [unverified] (a sentence may be both); 1 distinct source(s) cited, 1 in ledger (1 with evidence quotes)\ncitations OK",
+      "stderr": ""
+    },
+    "competitor_log": {
+      "exit_code": 0,
+      "stdout": "info: stats: 32 prose sentence(s), 4 with declared provenance (12%) — 4 cited, 0 marked [unverified] (a sentence may be both); 3 distinct source(s) cited, 3 in ledger (3 with evidence quotes)\ncitations OK",
+      "stderr": ""
+    }
+  },
+  "review": {
+    "exit_code": "0",
+    "stdout_bytes": 8352,
+    "word_count": 1032,
+    "within_1200": true
+  },
+  "runtime_session": {
+    "id": "20261213_121758_d58ab3",
+    "model": "gpt-5.6-sol",
+    "billing_provider": "openai-codex",
+    "billing_base_url": "https://chatgpt.com/backend-api/codex",
+    "billing_mode": "subscription_included",
+    "api_call_count": 1,
+    "tool_call_count": 0,
+    "input_tokens": 23312,
+    "output_tokens": 1779,
+    "reasoning_tokens": 312,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "included",
+    "end_reason": "cli_close"
+  },
+  "competitor": {
+    "unique_count": 30,
+    "latest_id": "xf_r0cuEpSo",
+    "new_ids": [
+      "xf_r0cuEpSo"
+    ],
+    "coverage": "initial videos tab only; continuation pagination not requested",
+    "transcript_characters": 14299
+  },
+  "state": {
+    "last_run_completed_at": "2026-12-13T12:23:00+00:00",
+    "run_status": "complete_with_external_evidence_gaps",
+    "global_cutoff": null,
+    "current_dossier": "/opt/data/obsidian-vault/DeshChinta/research/2026-12-13/editorial-dossier-reviewed.md",
+    "current_review_session": "20261213_121758_d58ab3"
+  },
+  "quoted_sources": 19,
+  "checks": {
+    "all_required_files_exist": true,
+    "dossier_topics_three": true,
+    "all_field_counts_three": true,
+    "treatments_three": true,
+    "selected_reels_ten": true,
+    "reel_distribution": true,
+    "all_citation_verifications_zero": true,
+    "review_exit_zero": true,
+    "review_substantive": true,
+    "review_within_1200_words": true,
+    "runtime_session_found": true,
+    "runtime_model_matches": true,
+    "runtime_subscription_included": true,
+    "competitor_identity_and_count": true,
+    "competitor_new_id_exact": true,
+    "competitor_transcript_substantive": true,
+    "state_current_paths": true,
+    "state_global_cutoff_not_overclaimed": true,
+    "state_run_history_current": true,
+    "index_updated": true,
+    "checklist_states_present": true,
+    "quoted_sources_at_least_cited_max": true
+  },
+  "complete": true
+}

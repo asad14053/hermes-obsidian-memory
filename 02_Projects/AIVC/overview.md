@@ -2,7 +2,7 @@
 type: project-overview
 project: "AIVC"
 status: active
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 confidence: high
 ---
 
@@ -47,6 +47,7 @@ Main interests:
 - [[02_Projects/AIVC/errors-and-fixes|Errors and fixes]]
 - [[02_Projects/AIVC/todo-and-next-actions|TODO and next actions]]
 - [[02_Projects/AIVC/literature/important-literature|Curated important literature]]
+- [[02_Projects/AIVC/reviews/2026-12-13-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-12-13 (8/9; stagnant; no material evidence change since December 12)]]
 - [[02_Projects/AIVC/reviews/2026-12-12-NIA-K99-study-section-review|Latest NIA K99 study-section review — 2026-12-12 (8/9; getting weaker; no project milestone closed while comparator and validation standards advanced)]]
 - [[02_Projects/AIVC/literature/2026-12-11-literature-radar|Latest literature radar — 2026-12-11 (semantic priors, context-specific residuals, persistent conditioning, count-aware spatial baselines, and abstention)]]
 - [[02_Projects/AIVC/reviews/2026-12-06-NIA-K99-study-section-review|NIA K99 study-section review — 2026-12-06 (8/9; stagnant relative to December 5; no material evidence change)]]

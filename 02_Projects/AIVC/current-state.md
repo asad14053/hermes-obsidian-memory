@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 confidence: medium
 ---
 
@@ -20,7 +20,13 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
-### Latest review context — December 12, 2026
+### Latest review context — December 13, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-12-13-NIA-K99-study-section-review|December 13 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 12. No aging/AD premise-and-access COMMIT/NO-GO, executed AIVC benchmark, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
+- The latest supplied literature radar remains December 11, and the latest supplied funding output remains `[SILENT]`; neither adds applicant-generated evidence or verified funding-policy information.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — December 12, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-12-12-NIA-K99-study-section-review|December 12 NIA K99 review]] remains **Overall Impact 8/9** and is **GETTING WEAKER** relative to December 6. No applicant-generated result, aging/AD COMMIT/NO-GO, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
 - December 7–11 literature strengthens the minimum standard through retrieval/transfer baselines, state-versus-abundance and spatial-leakage controls, separate scoring of shared and context-specific effects, count-aware spatial smoothing baselines, auditable semantic priors, and accept/acquire-more/abstain policies. These are author-reported competitive constraints, not AIVC results.

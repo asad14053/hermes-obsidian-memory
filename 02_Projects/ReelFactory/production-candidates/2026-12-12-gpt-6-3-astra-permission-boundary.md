@@ -7,8 +7,9 @@ language: bn
 source_cutoff: 2026-12-12T13:01:27Z
 viral_potential: 10/10
 credibility_risk: medium
-next_candidate: true
+next_candidate: false
 previous_candidate: 2026-12-07-cht-verified-timeline
+superseded_by: 2026-12-13-ganges-treaty-clock
 ---
 
 # OpenAI-এর ২৪ ঘণ্টার AI agent: কাজ থামবে কোথায়?

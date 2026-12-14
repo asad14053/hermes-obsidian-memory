@@ -1,0 +1,16 @@
+{
+  "video_id": "xf_r0cuEpSo",
+  "url": "https://www.youtube.com/watch?v=xf_r0cuEpSo",
+  "checked_at": "2026-12-13T12:06:07.426537+00:00",
+  "route": "direct watch HTML caption metadata",
+  "watch_status": 200,
+  "watch_bytes": 1359341,
+  "final_url": "https://www.youtube.com/watch?v=xf_r0cuEpSo",
+  "player_response_chars": 7333,
+  "video_title": null,
+  "channel_name": null,
+  "caption_tracks": [],
+  "caption_track_count": 0,
+  "ok": false,
+  "error": "RuntimeError: no public caption tracks in watch-page metadata"
+}
