@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://measles.dghs.gov.bd",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 2,
+      "url": "https://bangla.dhakatribune.com/bangladesh/114976/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%97-%E0%A6%95%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A7%AB-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%C2%A0",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 3,
+      "url": "https://thedailystar.net/news/bangladesh/news/measles-shoots-among-children-5-4361261",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 4,
+      "url": "https://ispr.gov.bd/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4-2",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 5,
+      "url": "https://tbsnews.net/bangladesh/knf-member-killed-army-operation-bandarbans-ruma-raid-ongoing-ispr-1634306",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 6,
+      "url": "https://tbsnews.net/bangladesh/knf-opens-fire-bgb-patrol-bandarban-bgb-member-injured-1633806",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 7,
+      "url": "https://bdnews24.com/business/j7t6lisxzw",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 8,
+      "url": "https://www.thedailystar.net/business/economy/news/bb-eases-lending-curbs-four-state-banks-4361091",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 9,
+      "url": "https://www.newagebd.net/post/country/327176/eight-projects-linked-to-mps-secure-final-nod",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 10,
+      "url": "https://thedailystar.net/news/bangladesh/news/govt-okay-tk-16578cr-rural-works-mps-request-4361271",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 11,
+      "url": "https://www.tbsnews.net/economy/aviation/hsias-3rd-terminal-begin-partial-operations-tomorrow-raising-hopes-better-services",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 12,
+      "url": "https://thedailystar.net/news/healthcare/disease/news/five-more-die-measles-symptoms-4361666",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 13,
+      "url": "https://bssnews.net/others/457019",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 14,
+      "url": "https://dhakatribune.com/bangladesh/health/427632/five-more-children-die-with-measles-like-symptoms",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 15,
+      "url": "https://ispr.gov.bd/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 16,
+      "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 17,
+      "url": "https://www.bssnews.net/news-flash/457077",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 18,
+      "url": "https://www.thedailystar.net/business/news/govt-approves-21-projects-worth-tk-53525-crore-4361621",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 19,
+      "url": "https://observerbd.com/news/609996",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 20,
+      "url": "https://thefinancialexpress.com.bd/trade/japanese-consortium-to-operate-new-hsia-terminal",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 21,
+      "url": "https://www.bssnews.net/news/451414",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 22,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/hsia-terminal-3-opens-last-4362086",
+      "title": "",
+      "accessed": "2026-12-15"
+    },
+    {
+      "id": 23,
+      "url": "https://www.tbsnews.net/bangladesh/3rd-terminal-revenue-share-135-initially-biman-gets-50-ground-handling-1613211",
+      "title": "",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
