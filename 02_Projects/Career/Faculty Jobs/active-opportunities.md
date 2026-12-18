@@ -2,13 +2,23 @@
 type: active-opportunities
 project: "Faculty Jobs"
 status: active
-last_updated: 2026-12-07
+last_updated: 2026-12-17
 confidence: medium
 ---
 
 # Faculty Jobs — Active Opportunities
 
-⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 7, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 7.
+⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 17, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 17.
+
+## Newly discovered — December 17
+
+Full assessments, official source links, evidence boundaries, and eligibility caveats: [[2026-12-17-faculty-job-intelligence]]. Scores are agent judgments; all are **STRONG POSSIBILITY**.
+
+| Opportunity | Application target | Natural home / fit | Critical caveat / next action |
+|---|---|---|---|
+| [Vanderbilt Health — Biomedical Informatics, Interfolio 136428](https://apply.interfolio.com/136428) | **Feb 1, 2027, 11:59 p.m. ET** | HIGH / 8/10 | Strongest new home. Lead with GeneBridge as a transferable integration-and-validation problem; establish a candidate-owned informatics method and address limited EHR/clinical-deployment experience. |
+| [Duke — AI Engineering cluster, AJO 33573](https://academicjobsonline.org/ajo/jobs/33573) | **Jan 8, 2027** priority; until filled | MEDIUM, potentially HIGH in BME / 7.5/10 | Name Biomedical Engineering as the preferred tenure home. The dossier must show foundational AI/engineering novelty beyond applying ML to SCZ or spatial transcriptomics. |
+| [Georgia Tech — Computational Science & Engineering, AJO 33310](https://academicjobsonline.org/ajo/jobs/33310) | **Dec 21, 2026** full consideration | MEDIUM / 7/10 | Urgent dual submission: AJO plus [USG job 302851](https://careers.hprod.onehcm.usg.edu/psp/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=3000&JobOpeningId=302851&PostingSeq=1). Apply only with a clearly generalizable CSE contribution and representative publications. |
 
 ## Newly discovered — December 7
 
@@ -162,6 +172,7 @@ Details, evidence levels and retrieved source links: [[2026-10-05-faculty-job-in
 
 ## Source reports
 
+- [[02_Projects/Career/Faculty Jobs/2026-12-17-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-12-07-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-11-30-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-11-05-faculty-job-intelligence]]
