@@ -2,7 +2,7 @@
 type: todo
 project: "AIVC"
 status: active
-last_updated: 2026-12-12
+last_updated: 2026-12-19
 confidence: medium
 ---
 
@@ -53,3 +53,12 @@ confidence: medium
 - TODO Compare persistent donor/disease/cell-state conditioning against simple affine modulation and late-fusion controls under double-OOD splits before adding context-conditioned graph interactions.
 - TODO Add a count-aware CAR or distance-only spatial baseline with blocked-region and donor holdouts, calibrated intervals, and a morphology-versus-distance ablation.
 - TODO Specify an operational accept/add-replicate/add-orthogonal-assay/abstain policy under treatment, donor, and experiment shift; do not force unsupported predictions.
+
+## Added from the December 14–18 literature radars
+
+- TODO Make calibrated same-target retrieval and calibrated residual transfer mandatory baselines; report perturbation identity, named-gene direction, amplitude, shared response, and context-specific residual separately.
+- TODO Add matched rank-tokenized, count-aware, and signed-delta representations; treat rank-only gene sentences as an ablation, not the default. ? UNCERTAIN whether rank-tokenized models can transfer to human DLPFC/SCZ.
+- TODO Build a condition-validity suite for dose, time, donor, diagnosis, and spatial-neighborhood swaps using matched contrasts and negative-control permutations; distinguish output sensitivity from semantic validity.
+- TODO Gate every graph/prior source by provenance and uncertainty, with leave-one-prior-out, shuffled/degree-matched nulls, pathway/graph-distance holdouts, and donor × diagnosis holdouts.
+- TODO Add a modality-value ladder under donor and cortical-block holdouts; require each added modality to beat the strongest single-modality baseline and identify an independent functional endpoint where feasible.
+- TODO Design perturbation panels for regulatory-complex and cell-context coverage, not only replicate count; record the coverage rationale before claiming a low-dimensional interaction space.

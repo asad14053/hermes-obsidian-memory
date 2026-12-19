@@ -2,7 +2,7 @@
 type: open-loops
 project: ""
 status: active
-last_updated: 2026-11-07
+last_updated: 2026-12-19
 confidence: medium
 ---
 
@@ -15,11 +15,11 @@ confidence: medium
 - TODO confirm complete donor lists from metadata.
 
 ## AIVC
-- TODO complete a bounded aging/AD feasibility audit and record a commit/no-go; do not silently replace the SCZ-centered design.
-- TODO select an estimand-matched metric and go/no-go threshold; energy distance and the prior ≥10% rule remain provisional.
-- TODO run the first simple baselines and context-value ablation before any GNN/transformer development.
-- TODO incorporate independent-unit/clone-aware splits, mean-conditioned uncertainty checks, and data-unification comparators into the future benchmark; do not expand architecture first.
-- ? UNCERTAIN decide whether the canonical program remains SCZ-centered or adopts aging/AD as the organizing NIA question.
+- TODO Close the bounded aging/AD feasibility audit with an explicit **COMMIT/NO-GO**; do not silently replace the SCZ-centered design.
+- TODO Freeze the GeneBridge disease-effect package, then run the measured-target context-value pilot with donor-grouped splits and nuisance/smoothing controls.
+- TODO Add calibrated same-target retrieval/residual baselines, condition-validity swaps, provenance-gated graph nulls, pathway/graph-distance holdouts, and a modality-value ladder before architecture expansion.
+- TODO Keep shared response, context-specific residual, composition/state, uncertainty, support distance, and functional consequence as separate reported outputs.
+- STOP broad architecture expansion until these gates produce evidence. ? UNCERTAIN whether any literature-derived control transfers to human DLPFC/SCZ without testing.
 
 ## Hermes / Obsidian
 - TODO sync VPS vault with Windows Obsidian; Syncthing was proposed.
@@ -33,6 +33,7 @@ confidence: medium
 
 ## Career / faculty jobs
 
+- ⚠️ VERIFY Entries below with passed dates are legacy leads, not confirmed open searches; use [[02_Projects/Career/Faculty Jobs/active-opportunities|the current index]] before any dossier work.
 - ⚠️ VERIFY Brown after its October 15 full-consideration target; check the live portal, deadline year, and whether late applications remain worthwhile before investing effort.
 - ⚠️ VERIFY Harvard/DFCI, Columbia and Washington: their October 31/November 1 priority or submission dates have passed; check each live portal before any late-cycle dossier work.
 - TODO Triage University of Michigan Human Genetics (Nov 13 full consideration), NYU Biology (Nov 15 final), Johns Hopkins Computational Biology (Nov 8 full consideration), UC Berkeley EECS/CCB `JPF05560` (Nov 9 final), UC Berkeley Computational Biomedicine `JPF05568` (Nov 18 final), and Yale Computational/Theoretical Neuroscience (Nov 30 priority); verify every portal immediately before investing in an application.
@@ -41,6 +42,7 @@ confidence: medium
 - ⚠️ VERIFY whether UCI is still accepting applications before its conditional October 31 final-acceptance date.
 - TODO Audit representative papers and completed GeneBridge work for one independently explainable, generalizable computational-method contribution before investing in CMU, Duke, Berkeley, BU, or Indiana applications.
 - See [[02_Projects/Career/Faculty Jobs/active-opportunities|active opportunities and caveats]].
+- TODO From the December 17 sweep, verify and triage the live portals in this order: Georgia Tech CSE (December 21 full consideration; dual AJO + USG submission), Duke AI Engineering (January 8 priority), then Vanderbilt Biomedical Informatics (February 1). Treat each as STRONG POSSIBILITY, not APPLY, until the candidate-owned methods/readiness audit is complete.
 
 ## Funding
 

@@ -2,13 +2,13 @@
 type: project-state
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-12
+last_updated: 2026-12-19
 confidence: high
 ---
 
 # Reel Factory — Current State
 
-## Current production status — latest ReelFactory record: December 12, 2026
+## Current production status — latest ReelFactory record: December 19, 2026
 
 - The active candidate is [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|OpenAI's 24-hour AI agent and permission boundary]], stored as `source-backed-outline-not-script-locked`. It is a sourced production brief, not a finished script, product test, assignment, or publication.
 - Before script lock, refresh OpenAI's product limits and system card, keep every benchmark labelled vendor-run, log one bounded persistent-mode test if access exists, obtain agent-systems review, clear assets, audit uploads, and time the Bangla narration.
@@ -48,3 +48,13 @@ Route classes included:
 `historical_specific`, `person_specific`, `institution_specific`, `geopolitical_map`, `generic_concept`.
 
 ⚠️ VERIFY current code/config paths.
+
+## AI technology video queue — December 19, 2026
+
+The [[AI_YouTube_Research/2026-12-19 Morning AI Technology Video Radar|December 19 radar]] is a verified-with-evidence research brief, not publication clearance. Current production order:
+
+1. **GPT-Live-1.2 — make first.** The release and mobile/API availability are confirmed, but performance and safety claims are vendor-run. Use a controlled live-camera failure test; do not imply continuous watching when video is not activated.
+2. **Claude Conjectures — develop next.** Anthropic's catalog and external-funding program are confirmed, but conjectures are not discoveries until experiments and novelty checks succeed. Obtain a computational-genomics or molecular-biology audit of one entry before script lock.
+3. **Gemini Helium — hold for a reproducible benchmark.** Attribute price, token, speed, and safety claims to Google. Prefer a fixed-budget planner-versus-worker test that measures verified completions, corrections, wall-clock time, and total orchestration cost.
+
+No item above is marked published. Vendor evaluations, independent tests, and editorial inference must remain separate.

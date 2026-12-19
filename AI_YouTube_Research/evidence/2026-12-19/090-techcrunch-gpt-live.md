@@ -1,0 +1,34 @@
+# OpenAI adds live video chat to ChatGPT | TechCrunch
+
+Source: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
+
+# OpenAI adds live video chat to ChatGPT | TechCrunch
+URL: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
+Published: 2026-12-18
+Author: Ivan Mehta
+
+OpenAI adds live video chat to ChatGPT | TechCrunch
+
+Posted:
+
+8:00 AM PST Â· December 18, 2026
+
+Image Credits: OpenAI
+
+- Ivan Mehta
+
+# OpenAI adds live video chat to ChatGPT
+
+OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT whatâs around them through their phone camera to get answers based on what theyâre seeing.
+
+The company noted that this is particularly useful for translating a menu, understanding a spare partâs function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers.
+
+The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better.
+
+GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users.
+
+The company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app.
+
+This puts ChatGPT in competition with Googleâs Gemini Live, which rolled out the ability to take action like updating a list earlier this month. Models like these can be beneficial for OpenAIâs upcoming hardware if it ends up having a camera to feed visual context to the device.
+
+Â© 2026 TechCrunch Media LLC.

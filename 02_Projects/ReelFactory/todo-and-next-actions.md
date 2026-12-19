@@ -2,7 +2,7 @@
 type: todo
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-13
+last_updated: 2026-12-19
 confidence: medium
 ---
 
@@ -25,6 +25,13 @@ Status: `source-backed-outline-not-script-locked`. The candidate brief is saved;
 - TODO automated source/content QA.
 - TODO bounded retries per stage.
 - TODO separate research memory from generation memory.
+
+## Current AI technology queue — December 19 radar
+
+- TODO Make the GPT-Live-1.2 episode first, using a controlled live-camera/screen test and preserving OpenAI's stated failure limits; do not present vendor benchmarks as independent results.
+- TODO Develop Claude Conjectures next only after a computational-genomics or molecular-biology researcher audits one catalog entry for evidence, novelty, and a feasible experiment; keep “conjecture” separate from “discovery.”
+- TODO Hold Gemini Helium for a fixed-budget planner-versus-worker benchmark unless reproducible access is unavailable; count orchestration, retries, verification, corrections, and total cost, not output tokens alone.
+- TODO Preserve [[AI_YouTube_Research/2026-12-19 Morning AI Technology Video Radar|the radar]] as the source brief; none of these candidates is published or script-locked.
 
 ## Research backlog — GPT-6.3 Astra and the permission boundary
 

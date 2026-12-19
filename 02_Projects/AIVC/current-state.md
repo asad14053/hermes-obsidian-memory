@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-12-13
+last_updated: 2026-12-19
 confidence: medium
 ---
 
@@ -23,7 +23,7 @@ confidence: medium
 ### Latest review context — December 13, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-12-13-NIA-K99-study-section-review|December 13 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 12. No aging/AD premise-and-access COMMIT/NO-GO, executed AIVC benchmark, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
-- The latest supplied literature radar remains December 11, and the latest supplied funding output remains `[SILENT]`; neither adds applicant-generated evidence or verified funding-policy information.
+- The latest supplied AIVC literature radar is December 18; the December 14, 16, and 18 radars add design constraints but no applicant-generated result or schizophrenia-specific validation. The latest supplied funding output remains `[SILENT]`; neither establishes verified funding-policy information.
 - The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
 
 ### Previous review context — December 12, 2026
@@ -203,3 +203,14 @@ confidence: medium
 - Keep donor/disease/cell-state context persistent through graph, spatial, perturbation, and multimodal interactions; compare against simple context modulation and late-fusion controls before using a graph transformer.
 - Require count-aware CAR/distance-only spatial baselines, blocked-region and donor holdouts, and calibrated uncertainty before attributing gains to morphology-aware graph edges; the latest paper's main gains came from spatial smoothing, not morphology alone.
 - Make abstention and measurement acquisition explicit: accept, add a replicate/donor, acquire an orthogonal functional or spatial assay, or abstain under shift. These are design requirements, not executed AIVC capabilities.
+
+## Literature-derived controls — December 14–18, 2026
+
+- The December 14, 16, and 18 radars add no applicant-generated AIVC result, schizophrenia-specific validation, or approved scope change. All cited records are preprints and quantitative claims remain author-reported unless explicitly audited.
+- Make calibrated same-perturbation/same-target retrieval a mandatory baseline before learned prediction; Macro reports that measured transfer can dominate and that adding a learned component to a calibrated measured donor may add no clear value. Score perturbation identity, named-gene direction, amplitude, and context-specific residual separately.
+- Do not use rank-only “gene sentences” as the default biological representation. Preserve quantitative expression, signed perturbation deltas, and state-dependent regulation; treat count-aware and rank-tokenized models as matched ablations.
+- Test condition semantics rather than output sensitivity. Dose, donor, diagnosis, time, and spatial-neighborhood swaps must be evaluated against matched experimental contrasts and negative-control permutations; a changed output does not prove that the model learned the covariate.
+- Treat graph-plus-attention and prior-guided perturbation models as a crowded comparator class. Require provenance-specific prior gates, shuffled/degree-matched/null graphs, pathway- and graph-distance-held-out perturbations, and donor × diagnosis holdouts before claiming OOD or mechanistic value.
+- Add a modality-value ladder and function-first validation: each modality must beat the strongest single-modality baseline under donor/block holdouts, and molecular gains must be tested against an independent functional endpoint where feasible. ? UNCERTAIN whether the reported preprint results transfer to human DLPFC/SCZ.
+- Experimental design should cover regulatory-complex and cell-context diversity rather than only adding replicates around familiar targets; small screens can create a falsely low-dimensional interaction space.
+- Execution order remains unchanged: close the aging/AD premise-and-access **COMMIT/NO-GO**, freeze GeneBridge evidence, then run a bounded SCZ context-value pilot. Stop architecture expansion until these gates produce evidence.

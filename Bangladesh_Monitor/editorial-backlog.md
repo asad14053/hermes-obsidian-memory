@@ -2,7 +2,7 @@
 type: editorial-backlog
 project: "Bangladesh Ministry Monitor"
 status: active
-last_updated: 2026-12-12
+last_updated: 2026-12-19
 confidence: medium
 ---
 
@@ -60,6 +60,16 @@ This is a dated editorial snapshot, not publication clearance. The triage identi
 - **⚠️ VERIFY banking-sector reform response:** the Finance Ministry reportedly responded to Moody's with a 15-point agenda while acknowledging capital ratio deterioration from -2.6% at end-2025 to -3.8% in June 2026 and a 33.8% September headline NPL ratio. The 33.8% and Moody's broader distressed-loan measure use different definitions/periods; do not merge them or infer fiscal cost, implementation or a new sovereign downgrade. Obtain the ministry statement, full Moody's report and an owner–deadline–status tracker.
 - **⚠️ VERIFY CHT negotiations and Accord characterization:** a mediator reportedly described progress toward releasing three reported captives, while the Home Minister separately characterized the 1997 CHT Accord's legal status. Keep hostage-safe-return reporting separate from the treaty/legal question; current proof-of-life, release timing, formal transcript and legal record remain incomplete. Do not call the Accord cancelled or the captives released without primary confirmation.
 - **No-new-signal rule — prisons:** the 1,17,535-inmate/two-permanent-doctor figures were judged repetitive and dependent on unpublished prison statistics, with capacity and roster discrepancies. Do not promote a new story without a raw time series, reconciled facility/doctor records or a new accountability document.
+
+## Dated current watch — December 19, 2026
+
+This is a dated editorial snapshot, not publication clearance. The December 18 triage found no new qualifying signal beyond the December 17 set.
+
+- **⚠️ VERIFY ADP cut proposal:** July–October implementation was reported at 6.53%, while a Tk600 billion transfer from a roughly Tk3.0 trillion development budget to subsidy/incentive was reported as a proposal, not a final RADP. Obtain Finance Division minutes, the proposed RADP, IMED report, project-level cut list, and committed-liability analysis before calling it a 20% cut or attributing motive.
+- **⚠️ VERIFY rooftop solar progress:** 5,607 net-metering systems and 575.667 MWp were reported against a February 2027 4,000 MW target. The SREDA statistics page was blocked during retrieval; archive the underlying export and keep installed MWp separate from generation, grid export, uptime, and commissioning.
+- **⚠️ VERIFY measles age shift:** as of the December 15 DGHS update, 107 deaths were laboratory-confirmed and 1,354 were suspected; the reported share of confirmed cases aged five or older rose from 27% to 41% across surveillance periods. Do not call all 1,461 deaths confirmed or infer that expanding the campaign age range would prevent a quantified number without age/coverage data.
+- **⚠️ VERIFY daycare revision:** the reported first revision proposes 60→164 centers and Tk211.71→Tk1,103.76 crore, with average cost per center rising about 3.53→6.73 crore. Obtain the original and revised DPPs, approval status, location/staffing tables, and Planning Commission comments; the revised budget is not an approved expenditure.
+- **⚠️ VERIFY third-terminal revenue share — CONFLICT:** reporting differs on whether the first eight months have no government share followed by 13.5%, or 13.5% begins at designated commencement. Obtain the signed concession agreement and clause/phase definitions before presenting the revenue flow as settled.
 
 ## Dated current watch — November 27, 2026
 
