@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Anthropic: Introducing Claude Conjectures",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment.",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "The Verge: Anthropic wants scientists to test Claude conjectures",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "Lab work will be needed to confirm Claude’s ideas and Anthropic said that it has already begun testing some of them itself (the company opened its own biolab earlier this year).",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://conjectures.claude.com/genome-gazing/25",
+      "title": "Claude Conjectures: LINC03112 brain-expressed candidate peptide",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "The footprints are thus consistent with translation in rats and mice but do not establish that primates make the peptide.",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+      "title": "Anthropic technical paper: Scaling agentic discovery",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "Together, the campaigns produced approximately 2.3 million unique leads, of which about 331,000 were flagged as promising and further reviewed and extended by other agents.",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://conjectures.claude.com/grant-terms",
+      "title": "Claude Conjectures Exploration Grant Program Terms",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "Conjectures are unproven and are provided “as is”; you evaluate and test them at your own risk. Anthropic does not guarantee specific outcomes or that any Conjecture will be accurate, complete, or meet your requirements or expectations.",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://conjectures.claude.com",
+      "title": "Claude Conjectures catalog",
+      "accessed": "2026-12-19",
+      "quotes": [
+        {
+          "text": "Experimental testing is the next important stage to determine which conjectures hold up.",
+          "added": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

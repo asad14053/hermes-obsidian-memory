@@ -8,15 +8,23 @@ confidence: medium
 
 # Reel Factory — TODO and Next Actions
 
-## Current production candidate — Ganges treaty clock and 1 January operating rule
+## Current production candidate — Claude Conjectures evidence funnel
 
-Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no outreach, legal review, assignment, rights clearance, upload check or publication occurred. Proposed task owner and calendar due date remain unresolved.
+Status: `source-backed-outline-not-script-locked`. The candidate brief is saved; no independent reanalysis, specialist review, assignment, grant application, rights clearance, upload check or publication occurred. Proposed task owners and due dates remain unresolved.
 
-- TODO Refresh the reported 14 December briefing plus Bangladesh MoWR/JRC/MoFA and India MEA/Jal Shakti records immediately before script lock and upload.
-- TODO Keep Article XII's 30-year text, the same-day expiry report and the minister's 31 December interpretation separate; obtain qualified international-water-law review before any legal conclusion.
-- TODO Obtain the signed successor, renewal, interim protocol or authenticated operating notice if one appears; a bounded search gap is not proof that no instrument exists.
-- TODO Verify Farakka and Hardinge Bridge measurement teams, dates, units, methods and publication plans before showing current flow data.
-- TODO Seek both governments' current positions, obtain hydrology review, clear maps/footage/document rights, audit actual uploads and time the Bangla long and short narration.
+- TODO Audit the LINC03112 worked example for prior art and reproduce or independently review its conservation, splice-junction and ribosome-footprint analyses.
+- TODO Keep agent-generated leads, human-curated conjectures, Anthropic internal experiments and independent replication as separate labels in title, narration and graphics.
+- TODO Refresh the catalog count, grant terms, supported countries and review timing immediately before script lock; do not describe "up to $100 million" as awarded money.
+- TODO Obtain computational-genomics or small-ORF review, clear every webpage/figure/lab asset, audit actual uploads and time both Bangla narrations.
+- See [[02_Projects/ReelFactory/production-candidates/2026-12-19-claude-conjectures-evidence-funnel|full production brief, evidence ledger and release gates]].
+
+## Research backlog — Ganges treaty clock and 1 January operating rule
+
+Status: `source-backed-outline-not-script-locked`. The brief remains unproduced and is not marked published. Proposed owner and due date remain unresolved.
+
+- TODO Refresh Bangladesh MoWR/JRC/MoFA and India MEA/Jal Shakti records before any future script lock.
+- TODO Keep Article XII's 30-year text, reported expiry dates and the minister's 31 December interpretation separate; obtain qualified international-water-law and hydrology review.
+- TODO Obtain any signed successor, renewal, interim protocol or authenticated operating notice; verify flow measurement, clear rights, audit uploads and time narration.
 - See [[02_Projects/ReelFactory/production-candidates/2026-12-13-ganges-treaty-clock|full production brief, evidence ledger and release gates]].
 
 - TODO stabilize canonical config/folder structure.

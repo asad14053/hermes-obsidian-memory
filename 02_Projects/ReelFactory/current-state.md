@@ -10,10 +10,10 @@ confidence: high
 
 ## Current production status — latest ReelFactory record: December 19, 2026
 
-- The active candidate is [[02_Projects/ReelFactory/production-candidates/2026-12-12-gpt-6-3-astra-permission-boundary|OpenAI's 24-hour AI agent and permission boundary]], stored as `source-backed-outline-not-script-locked`. It is a sourced production brief, not a finished script, product test, assignment, or publication.
-- Before script lock, refresh OpenAI's product limits and system card, keep every benchmark labelled vendor-run, log one bounded persistent-mode test if access exists, obtain agent-systems review, clear assets, audit uploads, and time the Bangla narration.
-- The CHT verified timeline, measles classification/accountability brief, and AI-cryptography migration explainer remain unproduced backlog. None is marked published.
-- The standing release rule remains: first-party evaluation results, independently reproduced results, and editorial inference must stay separate. Unchanged per-token pricing is not evidence of unchanged completed-job cost.
+- The active candidate is [[02_Projects/ReelFactory/production-candidates/2026-12-19-claude-conjectures-evidence-funnel|Claude Conjectures: 23 lakh leads to how many discoveries?]], stored as `source-backed-outline-not-script-locked`. It is a sourced production brief, not a finished script, independent reanalysis, assignment, grant application or publication.
+- Before script lock, complete prior-art and reproducibility review for the LINC03112 worked example, obtain independent biology review, refresh the catalog and grant terms, keep Anthropic's four internal experiments separate from independent replication, clear assets, audit uploads, and time the Bangla narration.
+- The Ganges treaty, GPT-6.3 Astra, CHT timeline, measles and AI-cryptography briefs remain unproduced backlog. None is marked published.
+- The standing release rule remains: agent-generated lead, human-curated conjecture, internal experimental validation and independent replication must stay separate.
 
 ## Historical local stack
 
