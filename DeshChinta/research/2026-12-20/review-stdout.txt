@@ -1,0 +1,94 @@
+# Executive verdict
+
+The package is disciplined and substantially publication-ready in structure, but **all three topics should remain on hold pending their stated release gates**. The dossier generally separates confirmed facts, attributed allegations, disputes, and unknowns correctly. Its main weakness is that several legally or scientifically consequential propositions are stronger than the recovered primary record supports.
+
+The treatments are differentiated: forensic accountability, environmental policy audit, and depositor service journalism. There are **exactly ten reels—4 conflict, 3 Sundarbans, 3 Padma Bank**—and no obvious duplicate. Several reels nevertheless need stronger standalone qualifiers.
+
+# Topic-by-topic findings
+
+## 1. Gopalganj–Madaripur deaths
+
+Evidence separation is strong. The draft properly distinguishes seven named deaths, the government’s eight, and the Hasina-side claim of eleven. It also avoids deciding who fired fatal rounds.
+
+Key risks:
+
+- “Gunshot injuries occurred” does not establish that every reported death resulted from gunfire. Hooks asking “কে কার গুলিতে নিহত?” should be conditional unless each cause of death is documented.
+- The UN standard quoted concerns unlawful but non-violent assemblies. Because violence and firearms are disputed here, it cannot be the principal benchmark without also explaining standards governing violent assemblies and intentional lethal force.
+- “Independent investigation” is an appropriate accountability demand, but the draft should not imply none exists until authorities are asked and current proceedings checked.
+- Families, injured people, police/BGB personnel, hospitals, and defence lawyers need meaningful response opportunities—not only political representatives.
+- Trauma controls are good, but naming victims may still require family notification, minors checks, and avoidance of guilt-by-affiliation.
+
+The hook accurately presents conflicting counts, but its final question slightly presupposes death by bullets.
+
+## 2. Sundarbans boundary revision
+
+The protection-layer framing is fair and avoids the false claim that the forest was wholly declassified. Evidence is insufficient, however, for a definitive assessment of what protections disappeared.
+
+Key risks:
+
+- “২১,৩০০ hectare কম protection” is stronger than the record. Sanctuary acreage decreased, but the actual regulatory difference requires the gazette, maps, management rules, permits, and applicable forest law.
+- The UNESCO passage establishes conservation significance, not automatic alteration of the World Heritage property. Formal boundary, buffer-zone, and “potential effect on outstanding universal value” are separate questions.
+- “Whether UNESCO was notified” should not imply notification was necessarily mandatory. Establish the relevant procedure and trigger first.
+- Consultation claims need a documented participant list, method, dissent record, and evidence that affected women and marginal livelihood groups were represented.
+- Ministry, Forest Department, local users, independent ecologists, and UNESCO/Ramsar focal authorities need separate approaches.
+
+The main hook is accurate because it asks what changed. The working title should avoid asserting a proven net protection loss.
+
+## 3. Padma Bank
+
+This is the strongest legal-process treatment. It correctly distinguishes administrator appointment from licence cancellation, court application, and completed liquidation.
+
+Key risks:
+
+- “After cancellation business operations stop” needs an exact statutory or official basis; the quoted sections establish cancellation and court application, not necessarily the full operational consequence.
+- The flowchart must distinguish a Bangladesh Bank liquidation decision, steps toward licence cancellation, actual cancellation, High Court application, and court order.
+- The Tk 2 lakh ceiling should not be presented as automatically payable without confirming membership, eligibility, account aggregation, exclusions, and operative payout rules.
+- Calling this the “first use” or a definitive test of the 2026 regime requires confirmation.
+- Right of reply should include the administrator, former board/management regarding attributed misconduct, Bangladesh Bank, employees, and different depositor classes.
+
+The opening hook is sound; the working title “Padma Bank liquidated—নাকি…” risks spreading the very false premise the video corrects.
+
+# Treatment and reel findings
+
+The long-form treatments are clearly differentiated, but recurring “hook” lines sometimes make them feel mechanically segmented. Retain one opening hook, one midpoint reset, and one payoff per treatment.
+
+The ten reels are distinct and collectively coherent. Reels 1, 4, 5, 6, 8, and 9 are self-contained. Reels 2, 3, 7, and 10 need fuller standalone context:
+
+- Reel 2: state that post-mortems alone may not identify the shooter; projectile recovery, ballistics, scene evidence, and chain of custody are also required.
+- Reel 3: avoid reducing the assessment to only three questions.
+- Reel 7: clarify that reported acreage is available but authenticated spatial boundaries were not recovered.
+- Reel 10: checking two documents may identify procedural stage, but not payout status or final legal consequences.
+
+Each reel should carry the event/date, source attribution, cutoff, and “status may have changed” qualifier in caption or on-screen text.
+
+# Required corrections
+
+## Critical
+
+1. Do not publish casualty totals or causation without a same-hour named-list and investigation refresh.
+2. Replace any implication that all deaths were caused by gunfire with conditional language unless medically established.
+3. Obtain and audit the Sundarbans gazette and map before depicting exact boundaries or claiming specific protection loss.
+4. Resolve UNESCO property/buffer implications separately from domestic sanctuary status.
+5. Verify Padma Bank’s licence, court filing, operational status, and depositor rules from current official records.
+6. Remove unsupported certainty that licence cancellation itself automatically stops all operations.
+7. Complete documented right-of-reply attempts and specialist reviews before release.
+
+## Important
+
+1. Reframe “কম protection” as “কম sanctuary area/status” until regulatory effects are established.
+2. Broaden the use-of-force framework beyond the non-violent-assembly quotation.
+3. Replace the Padma working title with a non-presumptive stage question.
+4. Add source cutoff and status qualifier to every reel.
+5. Reduce repetitive transition hooks and preserve more room for evidence and counterarguments.
+
+## Optional
+
+1. Add a compact source-strength legend.
+2. Publish correction protocols alongside the conflict video.
+3. Provide downloadable document trackers for the Sundarbans and Padma stories.
+
+# Final recommendations
+
+- **Gopalganj–Madaripur: HOLD** pending casualty, forensic/investigation, response, and trauma gates.
+- **Sundarbans: HOLD** pending authenticated gazette/map, protection-layer analysis, responses, and UNESCO clarification.
+- **Padma Bank: HOLD briefly** pending official stage and depositor-status checks; then publish first as the least evidentially fragile treatment.

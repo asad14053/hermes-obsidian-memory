@@ -1,0 +1,126 @@
+# Executive verdict
+
+The drafts are disciplined and substantially separate confirmed facts, attributed allegations, disputes, and unknowns. None is ready for unconditional publication. The central weaknesses are missing event-specific primary records, incomplete right-of-reply protocols, and several hooks or visual concepts that move slightly beyond what the recovered record establishes.
+
+Recommended status:
+
+- **Gopalganj–Madaripur:** HOLD pending casualty and investigation refresh.
+- **Sundarbans:** HOLD pending authenticated gazette/map review.
+- **Padma Bank:** HOLD pending licence, court, and depositor-notice checks.
+
+These are editorial-risk findings based only on the supplied materials, not fresh source verification or legal, environmental, use-of-force, or financial advice.
+
+# Topic-by-topic findings
+
+## 1. Gopalganj–Madaripur deaths
+
+### Evidence and fairness
+
+The dossier correctly distinguishes seven named deaths, the government’s count of eight, and the Hasina-side claim of eleven. It also correctly avoids deciding who fired the fatal rounds.
+
+However:
+
+- “Seven named” is not necessarily a verified minimum final toll; it is a publication’s sourced list at a particular time.
+- The government’s self-defence account and the Hasina-side “massacre” allegation are appropriately attributed, but the script should state whether direct responses were sought from police, BGB, hospitals, families, and the relevant party—not merely list them as a release gate.
+- “Activities-banned Awami League” should be checked for precise legal and temporal wording. Avoid allowing that label to imply that every deceased or injured person was participating in prohibited activity.
+- The UN standard quoted concerns unlawful but non-violent assemblies. Because violence and weapons are disputed here, it must not become the principal event-specific test without the standards applicable to violent assemblies and imminent lethal threats also being accurately framed.
+
+### Hook and publication risk
+
+The dossier hook is accurate because it says the decisive question remains unresolved. The treatment hook’s “সবচেয়ে জরুরি নথি” is defensible editorially but should not imply that post-mortems, ballistic matches, and firing orders alone can reconstruct the event.
+
+The greatest risks are casualty inflation, premature shooter attribution, decontextualized footage, identification of minors or uninvolved victims, and false equivalence between state obligations and non-state violence.
+
+**Recommendation: HOLD.** Release only after a same-hour named-count reconciliation, investigation-status check, documented response attempts, specialist review, and footage/trauma clearance.
+
+## 2. Sundarbans sanctuary boundary
+
+### Evidence and boundary distinctions
+
+The reserve-forest-versus-sanctuary distinction is clearly presented. Projected livelihood benefits and alleged ecological risks are also properly separated from measured outcomes.
+
+The critical weakness is that the signed gazette, notification number, coordinates, and map were not recovered. Consequently:
+
+- “The government removed 21,300 hectares” should remain explicitly attributed to the reported notification summary until the instrument is inspected.
+- The exact affected area must not be drawn as an authenticated boundary.
+- The “protection-layer stack” risks implying that UNESCO and Ramsar designations operate as directly mapped regulatory layers over Compartments 1–2. The draft itself concedes that this has not been established.
+- The UNESCO statement about three sanctuaries raises a material question but does not prove that the national revision altered the World Heritage property, buffer arrangements, or Bangladesh’s international obligations.
+- Section 18’s declaration procedure must not be presented as necessarily governing a boundary reduction.
+
+### Hook and right of reply
+
+The dossier hook is appropriately interrogative. The treatment’s “সরকার ২১,৩০০ hectare sanctuary থেকে বাদ দিয়েছে” is firmer than the available primary record permits; change it to “reported notification অনুযায়ী.”
+
+Right of reply should include the ministry, Forest Department, affected livelihood groups with more than one viewpoint, independent ecologists, and—if UNESCO implications remain in the script—the relevant heritage authority or UNESCO response channel.
+
+**Recommendation: HOLD.** Publish only after gazette/map authentication or a conspicuous inability-to-obtain disclosure, plus map-level UNESCO/Ramsar clarification and a documented science/consultation response round.
+
+## 3. Padma Bank resolution
+
+### Legal-stage accuracy
+
+This is the strongest treatment. It correctly distinguishes administrator appointment, licence cancellation, High Court application, and formal liquidation.
+
+Remaining risks:
+
+- The statement that business operations stop upon licence cancellation needs direct statutory or official support beyond the quoted extracts.
+- The flowchart introduces “liquidator” without showing the supporting provision in the supplied record.
+- “Current marker at administrator appointed” is safe only if same-day checks find no later order.
+- Tk 2 lakh is correctly described as a statutory ceiling, not an immediate payout guarantee. Avoid implying eligibility, account aggregation, joint-account treatment, timing, or residual priority until official rules or instructions are obtained.
+- “Six-step flowchart” must visually distinguish verified Padma-specific facts from general statutory stages.
+
+Right of reply should cover Bangladesh Bank, the administrator, Padma Bank, affected depositors, and employee representatives. Questions about sponsor wrongdoing must remain tied to records, proceedings, or judgments.
+
+**Recommendation: HOLD FOR SHORT REFRESH.** It can be the first released once licence status, High Court filing, branch operations, and depositor instructions are checked.
+
+# Treatment and reel findings
+
+The three long treatments are genuinely differentiated:
+
+1. forensic accountability;
+2. map-led environmental-policy audit;
+3. depositor service journalism.
+
+They share a recurring “missing documents” structure, but their audience payoff and visual grammar are distinct. Repetition is mostly functional. Each could be tightened by removing one recurring hook and avoiding repeated restatement of the thesis near the ending.
+
+There are **exactly ten selected reels**, distributed **4 conflict / 3 Sundarbans / 3 Padma**. Most are self-contained and have clear payoffs.
+
+Required reel adjustments:
+
+- **Reel 4:** “Massacre না armed clash” risks creating a binary between a political allegation and a descriptive category. Reframe around why neither label establishes shooter, sequence, or proportionality.
+- **Reel 6:** Present regulated access as an option requiring evaluation, not an established substitute.
+- **Reel 7:** Say the map was not recovered in this review, not that no map exists.
+- **Reels 8 and 10:** They overlap but remain distinguishable: Reel 8 explains the legal sequence; Reel 10 identifies the two next records. Preserve that separation.
+- **Reel 9:** Add that the ceiling’s application depends on the operative statutory and official claims framework.
+
+# Required corrections
+
+## Critical
+
+1. Authenticate or prominently disclose the absence of the Sundarbans gazette and map; do not publish an exact boundary visual without them.
+2. Reconcile and timestamp the clash casualty counts immediately before recording and upload.
+3. Verify Padma Bank’s licence, High Court, branch-operation, and depositor-notice status immediately before publication.
+4. Convert response “opportunities” into logged outreach: named recipient, questions sent, deadline, response, and non-response disclosure.
+5. Remove any visual or wording that treats disputed shooting footage, UNESCO boundary effects, or completed liquidation as established.
+
+## Important
+
+1. Qualify the Sundarbans treatment hook as based on reported notification details.
+2. Broaden and precisely frame the use-of-force standards.
+3. Source or remove the automatic business-cessation and liquidator claims.
+4. Clarify that “not recovered” does not mean “does not exist.”
+5. Add explicit trauma, privacy, minors, and family-consent decisions to the conflict sign-off.
+6. Define release gates with a final cutoff time and named approving editor.
+
+## Optional
+
+1. Reduce repeated “missing record” hooks.
+2. Shorten background history in each long treatment.
+3. Use a common visual legend for confirmed, attributed, disputed, and unknown.
+4. Add a visible “status checked at” timestamp to all three videos.
+
+# Final recommendation
+
+- **Gopalganj–Madaripur:** **HOLD** until casualty reconciliation, response attempts, investigation refresh, and trauma/use-of-force review are complete.
+- **Sundarbans:** **HOLD** until the gazette/map question and UNESCO/Ramsar boundary implications are resolved or prominently bounded.
+- **Padma Bank:** **HOLD FOR IMMEDIATE STATUS CHECK; then conditionally publish first** as a procedural explainer if no later legal step has superseded the draft.

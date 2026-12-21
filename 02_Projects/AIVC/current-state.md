@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 confidence: medium
 ---
 
@@ -20,7 +20,13 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
-### Latest review context — December 19, 2026
+### Latest review context — December 20, 2026
+
+- The [[02_Projects/AIVC/reviews/2026-12-20-NIA-K99-study-section-review|December 20 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 19. No material project, premise, preliminary-data, training, access, or independence evidence was added after the previous review.
+- The latest supplied AIVC literature radar remains December 18. The latest recovered funding output also remains the December 18 `[SILENT]` response, which supplies no verified eligibility, deadline, NOFO, policy, or NIA-priority information.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+
+### Previous review context — December 19, 2026
 
 - The [[02_Projects/AIVC/reviews/2026-12-19-NIA-K99-study-section-review|December 19 NIA K99 review]] remains **Overall Impact 8/9** and is **GETTING WEAKER** relative to December 13. No aging/AD premise-and-access COMMIT/NO-GO, executed AIVC benchmark, frozen GeneBridge package, assay-access commitment, training plan, or ownership agreement was found.
 - The December 14, 16, and 18 literature radars raise the minimum standard through calibrated same-target retrieval, quantitative/signed-delta representations, condition-validity tests, graph-distance holdouts, modality-value ladders, perturbation-panel coverage, and independent functional endpoints. These are competitive constraints, not applicant-generated results or schizophrenia-specific validation.

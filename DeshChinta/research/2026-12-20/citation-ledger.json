@@ -1,0 +1,999 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://bdnews24.com/bangladesh/730rgezggx",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 2,
+      "url": "https://unb.com.bd/category/Business/fuel-bill-doubles-pushing-bop-into-116b-deficit-despite-remittance-surge-mcci/202879",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 3,
+      "url": "https://www.tbsnews.net/bangladesh/court/hc-issues-rule-over-pesticide-related-health-risks-cancer-prevention-among-farmers",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 4,
+      "url": "https://www.tbsnews.net/economy/energy/tk60000cr-be-shifted-adp-subsidies-1633461",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 5,
+      "url": "https://www.tbsnews.net/economy/external-buffers-remain-steady-tax-shortfall-and-weak-credit-weigh-economy-mcci-1633956",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 6,
+      "url": "https://networkbangladesh.com/government-cuts-annual-development-programme-by-tk-60000-crore-to-tk-2-40-lakh-crore-diverts-funds-to-subsidies-amid-slow-project-implementation-and-revenue-shortfall",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 7,
+      "url": "https://bdnews24.com/economy/75p7x8m7ot",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 8,
+      "url": "https://www.tbsnews.net/bangladesh/court/hc-asks-why-proposed-veterinary-act-2026-should-not-be-declared-illegal-1634031",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 9,
+      "url": "http://thefinancialexpress.com.bd/bangladesh/govt-to-curb-wasteful-public-expenditure-at-any-cost-saki",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 10,
+      "url": "https://bdnews24.com/economy/dn7cmcr55v",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 11,
+      "url": "https://moderndiplomacy.eu/2026/11/24/sheikh-hasina-sets-december-16-return-date-to-bangladesh-but-extradition-dispute-blocks-her-path",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 12,
+      "url": "https://www.bbc.com/news/articles/c60rk1yj07xeo",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 13,
+      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-ex-pm-hasina-defers-planned-return-country-local-media-says-2026-12-03",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 14,
+      "url": "https://www.facebook.com/IndiaToday/videos/sheikh-hasinas-possible-return-to-bangladesh-on-december-16-has-sparked-major-po/1152218521003962",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 15,
+      "url": "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 16,
+      "url": "https://www.thedailystar.net/news/three-cardinal-rules-building-democratic-governance-4078741",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 17,
+      "url": "https://bti-project.org/en/reports/country-report/BGD?cHash=404c0962f67742d0a1e6638e248b5e39",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 18,
+      "url": "https://www.facebook.com/cnbctv18india/videos/ousted-bangladesh-pm-sheikh-hasina-proposes-december-16-liberation-day-as-her-da/1235696658783633",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 19,
+      "url": "https://www.populismstudies.org/dr-samzir-ahmed-institutionalization-is-an-acid-test-for-populist-politics-in-bangladesh",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 20,
+      "url": "https://www.youtube.com/watch?v=Rx3Km_-raos",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 21,
+      "url": "https://bdnews24.com/economy/36srxqnmsq",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 22,
+      "url": "https://bssnews.net/news/457704",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 23,
+      "url": "https://m.aa.com.tr/en/asia-pacific/bangladesh-prosecutor-says-no-legal-hurdles-to-death-sentence-against-ex-leader-hasina/4162739",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 24,
+      "url": "https://voice7news.tv/bangladesh/news/13195",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 25,
+      "url": "https://dhakatribune.com/bangladesh/428083/cec-rules-out-cancelling-election-amid-unrest",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 26,
+      "url": "https://thebangladeshtoday.com/bangladesh/2026/12/17/40521",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 27,
+      "url": "https://bdnews24.com/bangladesh/fn6m2sqove",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 28,
+      "url": "https://viewsbangladesh.com/15day-vacation-begins-in-subordinate-courts",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 29,
+      "url": "https://unb.com.bd/category/bangladesh/court-curbs-way-for-5-bnp-candidates-to-join-election/8650",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 30,
+      "url": "https://outlookindia.com/international/why-violence-spreading-bangladesh-sheikh-hasina-return-explainer",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 31,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/political-patronage-weakens-anti-corruption-efforts-4357156",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 32,
+      "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/report-of-a-fact-finding-mission-bangladesh-political-situation-october-2026-accessible",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 33,
+      "url": "https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 34,
+      "url": "https://apnews.com/article/bangladesh-president-shahabuddin-resign-hasina-tarique-cc9c70910427166e7fe237d5d10254d1",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 35,
+      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-president-shahabuddin-resigns-local-media-says-2026-07-24",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 36,
+      "url": "https://www.bbc.com/news/articles/cvg0mjjmwmmo",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 37,
+      "url": "https://www.nytimes.com/2026/07/24/world/asia/bangladesh-president-resigns.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 38,
+      "url": "https://www.aljazeera.com/news/2026/7/24/bangladesh-president-mohammed-shahabuddin-resigns",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 39,
+      "url": "https://unb.com.bd/category/Bangladesh/president-shahabuddin-resigns-citing-ill-health/191441",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 40,
+      "url": "https://www.thedailystar.net/news/politics/news/shahabuddin-resigns-president-4231436",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 41,
+      "url": "https://www.newagebd.net/post/country/307389/bangladesh-president-shahabuddin-resigns-citing-health-condition",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 42,
+      "url": "https://bdnews24.com/bangladesh/f40e0ec0a518",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 43,
+      "url": "https://www.dhakatribune.com/bangladesh/415876/president-mohammed-shahabuddin-resigns",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 44,
+      "url": "https://library.parliament.gov.bd:8081/news_file/df0cac3dc0d58e418a3a0db353928acd37b63dc3b3ffccfba4f7ba99d93d7409.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 45,
+      "url": "https://bangladesh.gov.bd/views/latest-news",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 46,
+      "url": "https://bangladesh.gov.bd/pages/gurd-file-new",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 47,
+      "url": "https://bangladesh.gov.bd/views/gurd-files-new/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF%20%E0%A6%93%20%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%20%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 48,
+      "url": "https://bangladesh.gov.bd/views/search?search=Notification%20%2526%20Circular",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 49,
+      "url": "https://bangladesh.gov.bd/views/mixed",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 50,
+      "url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e8b",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 51,
+      "url": "https://bangladesh.gov.bd/views/ministry-and-directorate-list",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 52,
+      "url": "https://bangladesh.gov.bd/pages/gurd-file-new/%E0%A6%AA%E0%A6%BE%E0%A6%AC%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%B0%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%AA%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%86%E0%A6%B0-%E0%A7%A8%E0%A7%A6%E0%A7%A6%E0%A7%AE-%E0%A6%97%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A6%A3-d52af9-69a55be183f6c1a51fa8466d",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 53,
+      "url": "https://bangladesh.gov.bd/?q=bn/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 54,
+      "url": "https://bangladesh.gov.bd/pages/gurd-file-new/%E0%A6%AD%E0%A7%8B%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A7%A8%E0%A7%A6%E0%A7%A6%E0%A7%AE-%E0%A7%A8%E0%A7%A6%E0%A7%A6%E0%A7%AE-%E0%A6%B8%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A7%AA%E0%A7%AF-%E0%A6%A8%E0%A6%82-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-7ee6de06-6aa108173d0352ff50ac2f15",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 55,
+      "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 56,
+      "url": "https://www.bb.org.bd/en/index.php/about/deptdtl/85",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 57,
+      "url": "https://www.bb.org.bd/en/index.php/financialactivity/faq",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 58,
+      "url": "https://www.bb.org.bd/fnansys/govsecmrkt/pd_list.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 59,
+      "url": "https://www.bb.org.bd/monetaryactivity/mps/mps_h2fy26.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 60,
+      "url": "https://www.bb.org.bd/monetaryactivity/mps/mps_h1fy27.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 61,
+      "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "The death toll from clashes between law enforcement agencies and activists of the activities-banned Awami League and its affiliated organisations at Baraitala in Gopalganj's Muksudpur and Tekerhat in Madaripur's Rajoir has risen to seven today (19 December).",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://www.bssnews.net/news-flash/458573",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "The law enforcement agencies acted in self-defence and in accordance with the law following armed attacks on them,",
+          "added": "2026-12-20"
+        },
+        {
+          "text": "It was not possible to determine who had been killed by whose gunfire before receiving the post-mortem reports.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "url": "https://en.prothomalo.com/bangladesh/kyl3mgak4e",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "Since November, crude bomb explosions and vehicle arson have been reported in various parts of the country, including the capital Dhaka, Gopalganj and several neighbouring districts.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 65,
+      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 66,
+      "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "While Ms. Hasina has claimed that 11 people were killed in clashes that started on Saturday (December 19, 2026), the Bangladesh government has pegged the toll so far at eight.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://www.bssnews.net/others/456635",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "The government has revised the boundaries of three wildlife sanctuaries in the Sundarbans, reducing their combined area by 21,300 hectares to 296,650.08 hectares.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://en.prothomalo.com/environment/fqwlqr2qyt",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "Chief Conservator of Forests at the Forest Department Md Amir Hossain Chowdhury said that although 21,300 hectares in the Sharankhola Range of the Sundarbans had been removed from sanctuary coverage, the area would continue to enjoy legal protection as a reserved forest.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "url": "https://www.thedailystar.net/news/bangladesh/news/govt-shrinks-sundarbans-sanctuary-blind-4362101",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "At a time when the world’s largest mangrove forest needs stronger conservation and expanded protected areas, the government has removed 21,300 hectares of forest in the Sundarbans from sanctuary protection without disclosing any survey or scientific assessment to justify the decision.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/can-the-sundarbans-afford-less-protection-4363486",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "According to the notification issued by the Ministry of Environment, Forest and Climate Change on 13 December 2026, the combined area of the three wildlife sanctuaries (Sundarbans East, Sundarbans West and Sundarbans South) has been reduced from 317,950.08 hectares to 296,650.08 hectares.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://bdnews24.com/bangladesh/ozdv62m5ws",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 72,
+      "url": "https://www.tbsnews.net/economy/banking/padma-bank-be-shut-down-liquidation-process-take-least-year-1638051",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "Padma Bank is set to be shut down, with the process of winding up the bank likely to take at least a year, Bangladesh Bank spokesperson Arief Hossain Khan confirmed today (20 December).",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://tob.news/administrator-to-liquidate-padma-bank",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "The appointment marks preparations for liquidation rather than a formal winding-up order",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://tob.news/padma-bank-bb-opens-door-to-liquidation-or-merger",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 75,
+      "url": "https://thedailystar.net/business/economy/news/rules-origin-tariffs-discussed-eu-fta-talks-4363496",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 76,
+      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/bangladesh_en",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 77,
+      "url": "https://mincom.gov.bd/pages/go-ultimates/go-attending-to-the-exploratory-talk-on-the-eu-bangladesh-free-trade-agreement-fta-scheduled-for-15-to-17-december-2026-in-brussels-belgium-vohu5d-6b164f1b3d4bbba323ee61ba",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 78,
+      "url": "https://mof.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A7%A8%E0%A7%AD-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%B2%E0%A6%A8-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%A8-%E0%A6%93-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%AF%E0%A6%BC%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%AF%E0%A6%BC%E0%A6%A8-ddkohb-6af1a1dd94968eb2e9dd16b0",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 79,
+      "url": "https://www.youtube.com/watch?v=Us5dxhXc6j8",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "লেখকের মতে জামায়াত এখানে একটা ক্রিটিক্যাল পয়েন্ট বারবার মিস করে গেছে, সেইটা হচ্ছে ক্ষমা চাইতেছেন আপনি জনগণের কাছে যারা জামায়াতকে ভোট দিছে, যাদের ভোটে জামায়াত এতগুলা আসন পাইছে, সরকারের অংশ হইছে।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Us5dxhXc6j8&format=json",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "\"author_name\": \"Enayet Chowdhury\"",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "url": "https://www.youtube.com/@EnayetChowdhuryOfficial/videos",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "জামায়াতে ইসলামী কেন এখনো একাত্তরের জন্য ক্ষমা চায় নাই?",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1738.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 83,
+      "url": "http://bdlaws.minlaw.gov.bd/act-details-415.html?lang=bn",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 84,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58193.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 85,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58125.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 86,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58163.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 87,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58142.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 88,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58173.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 89,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58136.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 90,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1430.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 91,
+      "url": "https://bdlaws.minlaw.gov.bd/act-details-1738.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 92,
+      "url": "https://bdlaws.minlaw.gov.bd/upload/act/2026-01-18-15-26-57-124.-Customs-Act,-2023.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 93,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1715/section-58061.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "তবে শর্ত থাকে যে, এইরূপ ঘোষণার পূর্বে সংশ্লিষ্ট এলাকার উপর নির্ভরশীল জনগোষ্ঠীর মতামত গ্রহণ করিতে হইবে।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1715/act-chapter-print-2785.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 95,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1715/act-chapter-print-2784.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 96,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1715.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 97,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1715/act-chapter-print-2787.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 98,
+      "url": "http://bdlaws.minlaw.gov.bd/act-print-1715/section-print-58047.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 99,
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1715/section-print-58079.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 100,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1715/act-chapter-print-2789.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 101,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1715/act-chapter-print-2790.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 102,
+      "url": "https://moef.gov.bd/pages/news",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 103,
+      "url": "https://moef.gov.bd/pages/press-briefings/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A6%A3-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%93-%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%89%E0%A6%AA%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%A8-iurz17-6a4f6a4577b05242699868bf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 104,
+      "url": "https://moef.gov.bd/pages/press-briefings",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 105,
+      "url": "https://moef.gov.bd",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 106,
+      "url": "http://moef.gov.bd/pages/projects",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 107,
+      "url": "http://moef.gov.bd/pages/static-pages/694032a535ce18e1c055fea4",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 108,
+      "url": "https://moef.gov.bd/pages/press-briefings/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A7%8D%E0%A6%AF-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A7%9F%E0%A6%A8-%E0%A6%93-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A4%E0%A6%BE-%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%AC%E0%A6%A6%E0%A7%81%E0%A6%B2-%E0%A6%86%E0%A6%89%E0%A7%9F%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%81-2e0zlm-6af8520aeaa39c8ddfda36d4",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 109,
+      "url": "https://moef.gov.bd/pages/press-briefings/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%B8%E0%A6%B9%E0%A6%A8%E0%A6%B6%E0%A7%80%E0%A6%B2-%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%B8%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%8B%E0%A6%87%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%AE%E0%A6%BF-%E0%A6%97%E0%A7%9C%E0%A7%87-%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AB%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B9%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-k5cgjt-6a44e034fd878d43f41c68a5",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 110,
+      "url": "https://moef.gov.bd/pages/press-briefings/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%98%E0%A6%BE%E0%A6%A4-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%90%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-mczp15-6af2c48688a6e7617afd8f0a",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 111,
+      "url": "https://moef.gov.bd/pages/static-pages/6940329335ce18e1c055ed0c",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 112,
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement?lang=fr",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 113,
+      "url": "https://www.ohchr.org/sites/default/files/documents/publications/professional-training/manual-hr-for-law-enforcement-officials-ch5.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 114,
+      "url": "https://achpr.au.int/sites/default/files/files/2023-11/eng-achpr-use-force-study-nov-23.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 115,
+      "url": "https://www.ohchr.org/sites/default/files/UseOfForceAndFirearms.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 116,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 117,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58139.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 118,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58143.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 119,
+      "url": "http://bdlaws.minlaw.gov.bd/act-1717/section-58144.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 120,
+      "url": "https://www.ohchr.org/sites/default/files/Documents/Publications/MinnesotaProtocol.pdf",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 121,
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "In the dispersal of assemblies that are unlawful but non-violent, law enforcement officials shall avoid the use of force or, where that is not practicable, shall restrict such force to the minimum extent necessary.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "url": "https://whc.unesco.org/en/list/798",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "The World Heritage property is comprised of three wildlife sanctuaries which form the core breeding area of a number of species of endangered wildlife.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "url": "https://tbsnews.net/economy/banking/cenbank-dissolves-padma-bank-board-appoints-administrator-1636846",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "Bangladesh Bank has dissolved the board of directors of private-sector Padma Bank and appointed its Executive Director Muksuduzzaman as administrator, while relieving the bank's managing director and chief executive officer (MD and CEO) of their duties.",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58139.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "(ক) উক্ত তফসিলি ব্যাংকে একজন প্রশাসক নিয়োগ করা;",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58144.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "১৯। (১) বাংলাদেশ ব্যাংক, আশু সংশোধনমূলক ব্যবস্থার অধীন অথবা ধারা ১৪ অনুযায়ী রেজল্যুশনের অধীন তফসিলি ব্যাংকের জন্য একজন প্রশাসক নিয়োগ করিতে পারিবে যিনি বাংলাদেশ ব্যাংকের পক্ষে ও নির্দেশনায় কাজ করিবেন।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58145.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 127,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58167.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "(২) উপ-ধারা (১) এ উল্লিখিত কোনো কারণে বাংলাদেশ ব্যাংক কোনো তফসিলি ব্যাংক অবসায়নের সিদ্ধান্ত গ্রহণ করিলে উহার লাইসেন্স বাতিলের পদক্ষেপ গ্রহণ করিবে।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58168.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "৪৩। (১) ধারা ৪২ এর অধীন বাংলাদেশ ব্যাংক কর্তৃক কোনো তফসিলি ব্যাংকের লাইসেন্স বাতিল করা হইলে বাংলাদেশ ব্যাংক উক্ত তফসিলি ব্যাংকের অবসায়ন কার্যক্রম আরম্ভ করিবার জন্য হাইকোর্ট বিভাগে আবেদন করিবে।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58169.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 130,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 131,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703/section-57797.html?lang=en",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 132,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703/section-57807.html",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 133,
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703/section-57816.html",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "২১। (১) প্রত্যেক সদস্য প্রতিষ্ঠানের প্রত্যেক আমানতকারীর জন্য সুরক্ষিত আমানতের সর্বোচ্চ সীমা হইবে ২ (দুই) লক্ষ টাকা।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "url": "https://www.youtube.com/watch?v=LpKxT0Jz0Zk",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 135,
+      "url": "https://www.findvideoid.com/youtube-video-id",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 136,
+      "url": "https://open.spotify.com/artist/2BT5q4FbAn0JYpaw38kI9T",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 137,
+      "url": "https://ix-xs.github.io/youtube.api/basics/ids-and-urls",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 138,
+      "url": "https://vimeo.com/showcase/32631",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 139,
+      "url": "https://www.youtube.com/watch?v=NjkHjN9OdIY",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 140,
+      "url": "https://stackoverflow.com/questions/26810126/how-to-parse-the-video-id-from-new-youtube-urls",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 141,
+      "url": "https://bloody-disgusting.com/movie/3551104/listen-creepy-got-5-remix-jordan-peeles-us-soundtrack-available-today",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 142,
+      "url": "https://www.esquire.com/entertainment/movies/a26888750/us-movie-music-jordan-peele-i-got-5-on-it-meaning",
+      "title": "",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": 143,
+      "url": "https://www.kqed.org/arts/13847638/bay-area-classic-i-got-5-on-it-gets-a-horror-remix-in-jordan-peeles-us",
+      "title": "",
+      "accessed": "2026-12-20"
+    }
+  ]
+}

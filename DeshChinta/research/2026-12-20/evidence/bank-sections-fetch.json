@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-20T12:13:21.083307+00:00",
+  "items": {
+    "bank_s15": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58139.html",
+      "status": 200,
+      "bytes": 62418,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58139.html",
+      "ok": true
+    },
+    "bank_s19": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58144.html",
+      "status": 200,
+      "bytes": 49548,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58144.html",
+      "ok": true
+    },
+    "bank_s20": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58145.html",
+      "status": 200,
+      "bytes": 50726,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58145.html",
+      "ok": true
+    },
+    "bank_s42": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58167.html",
+      "status": 200,
+      "bytes": 50912,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58167.html",
+      "ok": true
+    },
+    "bank_s43": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58168.html",
+      "status": 200,
+      "bytes": 53584,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58168.html",
+      "ok": true
+    },
+    "bank_s44": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58169.html",
+      "status": 200,
+      "bytes": 50542,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717/section-58169.html",
+      "ok": true
+    },
+    "deposit_act": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703.html",
+      "status": 200,
+      "bytes": 123118,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1703.html",
+      "ok": true
+    },
+    "deposit_s21": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1703/section-57816.html",
+      "status": 200,
+      "bytes": 49028,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1703/section-57816.html",
+      "ok": true
+    }
+  }
+}

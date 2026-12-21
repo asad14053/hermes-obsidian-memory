@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-20T12:10:40.052654+00:00",
+  "items": {
+    "bank_act": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1717.html",
+      "status": 200,
+      "bytes": 172846,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1717.html",
+      "text_chars": 130271,
+      "selected_section_links": [],
+      "ok": true
+    },
+    "wildlife_s18": {
+      "url": "https://bdlaws.minlaw.gov.bd/act-1715/section-58061.html",
+      "status": 200,
+      "bytes": 51260,
+      "final_url": "https://bdlaws.minlaw.gov.bd/act-1715/section-58061.html",
+      "text_chars": 29152,
+      "ok": true
+    }
+  }
+}

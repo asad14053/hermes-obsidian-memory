@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 79,
+      "url": "https://www.youtube.com/watch?v=Us5dxhXc6j8",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "লেখকের মতে জামায়াত এখানে একটা ক্রিটিক্যাল পয়েন্ট বারবার মিস করে গেছে, সেইটা হচ্ছে ক্ষমা চাইতেছেন আপনি জনগণের কাছে যারা জামায়াতকে ভোট দিছে, যাদের ভোটে জামায়াত এতগুলা আসন পাইছে, সরকারের অংশ হইছে।",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Us5dxhXc6j8&format=json",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "\"author_name\": \"Enayet Chowdhury\"",
+          "added": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "url": "https://www.youtube.com/@EnayetChowdhuryOfficial/videos",
+      "title": "",
+      "accessed": "2026-12-20",
+      "quotes": [
+        {
+          "text": "জামায়াতে ইসলামী কেন এখনো একাত্তরের জন্য ক্ষমা চায় নাই?",
+          "added": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "video_id": "Us5dxhXc6j8",
+  "url": "https://www.youtube.com/watch?v=Us5dxhXc6j8",
+  "checked_at": "2026-12-20T12:08:35.695971+00:00",
+  "route": "direct watch HTML caption metadata",
+  "watch_status": 200,
+  "watch_bytes": 1314058,
+  "final_url": "https://www.youtube.com/watch?v=Us5dxhXc6j8",
+  "player_response_chars": 7718,
+  "video_title": null,
+  "channel_name": null,
+  "length_seconds": null,
+  "publish_date": null,
+  "upload_date": null,
+  "date_text": null,
+  "caption_tracks": [],
+  "caption_track_count": 0,
+  "ok": false,
+  "error": "RuntimeError: no public caption tracks in watch-page metadata"
+}
