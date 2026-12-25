@@ -2,13 +2,22 @@
 type: active-opportunities
 project: "Faculty Jobs"
 status: active
-last_updated: 2026-12-17
+last_updated: 2026-12-24
 confidence: medium
 ---
 
 # Faculty Jobs — Active Opportunities
 
-⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 17, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 17.
+⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 24, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 24.
+
+## Newly discovered — December 24
+
+Full assessments, official source links, evidence boundaries, and eligibility caveats: [[2026-12-24-faculty-job-intelligence]]. Scores are agent judgments; both are **STRONG POSSIBILITY**. These are genuine independent Cleveland Clinic faculty appointments—Assistant Staff is stated to be Assistant Professor-equivalent—but neither posting promises a university tenure-track home.
+
+| Opportunity | Application target | Natural home / fit | Critical caveat / next action |
+|---|---|---|---|
+| [Cleveland Clinic — Spatial Omics of Human Diseases](https://www.lerner.ccf.org/careers/faculty/) | No deadline stated; currently listed as available | HIGH / 8.5/10 | Strongest new match to demonstrated GeneBridge/spatial-human-disease work. Email `chengf@ccf.org`, `petriea@ccf.org`, and `ornang@ccf.org`. Establish a candidate-owned spatial-omics method and verify the Assistant Staff appointment structure before investing. |
+| [Cleveland Clinic — Multi-Omics Data Science](https://www.lerner.ccf.org/genomic-sciences-systems-biology/careers/) | **Jan 5, 2027** board closing date; employer page gives no deadline | HIGH / 8/10 | Lead with reliable multimodal genomic integration. Email `petriea@ccf.org` and `ornang@ccf.org`; address limited EHR/imaging/wearables and independent-method/funding evidence. |
 
 ## Newly discovered — December 17
 
@@ -172,6 +181,7 @@ Details, evidence levels and retrieved source links: [[2026-10-05-faculty-job-in
 
 ## Source reports
 
+- [[02_Projects/Career/Faculty Jobs/2026-12-24-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-12-17-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-12-07-faculty-job-intelligence]]
 - [[02_Projects/Career/Faculty Jobs/2026-11-30-faculty-job-intelligence]]
