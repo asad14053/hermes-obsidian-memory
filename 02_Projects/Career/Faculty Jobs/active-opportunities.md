@@ -2,11 +2,17 @@
 type: active-opportunities
 project: "Faculty Jobs"
 status: active
-last_updated: 2026-12-24
+last_updated: 2026-12-26
 confidence: medium
 ---
 
 # Faculty Jobs — Active Opportunities
+
+## December 26 curation update
+
+- **⚠️ VERIFY passed target:** Georgia Tech CSE `AJO 33310` listed December 21, 2026 for full consideration; late consideration and the parallel USG route were not rechecked in this curation.
+- **Current high-priority checks:** Cleveland Clinic Spatial Omics (no deadline stated), Cleveland Clinic Multi-Omics Data Science (board closing date January 5, 2027), Duke AI Engineering (January 8 priority), and Vanderbilt Biomedical Informatics (February 1 priority).
+- These are dated leads, not application submissions or guarantees. Confirm the live portal, appointment structure, eligibility, deadline, and candidate-owned methods evidence before dossier work.
 
 ⚠️ VERIFY every live posting immediately before investing in or submitting an application. Statuses and dates below are dated snapshots from the linked reports, most recently December 24, not guarantees that searches remain open or have not begun shortlisting. All entries in this index were classified **STRONG POSSIBILITY**, not APPLY. Older entries were not all reverified on December 24.
 

@@ -2,13 +2,21 @@
 type: project-state
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 confidence: high
 ---
 
 # Reel Factory — Current State
 
-## Current production status — latest ReelFactory record: December 19, 2026
+## Latest AI-tech research slate — December 26, 2026
+
+- The latest research note ranks the Microsoft-reported five-day agentic attack run first, Meta smart-glasses privacy litigation second, and OpenAI’s internally measured capability chart third.
+- **MAKE TODAY:** the Microsoft story, but preserve the key limits: about $30 is model-inference cost, not total operation cost, and Microsoft did not establish 25 confirmed financial-institution compromises.
+- **MAKE THIS WEEK:** the Dutch interim order is Netherlands-specific, product-specific, provisional, and subject to Meta’s appeal; it is not an EU-wide ban.
+- **SAVE:** OpenAI’s 22-point 2026 gain and seven unpublished models are company-reported, partly private, and not an independent audit.
+- This is a source-backed editorial recommendation, not a script lock or publication record. Recheck legal status, dates, source wording, rights, and independent evidence before production.
+
+## Current production status — latest selected candidate record: December 19, 2026
 
 - The active candidate is [[02_Projects/ReelFactory/production-candidates/2026-12-19-claude-conjectures-evidence-funnel|Claude Conjectures: 23 lakh leads to how many discoveries?]], stored as `source-backed-outline-not-script-locked`. It is a sourced production brief, not a finished script, independent reanalysis, assignment, grant application or publication.
 - Before script lock, complete prior-art and reproducibility review for the LINC03112 worked example, obtain independent biology review, refresh the catalog and grant terms, keep Anthropic's four internal experiments separate from independent replication, clear assets, audit uploads, and time the Bangla narration.

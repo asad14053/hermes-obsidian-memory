@@ -2,7 +2,7 @@
 type: decisions
 project: "AIVC"
 status: planning
-last_updated: 2026-12-12
+last_updated: 2026-12-26
 confidence: medium
 ---
 
@@ -34,3 +34,10 @@ confidence: medium
 - ✅ Keep donor/disease/cell-state context persistent through model branches; compare simple context modulation and late fusion before context-conditioned graph complexity.
 - ✅ Require count-aware CAR or distance-only spatial baselines, blocked-region/donor holdouts, and calibrated uncertainty before claiming morphology-aware graph value.
 - ✅ Treat abstention and measurement acquisition as explicit outputs alongside prediction; prediction outside supported conditions must not be forced.
+
+## December 21–23 literature-derived controls
+
+- ✅ Make calibrated program/shrinkage prediction and same-target retrieval baselines mandatory before claiming graph-transformer value; test residual gains under donor × cell-type × perturbation holdouts.
+- ✅ Add a disease-design validity gate: inspect source–diagnosis connectivity and effective donor support (`neff`), include healthy-versus-healthy sham contrasts, and reject models that align more with study bank than within-bank disease effects.
+- ✅ Treat sequence/regulatory and ligand–receptor/TF–target edges as confidence-weighted priors, not fixed truth; require leave-one-prior-out, null, graph-distance, and perturbational or orthogonal checks.
+- ✅ Keep measured and imputed spatial expression provenance separate and require pathway, rare-state, neighborhood, and uncertainty/abstention checks before using imputed genes as AIVC evidence.

@@ -2,7 +2,7 @@
 type: editorial-backlog
 project: "Bangladesh Ministry Monitor"
 status: active
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 confidence: medium
 ---
 
@@ -70,6 +70,18 @@ This is a dated editorial snapshot, not publication clearance. The December 18 t
 - **⚠️ VERIFY measles age shift:** as of the December 15 DGHS update, 107 deaths were laboratory-confirmed and 1,354 were suspected; the reported share of confirmed cases aged five or older rose from 27% to 41% across surveillance periods. Do not call all 1,461 deaths confirmed or infer that expanding the campaign age range would prevent a quantified number without age/coverage data.
 - **⚠️ VERIFY daycare revision:** the reported first revision proposes 60→164 centers and Tk211.71→Tk1,103.76 crore, with average cost per center rising about 3.53→6.73 crore. Obtain the original and revised DPPs, approval status, location/staffing tables, and Planning Commission comments; the revised budget is not an approved expenditure.
 - **⚠️ VERIFY third-terminal revenue share — CONFLICT:** reporting differs on whether the first eight months have no government share followed by 13.5%, or 13.5% begins at designated commencement. Obtain the signed concession agreement and clause/phase definitions before presenting the revenue flow as settled.
+
+## Dated current watch — December 25, 2026
+
+This is a dated editorial snapshot, not publication clearance. The 25 December triage promotes new leads while preserving uncertainty and documentary release gates.
+
+- **⚠️ VERIFY Natore repeated derailment:** two derailments occurred at the same rail location within roughly 36 hours; the second followed reopening of the repaired line. Treat sabotage, settlement/alignment failure, inspection sign-off, speed compliance, and repair quality as separate questions until railway logs and inquiry findings are obtained.
+- **⚠️ VERIFY Family Card scale-up:** 2 January launch planning covers more than 500,000 families, with a 40–60 lakh Ramadan target and Tk2,500 monthly benefit. Pilot-selection anomalies and the claimed 2.5 crore cyber-attempt count need beneficiary, budget, grievance, and technical-log records; “attempt” is not a successful breach.
+- **? UNCERTAIN Senate formula:** reporting describes a draft seat-share formula that may conflict with the July Charter’s vote-share formula. The committee text, minutes, referendum legal scope, and final allocation remain unresolved; do not call it illegal or final.
+- **⚠️ VERIFY Cyber Security amendment:** written recommendations were requested by 31 December before a possible 4 January parliamentary session. Preserve the current draft/version discrepancy and compare the final redline with civil-society proposals; no final law exists in this record.
+- **⚠️ VERIFY Rohingya fires:** the initial 310-structure estimate and later 485-family assessment use different units. Await signed damage, fire-investigation, injury, and relief records before stating a final count or cause.
+
+Source: [[Bangladesh_Monitor/_editorial/2026-12-25-triage]].
 
 ## Dated current watch — November 27, 2026
 

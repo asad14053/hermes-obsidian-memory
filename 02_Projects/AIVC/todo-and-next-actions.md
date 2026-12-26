@@ -2,7 +2,7 @@
 type: todo
 project: "AIVC"
 status: active
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 confidence: medium
 ---
 
@@ -53,6 +53,13 @@ confidence: medium
 - TODO Compare persistent donor/disease/cell-state conditioning against simple affine modulation and late-fusion controls under double-OOD splits before adding context-conditioned graph interactions.
 - TODO Add a count-aware CAR or distance-only spatial baseline with blocked-region and donor holdouts, calibrated intervals, and a morphology-versus-distance ablation.
 - TODO Specify an operational accept/add-replicate/add-orthogonal-assay/abstain policy under treatment, donor, and experiment shift; do not force unsupported predictions.
+
+## Added from the December 21–23 literature radars
+
+- TODO Add PING-style calibrated program/shrinkage prediction and same-target retrieval baselines before any graph-transformer claim; evaluate reproducible residual value under donor × cell-type × perturbation holdouts.
+- TODO Compute source–diagnosis connectivity and effective donor support (`neff`) for the SCZ design; include healthy-versus-healthy sham contrasts and reject bank-aligned disease effects.
+- TODO Build a confidence-weighted sequence/variant→enhancer→gene→program and spatial communication prior layer; require leave-one-prior-out, degree/graph-distance nulls, and perturbational or orthogonal validation.
+- TODO Keep measured versus imputed spatial genes separate and test pathway direction, rare-state preservation, neighborhood effects, and calibrated uncertainty/abstention.
 
 ## Added from the December 14–18 literature radars
 

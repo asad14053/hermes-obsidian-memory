@@ -2,11 +2,18 @@
 type: todo
 project: "ReelFactory"
 status: active
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 confidence: medium
 ---
 
 # Reel Factory — TODO and Next Actions
+
+## New research-to-production gate — December 26, 2026
+
+- TODO Decide whether the Microsoft agentic-attack story displaces the December 19 Claude Conjectures candidate; the radar recommendation is editorial research, not a selected or script-locked candidate.
+- TODO Before any Microsoft episode, preserve the distinction between observed attacker infrastructure, target hostnames, confirmed compromises, model-inference cost, and total campaign cost.
+- TODO Before any Meta glasses episode, verify the interim order’s exact scope, effective date, penalty trigger, and appeal status; do not frame it as an EU-wide ban.
+- TODO Before any OpenAI episode, label the 22-point gain, seven unpublished models, and task-completion rates as company-reported and partly non-reproducible.
 
 ## Current production candidate — Claude Conjectures evidence funnel
 

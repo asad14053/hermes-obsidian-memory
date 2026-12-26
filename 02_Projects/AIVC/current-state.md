@@ -2,7 +2,7 @@
 type: project-state
 project: "AIVC"
 status: active
-last_updated: 2026-12-20
+last_updated: 2026-12-26
 confidence: medium
 ---
 
@@ -20,11 +20,12 @@ confidence: medium
 
 ## Evidence gaps affecting the next phase
 
-### Latest review context — December 20, 2026
+### Latest review and literature context — December 26, 2026 curation
 
-- The [[02_Projects/AIVC/reviews/2026-12-20-NIA-K99-study-section-review|December 20 NIA K99 review]] remains **Overall Impact 8/9** and is **STAGNANT** relative to December 19. No material project, premise, preliminary-data, training, access, or independence evidence was added after the previous review.
-- The latest supplied AIVC literature radar remains December 18. The latest recovered funding output also remains the December 18 `[SILENT]` response, which supplies no verified eligibility, deadline, NOFO, policy, or NIA-priority information.
-- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**. Canonical SCZ scope is unchanged.
+- The [[02_Projects/AIVC/reviews/2026-12-20-NIA-K99-study-section-review|December 20 NIA K99 review]] remains the latest review: **Overall Impact 8/9**, **STAGNANT** relative to December 19. No applicant-generated benchmark, premise, access, training, or independence evidence was added in the reviewed notes.
+- The December 21 and 23 literature radars add competitive constraints, not AIVC results: PING-style calibrated program/shrinkage prediction is a mandatory baseline; disease modeling needs source–diagnosis identifiability and `neff` checks; inferred regulatory and spatial edges should remain confidence-weighted hypotheses requiring perturbational or multi-cohort validation.
+- ? UNCERTAIN The latest supplied funding output remains the December 18 `[SILENT]` response; current eligibility, deadline, NOFO, policy, and NIA-priority status are not verified.
+- The first action remains the aging/AD premise-and-access **COMMIT/NO-GO**, followed by the GeneBridge evidence freeze and bounded SCZ context-value pilot. Canonical SCZ scope is unchanged.
 
 ### Previous review context — December 19, 2026
 
